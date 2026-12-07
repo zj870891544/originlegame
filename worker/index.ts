@@ -9,6 +9,7 @@ import { d1PuzzleStore } from "../src/lib/db/puzzles";
 import { httpsRedirect } from "../src/lib/edge/https";
 import { metadataRequest } from "../src/lib/edge/metadata-request";
 import { FAST_TTL_SECONDS, servePage } from "../src/lib/edge/page-cache";
+import { handleGameApi, isGameApiPath } from "../src/lib/game-api";
 import { changedNumbers, describeSync, syncOfficial } from "../src/lib/official/sync";
 import { isIndexNowKey, submitIndexNow, urlsChangedByPuzzles } from "../src/lib/seo/indexnow";
 
@@ -18,16 +19,29 @@ export default {
     // HTTPS_ONLY=off (used by the end-to-end tests, which reach the site over plain HTTP) skips this.
     const secure = (env.HTTPS_ONLY as string) === "off" ? null : httpsRedirect(request, host);
     if (secure) return Promise.resolve(Response.redirect(secure, 301));
-    if (new URL(request.url).pathname === ADMIN_SYNC_PATH) return handleAdminSync(request, env);
-    const render = () => handler.fetch(metadataRequest(request), env, ctx);
+    const pathname = new URL(request.url).pathname;
+    if (pathname === ADMIN_SYNC_PATH) return handleAdminSync(request, env);
     const edge = (caches as unknown as { default: Cache }).default;
-    if ((env.PAGE_CACHE as string) === "off") return render();
+    const cacheEnabled = (env.PAGE_CACHE as string) !== "off";
+    const version = env.CF_VERSION_METADATA.id || "dev";
+    if (isGameApiPath(pathname)) {
+      return handleGameApi(request, env, {
+        cache: cacheEnabled
+          ? { match: (key) => edge.match(key), put: (key, response) => edge.put(key, response) }
+          : undefined,
+        defer: (work) => ctx.waitUntil(work),
+        host,
+        version,
+      });
+    }
+    const render = () => handler.fetch(metadataRequest(request), env, ctx);
+    if (!cacheEnabled) return render();
     return servePage(
       request,
       render,
       { match: (key) => edge.match(key), put: (key, response) => edge.put(key, response) },
       (work) => ctx.waitUntil(work),
-      { host, version: env.CF_VERSION_METADATA.id || "dev", now: new Date() },
+      { host, version, now: new Date() },
     );
   },
 

@@ -23,8 +23,19 @@ const PERMANENT_REDIRECTS: [from: string, to: string][] = [
   ["/calculator", "/originle-score-calculator"],
   ["/guess-where-im-from", "/guess-where-im-from-game"],
   ["/guess-where-someone-is-from", "/guess-where-im-from-game"],
+  ["/where-am-i-from-game", "/guess-where-im-from-game"],
+  ["/guess-where-the-person-is-from", "/guess-where-im-from-game"],
+  ["/guess-where-the-person-is-from-game", "/guess-where-im-from-game"],
   ["/guess-nationality-game", "/guess-where-im-from-game"],
   ["/contact", "/about"],
+  ["/originle-unlimited", "/play/unlimited"],
+  ["/play-originle", "/play"],
+  ["/border-hop", "/play/border-hop"],
+  ["/geo-grid", "/play/grid"],
+  ["/geogrid-helper", "/geogrid-solver"],
+  ["/travle-route-finder", "/travle-solver"],
+  ["/country-solver", "/solver"],
+  ["/create-challenge", "/play/create"],
 ];
 
 const nextConfig: NextConfig = {

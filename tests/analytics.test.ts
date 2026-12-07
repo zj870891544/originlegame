@@ -136,6 +136,25 @@ describe("privacy-minded GA attribution", () => {
       expect(gtag).toHaveBeenCalledWith("event", outbound, { send_to: MEASUREMENT_ID });
     }
 
+    for (const gameEvent of [
+      "play_start",
+      "play_clue_open",
+      "play_guess",
+      "play_complete",
+      "bonus_complete",
+      "share_score",
+      "challenge_create",
+      "challenge_complete",
+      "solver_run",
+      "list_quiz_complete",
+      "hiatus_play_click",
+      "playlist_next",
+    ]) {
+      expect(isAnalyticsEvent(gameEvent)).toBe(true);
+      if (isAnalyticsEvent(gameEvent)) trackEvent(gameEvent);
+      expect(gtag).toHaveBeenCalledWith("event", gameEvent, { send_to: MEASUREMENT_ID });
+    }
+
     expect(gtag).toHaveBeenCalledWith("event", "hint_open", { send_to: MEASUREMENT_ID, hint_level: 2 });
     expect(gtag).toHaveBeenCalledWith("event", "answer_reveal", { send_to: MEASUREMENT_ID });
     expect(pageViews()).toHaveLength(1);

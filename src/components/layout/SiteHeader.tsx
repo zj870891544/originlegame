@@ -16,7 +16,14 @@ export function SiteHeader() {
           <ul className="flex gap-1 whitespace-nowrap pb-1 sm:pb-0">
             {PRIMARY_NAV.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="block rounded-full px-3 py-1.5 text-[0.95rem] font-semibold no-underline hover:bg-teal-wash">
+                <Link
+                  href={item.href}
+                  className={
+                    item.href === "/play"
+                      ? "block rounded-full bg-teal-wash px-3.5 py-1.5 text-[0.95rem] font-semibold text-teal no-underline hover:bg-teal hover:text-card"
+                      : "block rounded-full px-3 py-1.5 text-[0.95rem] font-semibold no-underline hover:bg-teal-wash"
+                  }
+                >
                   {item.label}
                 </Link>
               </li>

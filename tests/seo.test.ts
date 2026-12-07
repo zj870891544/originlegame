@@ -1,10 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { ALL_LIST_SLUGS } from "@/lib/countries/lists";
+import { ALL_COUNTRY_SLUGS } from "@/lib/countries/profiles";
 import type { Puzzle, PuzzleSummary } from "@/lib/db/puzzles";
 import type { TodayState } from "@/lib/puzzle/load";
 import { articleJsonLd } from "@/lib/seo/jsonld";
 import { llmsText } from "@/lib/seo/llms";
 import { PUZZLE_GUIDE_EDITED, puzzleAnswerSummary } from "@/lib/seo/puzzle";
-import { buildSitemap } from "@/lib/seo/sitemap";
+import { SUITE_LAUNCH_EDITED, buildSitemap } from "@/lib/seo/sitemap";
 
 const summary: PuzzleSummary = {
   number: 10,
@@ -119,6 +121,36 @@ describe("daily guide summary", () => {
     expect(text).toContain("Today is Originle #32 (November 8, 2026).");
     expect(text).not.toContain("hiatus notice");
   });
+
+  it("documents the playable /play suite, 5 multi-game solvers, 197-country atlas, and 55 quiz lists", () => {
+    const text = llmsText(state);
+    for (const path of [
+      "/play",
+      "/play/unlimited",
+      "/play/food",
+      "/play/language",
+      "/play/silhouette",
+      "/play/border-hop",
+      "/play/grid",
+      "/play/create",
+      "/solver",
+      "/globle-solver",
+      "/worldle-solver",
+      "/travle-solver",
+      "/geogrid-solver",
+      "/originle-solver",
+      "/countries",
+      "/lists",
+      "/archive",
+    ]) {
+      expect(text).toContain(`https://originlegame.app${path}`);
+    }
+    expect(text).toContain("Passport Dossier");
+    expect(text).toContain("Border Hop");
+    expect(text).toContain("Geo Rarity Grid");
+    expect(text).toContain("197 Country Guides");
+    expect(text).toContain("55 Geography Quiz Lists");
+  });
 });
 
 describe("sitemap content dates", () => {
@@ -171,6 +203,61 @@ describe("sitemap content dates", () => {
     const newer = { ...summary, number: 33, gameDate: "2026-11-06", updatedAt: "2026-11-06T05:01:00.000Z" };
     for (const path of ["/", "/archive"]) {
       expect(entry([newer, summary], path, newer.gameDate)?.lastModified).toBe(newer.updatedAt);
+    }
+  });
+
+  it("registers all public /play, solver, country, and quiz list routes with honest editorial dates and zero /play/c/ URLs", () => {
+    const puzzles: PuzzleSummary[] = Array.from({ length: 31 }, (_, i) => ({
+      ...summary,
+      number: i + 1,
+      slug: `guest-${i + 1}`,
+      guestName: `Guest ${i + 1}`,
+    }));
+    const entries = buildSitemap(puzzles, "2026-12-07");
+    const urls = entries.map((item) => item.url);
+
+    // 4 daily/core + 8 play + 5 new solvers + 198 countries + 56 lists + 8 static + 31 archive = 310
+    expect(entries).toHaveLength(310);
+    expect(new Set(urls).size).toBe(entries.length);
+    expect(urls.some((url) => url.includes("/play/c/"))).toBe(false);
+
+    const expectedPaths = [
+      "/play",
+      "/play/unlimited",
+      "/play/food",
+      "/play/language",
+      "/play/silhouette",
+      "/play/border-hop",
+      "/play/grid",
+      "/play/create",
+      "/solver",
+      "/globle-solver",
+      "/worldle-solver",
+      "/travle-solver",
+      "/geogrid-solver",
+      "/countries",
+      "/lists",
+      "/privacy",
+    ];
+    for (const path of expectedPaths) {
+      const item = entries.find((candidate) => candidate.url === `https://originlegame.app${path}`);
+      expect(item, `missing sitemap entry ${path}`).toBeDefined();
+      expect(item?.lastModified).toBe(SUITE_LAUNCH_EDITED);
+    }
+
+    for (const slug of ALL_COUNTRY_SLUGS) {
+      expect(urls).toContain(`https://originlegame.app/countries/${slug}`);
+    }
+    for (const slug of ALL_LIST_SLUGS) {
+      expect(urls).toContain(`https://originlegame.app/lists/${slug}`);
+    }
+
+    // Editorial dates remain fixed when the calendar day advances.
+    const nextDay = buildSitemap(puzzles, "2026-12-08");
+    for (const path of ["/play", "/solver", "/countries/japan", "/lists/landlocked-countries-in-europe"]) {
+      const a = entries.find((item) => item.url === `https://originlegame.app${path}`);
+      const b = nextDay.find((item) => item.url === `https://originlegame.app${path}`);
+      expect(b?.lastModified).toBe(a?.lastModified);
     }
   });
 });

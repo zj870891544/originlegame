@@ -12,10 +12,11 @@ import { PENDING_PUZZLE_MARKER } from "./cache-signals";
  * isn't is listed in `UNCACHED` below.
  */
 
-/** Pages that change as soon as a new guest is published; kept only briefly. */
-const FAST_PATHS = new Set(["/", "/today", "/hints", "/archive", "/sitemap.xml", "/llms.txt"]);
+/** Pages that change as soon as a new guest or daily mystery is published; kept only briefly. */
+const FAST_PATHS = new Set(["/", "/today", "/hints", "/archive", "/play", "/sitemap.xml", "/llms.txt"]);
 const RECORD_PATHS = /^\/archive\//;
 export const FAST_TTL_SECONDS = 120;
+/** Evergreen guides, country references, lists, solvers, and secondary play modes (capped at NY midnight). */
 export const SLOW_TTL_SECONDS = 3600;
 
 /** Paths whose response depends on the query string or changes state. */

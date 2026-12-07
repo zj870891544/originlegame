@@ -10,6 +10,9 @@ import { SITE } from "@/lib/seo/site";
 export const ANALYTICS_EVENTS = [
   "hint_open", "answer_reveal", "reveal_all", "official_link_click", "roadmap_open", "clue_progress", "score_calculate", "solver_filter",
   "official_replay_click", "pattern_hacker_click",
+  "play_start", "play_clue_open", "play_guess", "play_complete", "bonus_complete",
+  "share_score", "challenge_create", "challenge_complete", "solver_run",
+  "list_quiz_complete", "hiatus_play_click", "playlist_next",
 ] as const;
 export type AnalyticsEvent = (typeof ANALYTICS_EVENTS)[number];
 

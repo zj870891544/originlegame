@@ -1,0 +1,2306 @@
+[
+  {
+    "code": "AF",
+    "persona": "A mountain-pass dried-fruit merchant",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome guests with \"Salaam alaikum\" or the warm highland phrase \"Starey ma shey\"—wishing you never grow tired—before pouring fragrant green tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming platters of qabuli palaw crown slow-braised lamb with sweet caramelized carrots and raisins, alongside stuffed scallion flatbreads called bolani and yogurt-topped mantu dumplings."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "We gather cross-legged on floor cushions around a shared cloth, tear crisp oval oven-baked bread by hand, and never let a traveler depart unhosted."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Snow-draped Hindu Kush ridges tower above cobalt mountain lakes, sun-baked clay fortress towns, and steep stone-terraced valleys bursting with pomegranate and mulberry orchards."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Prized deep-blue lapis lazuli mined for millennia, hand-knotted crimson wool rugs, saffron threads, pistachios, and sweet sun-dried mulberries sustain local trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring equinox Nowruz fills valleys with colorful fluttering kites, bowls of seven-fruit syrup (haft mewa), and joyful traditional circle dances known as attan."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Completely landlocked at the rugged mountainous crossroads linking South Asia, Central Asia, and the western plateau along ancient overland caravan passes."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A chunky, rugged polygon resembling a clenched fist, extending a long, razor-thin northeastern mountain corridor eastward like a pointing finger."
+      }
+    ],
+    "foodClue": "Slow-steamed spiced rice crowned with glazed carrot strips and plump raisins shares the cloth with scallion-stuffed griddle breads and garlic-yogurt dumplings.",
+    "languageClue": "Two official tongues written right-to-left in flowing calligraphy share daily life: Dari, a lyrical highland literary sibling, and Pashto across southern mountain valleys."
+  },
+  {
+    "code": "AM",
+    "persona": "A rose-stone courtyard vintner",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends greet one another with \"Barev dzez\"—literally wishing good upon you—followed by strong stove-brewed coffee and a plate of sweet orchard fruit."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Paper-thin lavash baked against hot underground clay oven walls wraps fire-charred khorovats skewers, tender grape-leaf dolma, tart mountain herbs, and velvety golden apricots."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings stretch over chessboards in shaded pink-tuff stone squares, lingering toasts around family tables, and soulful melodies from an apricot-wood reed pipe called a duduk."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Basalt gorges cradle medieval carved stone monasteries, while a vast turquoise highland lake mirrors volcanic plateaus beneath a legendary snow-crowned twin peak on the horizon."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Oak-aged fruit brandies, burgeoning software engineering hubs, copper and molybdenum mining, sparkling volcanic building stone, and sunlit highland vineyards drive our livelihood."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midsummer Vardavar turns city avenues into joyous water-splashing playgrounds, while autumn wine harvests bring folk drumming and pomegranate blessings to village courtyards."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Landlocked high in the volcanic South Caucasus of Western Asia, cradled between rugged mountain chains with no shoreline on either nearby sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact highland wedge slanting northwest to southeast, broad around a large eastern mountain lake and tapering down to a slender rocky southern tail."
+      }
+    ],
+    "foodClue": "Unleavened flatbread slapped onto subterranean clay walls pairs with smoky vine-branch barbecue, tangy strained yogurt soup, and flaky butter-filled gata pastries.",
+    "languageClue": "An independent lone branch of the Indo-European family, written from left to right in its own distinct 38-letter alphabet crafted in the early fifth century."
+  },
+  {
+    "code": "AZ",
+    "persona": "A pear-glass teahouse backgammon player",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"Salam\" and \"Necəsiniz?\" before sliding a steaming pear-shaped glass of black tea across the table alongside a saucer of fig or walnut jam."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Saffron-tinted plov layered with chestnuts and dried plums accompanies crescent-shaped herb griddle pies called qutab and lamb-chickpea stews simmered in individual clay crocks."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighbors clack wooden backgammon pieces beneath plane trees, tucking a crisp sugar cube under the tongue before sipping scorching-hot waisted glasses of fragrant tea."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Bubbling mud volcanoes and natural hillside gas flames flicker above arid coastal cliffs, while towering northern peaks plunge down to the world's largest inland sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore Caspian petroleum rigs and cross-continental gas pipelines anchor trade alongside woven flat-weave carpets, fragrant pomegranates, hazelnuts, and bustling maritime ports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Novruz arrives with four successive Tuesday bonfires leaped over at dusk, trays of bright green sprouted wheatgrass, and diamond-cut walnut pakhlava pastries."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Straddling the eastern Caucasus along the western shore of the Caspian Sea, technically without open-ocean access despite a sweeping salt-water coastline."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A soaring eagle facing east, its beak jutting as a wind-swept peninsula into the Caspian Sea, plus a small detached western exclave beyond a valley."
+      }
+    ],
+    "foodClue": "Individual earthen crocks of saffron-scented lamb and chickpea soup arrive beside crispy stuffed herb crescents and golden rice draped over caramelized crust.",
+    "languageClue": "A melodic Oghuz Turkic tongue written in a modified Latin alphabet featuring the unmistakable inverted-e character, rich in improvised modal vocal music called mugham."
+  },
+  {
+    "code": "BH",
+    "persona": "A coral-stone spice souk merchant",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome callers with \"Ahlan wa sahlan\" and pour tiny cups of cardamom-scented golden coffee from a curved brass pot alongside sticky fresh dates."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Spiced rice machboos topped with flaky local hamour grouper sits beside sweet date-syrup muhammar rice and glossy saffron-nut halwa jelly."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Friends linger in fragrant evening majlis sitting rooms over smoky oud incense, while coastal bands still keep alive centuries-old hypnotic pearl-diving work songs called fijri."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Low limestone islands ringed by shallow turquoise shoals hold ancient freshwater-spring palm oases, a solitary desert tree, and a long sweeping sea causeway."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "A storied natural-pearling heritage has evolved into regional banking, massive aluminum smelting, refined petroleum, ship repair, and floodlit Formula 1 desert racing."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Mid-Ramadan Gergaoon nights bring children in embroidered tunics singing door to door for cloth bags brimming with roasted nuts, chickpeas, and spiced sweets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Tiny Western Asian island kingdom tucked inside a shallow bay of the western Gulf, connected by road to a vast desert peninsula just westward."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "One slender, spearhead-shaped main island roughly fifty kilometers tall, flanked by low coral islets and neat coastal crescents along its northern crown."
+      }
+    ],
+    "foodClue": "Sweet caramelized date-syrup rice paired with crisp fried reef fish shares celebratory platters with warm saffron-rosewater jelly studded with pistachios.",
+    "languageClue": "Gulf Arabic rings through sunlit limestone bazaars, written right-to-left in flowing script and spoken alongside English across cosmopolitan waterfront neighborhoods."
+  },
+  {
+    "code": "BD",
+    "persona": "A hand-painted cycle-rickshaw driver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We open with \"Assalamu alaikum\" or \"Nomoshkar,\" followed by a warm \"Kemon achen?\" before guiding guests straight toward a steaming cup of sweet milk tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Silvery hilsa river fish steamed in pungent mustard paste leads the meal beside spiced kacchi mutton biryani, monsoon lentil-rice khichuri, and crisp tamarind-filled fuchka shells."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Bells jingle on brightly painted cycle rickshaws while friends gather for spirited afternoon tea-stall debates—called adda—stretching from poetry to nail-biting cricket."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Hundreds of broad emerald rivers braid across a lush monsoon delta toward the world's largest coastal mangrove forest, home to elusive striped big cats."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of the planet's largest ready-made garment industries hums alongside golden jute-fiber weaving, riverine fisheries, shipbuilding, leathercraft, and thriving microfinance networks."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Pohela Boishakh dawns in crisp red-and-white attire with towering folk-art processions, poetic songs beneath banyan trees, and plates of chilled soaked rice with fried fish."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Low-lying South Asian river delta opening southward to a vast tropical bay, nearly wrapped on three landward sides by a giant neighboring republic."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact green diamond shredded along its southern coast into dozens of shifting river islands, trailing a narrow forested strip down the southeastern rim."
+      }
+    ],
+    "foodClue": "Delicate bony river fish simmered in golden mustard-seed gravy accompanies flaky parathas, street-cart crisp shells stuffed with spiced chickpeas, and syrupy milk-curd roshogolla.",
+    "languageClue": "A musical eastern Indo-Aryan tongue written in rounded letters hanging from a crisp top bar, whose defense inspired International Mother Language Day."
+  },
+  {
+    "code": "BT",
+    "persona": "A high-valley bamboo bowyer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet travelers with \"Kuzuzangpo la\"—wishing good health to your body—spoken softly with a gentle dip of the head and open palms."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Bubbling ema datshi stews whole fiery chilies in melted mountain cheese, ladled generously over nutty highland red rice beside buckwheat pancakes and salted butter tea."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Citizens wear woven knee-length gho robes or ankle-length kira wraps to work, spin brass prayer wheels, and cheer raucous weekend archery contests with teasing songs."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Deep pine-and-rhododendron valleys climb toward snow-locked Himalayan ridges where whitewashed cliffside fortress monasteries flutter with five-colored prayer flags."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Carbon-negative forests and roaring glacier-fed hydropower exported southward pair with carefully curated sustainable tourism and a famous national index measuring collective happiness."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Tshechu courtyards thunder with long copper horns and cymbals as masked monks perform whirling sacred dances beneath towering silk scroll paintings unfurled at dawn."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Tiny landlocked South Asian mountain kingdom perched high along the eastern Himalayan slope, wedged tightly between Asia's two most populous giants."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A neat, rounded horizontal pebble—squat and compact from west to east—nestled along a steep stair-step rise from subtropical plains to icy crests."
+      }
+    ],
+    "foodClue": "Chilies are treated as the main vegetable rather than a garnish, melted into bubbling tangy mountain cheese and scooped up with hearty rosy mountain rice.",
+    "languageClue": "Dzongkha—meaning the speech of the fortress monasteries—uses an ornate curving Himalayan script shared with classical monastic manuscripts across lofty valleys."
+  },
+  {
+    "code": "BN",
+    "persona": "A wooden water-taxi boatman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet neighbors with \"Assalamu alaikum\" or \"Selamat pagi,\" lightly touching palms before bringing the right hand gracefully back toward the chest."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Glossy, sticky ambuyat made from sago-palm starch is twirled around split bamboo prongs and dipped into zesty fermented durian or tangy shrimp-paste sauces."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families skim across calm river lagoons in swift wooden boats between centuries-old stilt-house villages, gathering at dusk over fragrant night-market satay and crisp spiced chicken."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Untouched equatorial rainforest canopy teeming with long-nosed proboscis monkeys borders golden-domed riverside mosques and quiet sandy northern beaches."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore petroleum and liquefied natural gas fields fund tax-free incomes, universal healthcare, and free schooling for a serene population under half a million."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Hari Raya Aidilfitri stretches into weeks of joyful open houses serving colorful layered spiced cakes, when even the royal palace gates open to greet citizens."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Small Southeast Asian coastal sultanate tucked onto the northwestern shore of Borneo, facing a wide tropical sea and wrapped inland by a single neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two separate little coastal wedges carved from northern Borneo—a larger western curve and a compact, forest-cloaked eastern enclave divided by a bay."
+      }
+    ],
+    "foodClue": "Translucent sago-palm paste wound onto twin bamboo sticks is dipped into sour tropical fruit sauces alongside affordable banana-leaf packets of rice, fried chicken, and chili sambal.",
+    "languageClue": "Standard Malay is written in both the Latin alphabet and flowing right-to-left Jawi calligraphy on street signs, blending with lively local river-village idioms."
+  },
+  {
+    "code": "KH",
+    "persona": "A palm-sugar grove tapper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer \"Choum reap suor\" or a cheerful \"Sua sdei,\" pressing both palms together like a lotus bud raised higher for respected elders."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Velvety fish amok steams inside folded banana-leaf cups with coconut cream and lemongrass, while aromatic coastal black peppercorns season wok-tossed blue crab and breakfast noodle broths."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Mornings begin with steaming noodle broth on low sidewalk stools, midday slows inside woven hammocks beneath stilted timber homes, and evenings glow with temple lotus offerings."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Emerald sugar-palm rice plains surround a vast freshwater lake whose feeding river reverses direction each monsoon, beside giant vine-embraced sandstone temple towers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Export garment and footwear factories, fragrant jasmine rice harvests, world-prized coastal black pepper, natural rubber, and ancient temple heritage tourism power daily work."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Bon Om Touk brings hundreds of brightly painted longboats racing downriver beneath full-moon fireworks, celebrating the dramatic seasonal reversal of the great lake's current."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mainland Southeast Asian kingdom anchored in the lower Mekong basin, opening southwest to a warm tropical gulf between three mainland neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A plump, rounded pentagon cradling a wide low central basin, rimmed by forested escarpments with a short scalloped southwestern seafront."
+      }
+    ],
+    "foodClue": "Fragrant kroeung herb paste of galangal, turmeric, and lime leaf anchors steamed banana-leaf fish curries and crisp green-mango salads dressed with smoky salted fish.",
+    "languageClue": "An ancient Austroasiatic non-tonal language written in one of the world's largest curving alphabets, stacking intricate consonant clusters beneath graceful looped vowels."
+  },
+  {
+    "code": "CN",
+    "persona": "A bamboo-steamer dim sum master",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"Ni hao\" or show warmth by asking \"Chi le ma?\"—Have you eaten yet?—before pouring steaming leaf tea into small handleless cups."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hand-pulled wheat noodles, bamboo baskets of pleated soup dumplings, blistered wok-seared greens, and bubbling numbing-peppercorn hotpots crowd spinning round family tables."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Dawn parks come alive with slow-motion shadowboxing and water-brush calligraphy on flagstones, while commuters carry insulated flasks of hot water and pay everything by phone."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Dramatic extremes span snow-locked western plateaus and golden deserts to misty limestone spires, terraced green hills, and ancient stone ramparts snaking across northern ridges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Unmatched factory scale turns out high-speed bullet trains, electric cars, solar panels, smartphones, and container freight flowing through the world's busiest deep-water ports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The Spring Festival sparks Earth's largest annual homecoming for reunion dumplings, crimson doorway couplets, red lucky envelopes, crashing lion drums, and full-moon lantern riddles."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Colossal East Asian landmass stretching from high Himalayan crests and Central Asian basins down to wide western Pacific marginal seas under a single national clock."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Widely pictured as a proud rooster facing east—sweeping western tail plateaus, a lofty northeastern comb, a bulging coastal chest, and a tropical southern island toe."
+      }
+    ],
+    "foodClue": "Regional kitchens span fiery peppercorn broths, delicate pleated soup buns, crisp glazed roast duck, and vinegar-bright hand-cut noodles eaten deftly with chopsticks.",
+    "languageClue": "The world's most spoken tonal language family unites dozens of regional dialects under thousands of logographic characters where rising or falling pitch shifts a word's meaning."
+  },
+  {
+    "code": "GE",
+    "persona": "A clay-amphora mountain winemaker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet one another with \"Gamarjoba\"—literally wishing you victory—answered by \"Gagimarjos\" and an immediate invitation to join an overflowing table."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Boat-shaped molten-cheese khachapuri topped with butter and a runny egg yolk shares space with twisted juicy khinkali soup dumplings and spiced walnut-garlic eggplant rolls."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Long supra feasts follow an eloquent toastmaster called a tamada, raising glasses of amber wine fermented underground in clay jars while friends sing three-part polyphonic harmonies."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Glacier-crowned alpine walls rise above stone medieval watchtower villages, lush eastern grape valleys, sulfur bath domes, and a humid subtropical Black Sea shore."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "An eight-thousand-year underground winemaking tradition thrives beside naturally sparkling mountain mineral waters, hazelnuts, ferroalloys, hospitality, and a key transit corridor between two seas."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn Rtveli grape harvests fill sunlit eastern valleys with wicker baskets, winepress songs, roasted skewers over vine embers, and candlelit mountain feasts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mountainous Eurasian crossroads in the western South Caucasus, opening onto the eastern shore of the Black Sea directly south of Europe's highest mountain spine."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, slightly diagonal horizontal ribbon—flared wide along its western sea coast and tapering eastward into fertile valleys pinched between twin mountain ranges."
+      }
+    ],
+    "foodClue": "Twisted dough purses brimming with spiced broth are bitten carefully at the edge alongside tangy plum sauces, walnut-thickened chicken stews, and bubbling cheese breads.",
+    "languageClue": "An ancient South Caucasian tongue unrelated to Indo-European or Turkic families, written left-to-right in a looping, unicameral alphabet with no capital letters."
+  },
+  {
+    "code": "IN",
+    "persona": "A brass-pot railway chai vendor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome guests with \"Namaste\" or \"Vanakkam,\" folding palms at the heart with a gentle dip of the head before offering hot spiced milk tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crisp fermented lentil dosas beside coconut chutney, smoky clay-oven flatbreads, saffron-fragrant layered biryani, and slow-simmered spiced dals showcase dazzling regional spice blends."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Commuters sip boiling cardamom-ginger chai from tiny unglazed clay cups, slip shoes off at every doorway, and stop traffic for tense evening cricket matches."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Glacier-draped northern Himalayan ramparts drop into monsoon-fed river plains, golden western dunes, emerald palm-lined southern backwaters, and a vast volcanic central plateau."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Global software engineering and instant digital payments flourish beside generic medicines, ambitious space launches, diamond polishing, handloom textiles, and giant spice and tea estates."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn's festival of lights lines rooftops with flickering earthen oil lamps, while spring bursts into joyous clouds of vibrant colored powders tossed across crowded lanes."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Massive South Asian subcontinent projecting deep southward into a warm tropical ocean, flanked by a major sea to the west and a wide bay to the east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A bold inverted diamond or kite tapering to a sharp southern cape, crowned by high northern peaks, a narrow eastern land neck, and two distant island chains."
+      }
+    ],
+    "foodClue": "Whole spices toasted in hot ghee perfume comforting lentil stews, crispy potato-filled pastry triangles, tangy street-food chaat, and regional curries scooped with warm flatbread or rice.",
+    "languageClue": "Over twenty constitutionally recognized tongues span northern Sanskrit-rooted scripts with horizontal top bars and looping southern classical scripts, bridged across regions by English."
+  },
+  {
+    "code": "ID",
+    "persona": "A hand-waxed batik cloth artisan",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"Selamat pagi\" or \"Apa kabar?\" with a soft handshake followed by lightly touching our own chest to show warm sincerity."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Caramelized coconut-and-galangal beef rendang, smoky wok-fried nasi goreng topped with a crisp egg, and peanut-glazed satay skewers meet fiery pounded chili sambal."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighbors eat with the right hand at cheerful streetside warung stalls, wear intricate wax-resist batik prints on Fridays, and rally for communal gotong-royong teamwork."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Smoking volcanic cones tower over emerald stepped rice terraces, mist-wrapped equatorial jungles, coral-ringed bays, and sun-baked savannas patrolled by giant native monitor lizards."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "World-leading nickel refining, palm oil, tin, aromatic cloves and nutmeg, specialty island coffees, and thriving archipelago tourism span three bustling time zones."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Metallic gamelan ensembles accompany all-night leather shadow-puppet epics, while millions travel home for post-fasting mudik reunions and one resort island marks a wholly silent new year."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The planet's largest archipelagic nation, spanning more than five thousand kilometers across the Southeast Asian equator between two great oceans."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A vast equatorial ribbon of over seventeen thousand volcanic islands—anchored by a diagonal northwestern island, a narrow southern volcanic arc, sprawling central jungles, and half an eastern landmass."
+      }
+    ],
+    "foodClue": "Aromatic lemongrass, candlenut, and sweet soy sauce anchor slow-simmered coconut spice stews, crisp peanut-dressed vegetable salads, and fragrant yellow cone-shaped celebration rice.",
+    "languageClue": "A streamlined Austronesian national lingua franca written in the Latin alphabet unites hundreds of distinct regional island tongues across thousands of miles of sea."
+  },
+  {
+    "code": "IR",
+    "persona": "A tiled-bazaar saffron and rosewater blender",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet visitors with \"Salam\" wrapped inside taarof—an artful ritual of gracious courtesy where hosts insist three times before a guest accepts hospitality."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Golden crispy tahdig rice crust shines beside tart pomegranate-walnut fesenjan, slow-simmered herb stew scented with dried black lime, and fire-charred saffron-basted skewers."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families unroll woven rugs for twilight park picnics, recite centuries-old mystic poetry from heart, and sip strong samovar tea sweetened with saffron rock-candy stirrers."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sun-baked salt deserts and mud-brick windcatcher towers sit ringed by snow-capped northern and western ranges, with misty emerald forests hugging a northern inland sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vast petroleum and natural gas fields sit alongside the world's finest crimson saffron threads, green pistachios, hand-knotted silk carpets, turquoise stonework, and petrochemicals."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring equinox Nowruz begins after leaping over crackling Tuesday-eve bonfires and arranging a symbolic table of seven auspicious items—sprouts, apples, vinegar, garlic, and painted eggs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Broad arid highland plateau bridging Western and South Asia, stretching from the southern shore of the Caspian Sea to a vital warm maritime strait."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad-shouldered highland trapezoid—often compared to a sitting cat facing west—with a mountainous northwestern corner and a long, gently curving southern coastline."
+      }
+    ],
+    "foodClue": "Fluffy saffron-stained rice with a crunchy toasted bottom accompanies sour barberry chicken, sweet-tart walnut-pomegranate sauces, and fresh herb platters tucked into blistered flatbread.",
+    "languageClue": "An ancient member of the same broad language family as European tongues, written right-to-left in graceful sloping calligraphy treasured for centuries of classical ghazal poetry."
+  },
+  {
+    "code": "IQ",
+    "persona": "A riverside tea-house copper brewer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"As-salamu alaykum\" and the warm local phrase \"Shlonak?\"—literally asking what color you are—while sliding a small waisted glass of cardamom tea across."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Butterflied river carp called masgouf roasts slowly beside open wood embers with tamarind and turmeric, served next to warm clay-oven bread and tightly rolled spiced dolma."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Afternoons hum in shaded riverside chai-khanas over clattering dominoes and recited verse, while Friday mornings draw readers to bustling open-air book lanes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Twin storied rivers wind from craggy northern peaks across fertile date-palm plains into serene southern reed marshes dotted with arched woven-reed meeting halls."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Massive crude oil reserves drive exports alongside centuries-old riverine date-palm groves, irrigated wheat plains, petrochemical facilities, and historic pilgrimage hospitality."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Eid mornings perfume neighborhoods with date-and-cardamom kleicha pastries, while spring equinox fires brighten northern hills and vast autumn walks cross the southern plains."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Historic Western Asian river-basin country stretching from rugged northern mountains across the fertile twin-river valley to a narrow sea outlet in the southeast."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A sturdy, angular arrowhead pointing southeast—broad across its western desert and northern hills, narrowing sharply to a tiny muddy river-mouth coast."
+      }
+    ],
+    "foodClue": "Open-fire grilled river fish glazed with tart tamarind pairs with saffron-scented lamb stews, stuffed onions and vine leaves, and sweet golden dates.",
+    "languageClue": "Two official right-to-left languages anchor public life: a melodic river-valley dialect of Arabic across the plains and Kurdish throughout the mountainous north."
+  },
+  {
+    "code": "IL",
+    "persona": "A coastal spice-market flatbread baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We call out \"Shalom\" or a breezy \"Ma nishma?\"—meaning what is heard—spoken with candid directness over quick sidewalk espresso or mud coffee."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Cast-iron skillets of eggs poached in spiced tomato-pepper shakshuka sit beside velvety chickpea hummus, crisp herb falafel stuffed in pita, and tangy eggplant-egg sabich sandwiches."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Frenetic Friday produce markets quiet abruptly at sunset as candles and braided loaves appear, while warm sandy shorelines echo with the steady wooden thwack of beach paddles."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sunlit Mediterranean beaches climb to pale limestone hill terraces before plunging east to Earth's lowest land elevation beside a hyper-salty lake and cratered southern deserts."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Dense cybersecurity, chip engineering, and software startups thrive alongside pioneering desert drip-irrigation agriculture, seawater desalination plants, medical devices, and diamond cutting."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn ram's-horn calls bring apples dipped in honey and leafy outdoor booths under starry skies, while winter glows with eight-branched candelabras and jam-filled doughnuts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Narrow Eastern Mediterranean strip in Western Asia lying between a sparkling western coast, a deep rift-valley lake to the east, and a tiny southern Red Sea port."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall, narrow vertical wedge tapering southward like a slender dagger—curved gently along its western sea coast and narrowing into a sharp desert southern point."
+      }
+    ],
+    "foodClue": "Morning tables burst with chopped cucumber-tomato salad, tahini-swirled chickpea bowls, bubbling spiced tomato skillets, and blistered sesame breads fresh from stone ovens.",
+    "languageClue": "An ancient right-to-left Semitic language revived from liturgical texts into brisk everyday street slang, printed in square block letters alongside Arabic signs."
+  },
+  {
+    "code": "JP",
+    "persona": "A neighborhood ramen counter chef",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer \"Konnichiwa\" or \"Ohayo gozaimasu\" with a crisp waist bow, and whisper \"Itadakimasu\" with folded palms before lifting chopsticks to every meal."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming bowls of slow-simmered broth and springy noodles sit alongside glossy slices of raw tuna over vinegared rice, whisper-crisp tempura, and savory griddled cabbage pancakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Shoes line up neatly inside sunken tiled entryways, whisper-quiet commuter trains arrive to the second, and evenings unwind in steaming volcanic mineral baths."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Misty cedar mountains, manicured mossy temple gardens, and a symmetrical snow-capped volcanic cone rise above jagged Pacific coves marked by crimson wooden gates."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Precision industrial robotics, hybrid automobiles, high-speed bullet rail systems, optical cameras, semiconductor chemicals, and globally cherished animation and video games lead our craft."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring gathers picnic tarps beneath drifting pink cherry blossoms, while warm summer nights fill with cotton robes, booming river fireworks, and lantern-lit circle dances."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Curved East Asian volcanic archipelago riding the Pacific Ring of Fire, separated from the continental mainland by a stormy western marginal sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A graceful bowed arc of four main islands and thousands of islets—from a blocky northern diamond through a curved central spine to subtropical southern stepping-stones."
+      }
+    ],
+    "foodClue": "Umami-rich kelp and bonito broths anchor everything from slurped midnight noodle counters and delicate vinegared seafood bites to flaky green-tea confections.",
+    "languageClue": "Three distinct scripts weave together in a single sentence—two sleek phonetic syllabaries paired with thousands of borrowed logographs—and polite verb endings shift by hierarchy."
+  },
+  {
+    "code": "JO",
+    "persona": "A sandstone-canyon Bedouin guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome arrivals with \"Ahlan wa sahlan,\" pouring dark cardamom-scented coffee from a long-beaked brass pot until you gently wiggle your empty cup to signal enough."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Festive mansaf mounds tender lamb simmered in tangy fermented yogurt sauce over yellow spiced rice and paper-thin bread, followed by crisp syrup-drenched cheese kunafa."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Guests share wide communal platters eaten neatly with the right hand, sip sweet sage-infused black tea, and gather on sunlit pale-limestone rooftop cafés at twilight."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rose-red sandstone gorges reveal monumental rock-carved classical facades, crimson desert valleys rise with sheer granite monoliths, and mineral-heavy salt waters buoy swimmers below sea level."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Potash and phosphate extracted from an ancient rift basin pair with regional medical care, pharmaceuticals, archaeological desert tourism, and vital regional logistics."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Starlit summer amphitheaters ring with oud melodies, poetry recitals, and shoulder-to-shoulder stomping dabke dances celebrating weddings, harvests, and joyous Eid feasts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mostly arid Western Asian kingdom in the Levant, perched east of a deep rift-valley river with one treasured tiny port opening onto the Red Sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An angular, straight-edged desert polygon jutting into a long pointed eastern panhandle that reaches like an outstretched arm across arid gravel plains."
+      }
+    ],
+    "foodClue": "Tangy dried-yogurt jameed sauce transforms slow-cooked lamb and toasted pine nuts over flatbread, while street corners serve warm sesame-crusted thyme breads and gooey sweet cheese pastries.",
+    "languageClue": "Warm Levantine and desert Bedouin dialects of right-to-left Arabic fill hillside souks, accompanied by English on highway signs and classical script across historic arches."
+  },
+  {
+    "code": "KZ",
+    "persona": "A golden-eagle steppe horseman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet guests with \"Salemetsiz be\" and a warm two-handed clasp before inviting them to a low table piled with puffed golden fried dough pillows."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Platters of beshbarmak drape hand-cut pasta sheets under slow-boiled horse or lamb meat and sweet onion broth, washed down with tangy fermented mare's milk."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Honored visitors take the far seat inside felt-walled circular yurts, listening to galloping rhythms plucked on two-stringed pear-shaped dombra lutes beside bowls of milk tea."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Boundless amber steppe horizons stretch from snow-peaked alpine canyons and turquoise lakes to wind-sculpted red gorges and a shrinking salty inland sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "The planet's largest uranium output joins huge Caspian oilfields, sweeping golden wheat belts, copper and chrome mines, and historic space-rocket launchpads on arid plains."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring Nauryz feasts center on seven-ingredient grain soup ladled from giant cauldrons, thundering horseback games, and young people soaring on painted wooden swings."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The world's largest landlocked country, spanning vast Central Asian steppes and a slice of Eastern Europe from the northern Caspian shore to the Altai peaks."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A colossal, wide horizontal expanse stretching three thousand kilometers east to west, deeply indented along its rugged western rim beside the Caspian Sea."
+      }
+    ],
+    "foodClue": "Literally named \"five fingers,\" boiled meat and silky flat noodles steeped in onion broth arrive with pillowy fried baursak dough and lightly sparkling mare's milk.",
+    "languageClue": "A Kipchak Turkic national language transitioning from Cyrillic toward a Latin alphabet shares everyday streets with Russian across immense transcontinental steppe cities."
+  },
+  {
+    "code": "KP",
+    "persona": "A mountain-valley buckwheat noodle maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We exchange a formal \"Annyeonghasimnikka\" with a crisp bow and measured posture, choosing verb endings carefully to honor age and standing."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Chewy dark buckwheat noodles chilled in tangy icy beef-and-radish broth with crisp pear slices join spicy fermented napa cabbage and golden griddled mung-bean pancakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Shoes stay at the door of warm underfloor-heated rooms, mornings begin with synchronized neighborhood sweeps and calisthenics, and families treasure wild mountain pine mushrooms."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Jagged granite ranges—crowned by a sacred mist-wrapped volcanic crater lake on the northern rim—cascade down forested slopes into terraced northern river valleys."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "State-run coal and iron-ore mines, river hydroelectric dams, heavy machinery plants, collective hillside grain farming, and woven textile workshops fill the workweek."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Monumental stadium spectacles of synchronized card-flipping choreography mark major anniversaries, while lunar new year and autumn harvest bring quiet ancestral hillside visits."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Rugged northern half of an East Asian peninsula framed by two cold seas and cut cleanly from its southern twin by a fortified 38th-parallel zone."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad-shouldered upper half-peninsula widest along its winding northern river frontiers, narrowing downward to an abrupt wavy horizontal border across its waist."
+      }
+    ],
+    "foodClue": "Icy clear broth cradling elastic buckwheat noodles topped with vinegar and sharp mustard shares the table with pungent chili-fermented cabbage and hearty corn-and-barley bowls.",
+    "languageClue": "A phonetic fifteenth-century alphabet designed around mouth and tongue shapes writes an isolate peninsular tongue preserved here with almost no modern Western loanwords."
+  },
+  {
+    "code": "KR",
+    "persona": "A sizzling charcoal-grill alley host",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We bow lightly with \"Annyeonghaseyo\" and use both hands whenever offering or receiving a poured glass, gift, or business card from an elder."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fermented chili-garlic cabbage accompanies every meal beside tabletop-grilled pork belly wrapped in crisp lettuce, bubbling earthen-pot tofu stews, and chewy red-pepper rice cakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Life moves at brisk \"hurry-hurry\" pace from neon convenience stores to cozy twenty-four-hour tiled bathhouses where friends wear towels folded into playful sheep ears."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Pine-tufted granite ridges climb straight behind gleaming glass skylines, facing wide western tidal mudflats, emerald eastern beaches, and a rugged volcanic southern island."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Cutting-edge memory semiconductors, OLED screens, smartphones, giant ocean cargo ships, electric vehicles, and chart-topping pop music and cinema reach every continent."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Chuseok autumn full-moon homecomings fill kitchens with pine-scented crescent rice cakes called songpyeon, ancestral table bows, and glowing moonlit circle dances."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mountainous southern half of an East Asian peninsula washed by three seas and separated from its northern counterpart by a narrow demilitarized frontier."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact lower peninsula—smooth along its mountainous eastern spine, deeply serrated with tiny islets along its western and southern coasts, plus an oval southern island."
+      }
+    ],
+    "foodClue": "Dozens of tiny pickled and seasoned side dishes called banchan surround bubbling clay-pot stews, crispy double-fried glazed chicken, and savory scallion pancakes.",
+    "languageClue": "A remarkably logical fifteenth-century featural alphabet groups letter blocks into neat syllables, expressing intricate social hierarchy across every everyday verb ending."
+  },
+  {
+    "code": "KW",
+    "persona": "A wooden-dhow waterfront shipwright",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"As-salamu alaykum\" or a lively \"Hala, shlonak?\" before serving cardamom-perfumed coffee and sweet dates from polished silver trays."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fragrant yellow machboos rice scented with dried black lime accompanies crisp spiced silver pomfret fish (mutabbaq zubaidi), tender mutton, and warm date-cardamom cakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings revolve around diwaniya—welcoming neighborhood reception halls attached to homes where friends, elders, and civic voices debate current affairs over endless tea."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Flat sun-bleached gravel desert sweeps down to a deep crescent bay overlooked by iconic blue-tiled spherical water towers and dusty offshore islands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Massive petroleum exports and one of the planet's oldest sovereign wealth funds sustain busy container ports, finance, and a proud maritime dhow-building heritage."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late-February waterfront parades blaze with lights and coastal music, while Ramadan Girgian evenings send singing children down lanes collecting woven bags of nuts and sweets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Compact Western Asian coastal emirate wedged neatly into the northwestern corner of an oil-rich gulf between two far larger desert neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A snug, rounded coastal wedge indented by a deep curved harbor bay on the east, with smooth desert lines sweeping inland like a compact shield."
+      }
+    ],
+    "foodClue": "Crispy golden silver pomfret laid over spiced caramelized-onion rice shares family tables with saffron-scented shrimp dishes and honey-drizzled crisp dough puffs.",
+    "languageClue": "A warm Gulf dialect of right-to-left Arabic rich with historic seafaring expressions fills bustling evening salons alongside widely spoken English."
+  },
+  {
+    "code": "KG",
+    "persona": "A high-pasture felt-yurt maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We ask \"Salamatsyzby?\"—Are you healthy?—with a warm two-handed clasp and immediately lay out warm round bread, mountain honey, and thick clotted cream."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hand-cut lamb-and-noodle beshbarmak arrives beside flaky spiced mutton samsa pies, rich hand-pulled lagman noodle soup, and chilled fermented mare's milk ladled from leather flasks."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Summer families raise white wool-felt yurts crowned with a carved wooden skylight ring on alpine pastures, wearing tall white pointed felt kalpak hats and reciting vast oral epics."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Over ninety percent jagged snow-capped peaks of the Celestial Mountains ring ancient wild walnut forests and an enormous warm high-altitude sapphire lake that never freezes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-altitude gold mining, sheep and horse herding across emerald summer meadows, mountain hydropower, walnuts, and adventurous horseback trekking tourism anchor daily work."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Nomadic summer games light up sunlit mountain bowls with thunderous horseback kok-boru polo, swooping eagle-hunting displays, and spirited yurt-assembly races."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Completely landlocked Central Asian mountain republic nestled high along the Tian Shan and Pamir ranges, among the farthest places on Earth from any ocean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An elongated spiky horizontal fish stretching west to east—cradling a huge oval alpine lake in its eastern half and trailing a crooked southwestern valley tail."
+      }
+    ],
+    "foodClue": "Savory slow-braised mutton and wide noodles share felt-rug feasts with crispy flaky clay-oven turnovers, chewy pulled-noodle stews, and tangy chilled mare's milk.",
+    "languageClue": "A vibrant Turkic mountain tongue written in Cyrillic preserves one of the world's longest recited oral heroic epics, spoken alongside Russian in urban markets."
+  },
+  {
+    "code": "LA",
+    "persona": "A Mekong-side silk loom weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet newcomers with a gentle \"Sabaidee\"—wishing you peace and ease—pressing both palms together in a soft nop bow with an unhurried smile."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Warm glutinous rice rolled by hand from woven bamboo baskets scoops up zesty minced-meat laab seasoned with toasted rice powder, lime, fresh mint, and fiery papaya salad."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Mist-wrapped mornings open as kneeling locals spoon steaming sticky rice into saffron-robed monks' alms bowls, while baci ceremonies tie white cotton blessing threads around wrists."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Jagged limestone karst peaks draped in jungle cloud rise above turquoise tiered forest waterfalls, slow Mekong bends, and upland plains scattered with mysterious ancient stone jars."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Steep mountain rivers power hydroelectric dams exporting electricity to neighbors, paired with rich volcanic-plateau coffee beans, copper and gold mining, and handwoven silk."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Mid-April Pi Mai new year rings with laughter as fragrant flower-petal water is poured over gilded shrines and friends, while riverbanks sprout festive sand stupas."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Southeast Asia's lone landlocked nation, draped along the rugged mountainous spine and middle Mekong valley of the mainland peninsula."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall, slender palm tree or saxophone silhouette—a wide, jagged forested northern crown tapering down into a narrow vertical river corridor curving southeast."
+      }
+    ],
+    "foodClue": "Woven lidded baskets of fragrant sticky rice anchor every meal, eaten by hand alongside bright lime-and-herb minced meat salads, smoky river-weed crisps, and pungent chili dips.",
+    "languageClue": "A melodic tonal Kra-Dai language written in a flowing, rounded alphabet closely akin to its western neighbor's script, filled with gentle, unhurried cadence."
+  },
+  {
+    "code": "LB",
+    "persona": "A mountainside cedar-valley baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We toss out a cheerful trilingual \"Hi, kifak, ça va?\" in a single breath, followed by three quick cheek kisses and tiny cups of thick cardamom coffee."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Generous mezze spreads overflow with emerald parsley tabbouleh, silky chickpea hummus, smoky roasted eggplant, spiced lamb kibbeh, and warm brick-oven thyme-sesame manoushe flatbreads."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Conversations glide effortlessly between three languages, evenings stretch along breezy Mediterranean seafront promenades, and celebrations erupt into stomping shoulder-to-shoulder dabke circles."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sun-splashed Mediterranean beaches climb within an hour to snow-dusted limestone ridges holding ancient gnarled cedar groves and a fertile high interior wine valley."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Globally celebrated culinary hospitality, creative design and publishing, boutique valley vineyards, golden olive oil, and ties to an entrepreneurial worldwide diaspora sustain commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Balmy summer nights fill soaring Roman temple ruins and hillside stone castles with classical orchestras, oud virtuosos, and folk dance troupes beneath cool mountain stars."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Compact Eastern Mediterranean republic in the Levant of Western Asia, tucked narrowly between sparkling coastal waters and parallel inland limestone mountain spines."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A slender, upright coastal rectangle tilted slightly northeast—barely two hundred kilometers tall with a gently scalloped western shoreline and a rugged eastern mountain crest."
+      }
+    ],
+    "foodClue": "Warm griddled flatbreads brushed with olive oil and wild za'atar start the morning, while long feasts showcase parsley-bright grain salads, pomegranate-glazed bites, and rosewater milk puddings.",
+    "languageClue": "Melodic Levantine Arabic written right-to-left blends fluidly in daily speech with French and English—often jumping across all three languages inside a single casual sentence."
+  },
+  {
+    "code": "MY",
+    "persona": "A midnight teh-tarik stall master",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet friends with \"Selamat pagi\" or \"Apa khabar?\"—touching palms lightly before returning a hand to the heart—and soften casual chatter with a cheerful \"lah.\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Banana-leaf packets of coconut-milk nasi lemak with crisp anchovies and fiery-sweet sambal sit beside smoky wok-seared flat rice noodles and frothy hand-pulled milk tea."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Nights stretch past midnight at open-air mamak corners over flaky griddled roti canai and live football, while holidays bring joyous multicultural \"open house\" visits across communities."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Ancient equatorial rainforests alive with orangutans and giant jungle blooms contrast with cool highland tea slopes, painted cave shrines, and soaring twin steel skyscrapers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Major semiconductor packaging hubs and electronics assembly run alongside vast palm-oil and natural-rubber plantations, offshore liquefied gas, and strategic shipping ports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "One calendar links Hari Raya open houses, crashing lion dances, colorful chariot processions climbing hundreds of painted temple steps for Thaipusam, and Borneo rice-harvest feasts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Divided Southeast Asian federation split across a wide tropical sea between a long mainland peninsula and the rugged northern strip of Borneo."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two wholly separate halves across water—a hanging peninsular teardrop on the west and a long, curved, slightly hooked crescent across northern Borneo to the east."
+      }
+    ],
+    "foodClue": "Fragrant coconut rice wrapped with roasted peanuts and chili paste pairs with rich spicy-sour laksa noodle broths and sweet milk tea stretched high between metal mugs.",
+    "languageClue": "A crisp Austronesian national tongue written in the Latin alphabet echoes through bustling streets alongside English, Tamil, and diverse southern coastal and Borneo dialects."
+  },
+  {
+    "code": "MV",
+    "persona": "A curved-prow wooden dhoni skipper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We call out \"Assalaamu alaikum\" and \"Kihineh?\" along sunlit sandy jetties where brightly painted wooden dhoni boats bob over crystal-clear turquoise shallows."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Breakfast centers on mas huni—flaked smoked skipjack tuna tossed with grated coconut, fiery chili, lime, and red onion—scooped up with warm griddled roshi flatbread."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Islanders hop between tiny coral cays by ferry, speedboat, or seaplane, swaying in woven rope porch swings called undhoali as cool ocean trade winds sweep past at dusk."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Dazzling white coral-sand cays barely a meter above the tide encircle electric-blue lagoons and kaleidoscopic reefs, with not a single hill or river anywhere."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Iconic overwater bungalow resort hospitality pairs with sustainable one-by-one pole-and-line skipjack tuna fishing, traditional boatbuilding, and bustling inter-island sea transport."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Eid evenings pulse with hypnotic boduberu drums carved from hollowed coconut trunks, building from gentle coastal chants into whirling barefoot dances beneath swaying palms."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The planet's lowest-lying nation, forming a vertical double chain of twenty-six natural coral atolls spanning the equator across the tropical South Asian ocean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "No solid landmass at all—just an ultra-slender north-to-south dotted line of nearly twelve hundred tiny coral specks arranged in delicate oval rings across open ocean."
+      }
+    ],
+    "foodClue": "Freshly caught skipjack tuna meets grated coconut, curry leaves, and tart lime in clear aromatic fish broths, crispy stuffed pastries, and morning coconut-tuna salads.",
+    "languageClue": "Dhivehi—an Indo-Aryan island tongue enriched by maritime vocabulary—is written right-to-left in Thaana, a striking script built from slanted strokes and floating vowel marks."
+  },
+  {
+    "code": "MN",
+    "persona": "A white-felt steppe horse herder",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We ask \"Sain bainuu?\" while offering a steaming bowl of salted milk tea with the right hand and, on formal visits, politely exchanging carved stone snuff bottles."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Plump steamed mutton buuz dumplings, crisp fried khuushuur meat turnovers, stone-roasted khorkhog lamb, and tangy sun-dried yogurt curds fuel long rides across open wind."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Visitors step carefully over—never onto—a round white felt ger's wooden threshold, listening to soaring overtone throat singing paired with a carved two-stringed horsehead fiddle."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Endless blue-sky treeless grasslands roll southward into vast golden gravel deserts with singing dunes, wild two-humped camels, and rugged snow-dusted western peaks."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Immense copper, coal, and gold deposits run alongside luxury combed goat cashmere, wool feltwork, and semi-nomadic herding where livestock vastly outnumber people."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midsummer Naadam celebrates three timeless steppe sports: child jockeys racing miles across open plains, hawk-dancing traditional wrestlers, and composite-bow archers hitting ground targets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Sparsely populated, completely landlocked East Asian highland plateau wedged squarely between northern Siberian forests and the arid desert rim of its giant southern neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A wide, rugged horizontal oval—broad and mountainous in the west, gently cinched near the middle, and trailing off into an undulating eastern grassland tail."
+      }
+    ],
+    "foodClue": "Hot river stones dropped inside a sealed pot slow-roast tender mutton and root vegetables, accompanied by crispy meat pies, dried sour curds, and buttery salted milk tea.",
+    "languageClue": "A rolling highland steppe tongue written today in Cyrillic while reviving its sweeping vertical top-to-bottom traditional calligraphic script on official seals and monuments."
+  },
+  {
+    "code": "MM",
+    "persona": "A gilded-stupa lacquerware painter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer \"Mingalaba\"—wishing blessings upon you—with friendly smiles and cheeks brushed in pale golden cooling tree-bark paste called thanaka."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Silky rice vermicelli bathed in fragrant lemongrass-catfish mohinga broth meets tangy fermented tea-leaf salad tossed with crunchy toasted beans, sesame seeds, peanuts, and crisp fried garlic."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Both men and women wrap cool woven cotton longyi sarongs neatly at the waist, linger at low sidewalk teashops, and volley woven rattan balls in graceful chinlone circles."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Thousands of ancient brick stupas pierce golden dawn mist across a dry central plain, while leg-rowing fishers glide across a highland lake ringed by forested ridges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Prized emerald-green jade and deep crimson rubies join natural gas pipelines, teak woodcraft, fertile delta rice and pulse harvests, and intricate bamboo lacquerware."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "April's Thingyan new year drenches sunlit streets in joyous water splashes beneath yellow padauk blossoms, while autumn sends glowing paper hot-air balloons drifting into night skies."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mainland Southeast Asian nation bordering a wide tropical bay and sea to the southwest, linking eastern Himalayan foothills to the upper stretch of a southern peninsula."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A bold kite-shaped diamond cradling a wide central river valley, trailing a long slender southeastern coastal strip down the map like a kite's ribbon tail."
+      }
+    ],
+    "foodClue": "Savory lemongrass fish-noodle breakfast bowls sit alongside addictive pickled tea-leaf salads loaded with crunchy toasted nuts, roasted sesame, and bright squeezed lime.",
+    "languageClue": "A tonal Sino-Tibetan language written in a mesmerizing alphabet of graceful, perfectly circular loops originally evolved to avoid tearing delicate palm-leaf manuscripts."
+  },
+  {
+    "code": "NP",
+    "persona": "A mountain-trail prayer-flag weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We fold our palms at the chest with a warm \"Namaste\" and often ask \"Khana khanu bhayo?\"—Have you eaten your rice yet?—as a sign of care."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Brass platters of dal bhat ring steaming rice with spiced lentil soup, seasonal curries, greens, and tangy pickles, alongside crescent steamed momo dumplings dipped in roasted-tomato sauce."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Life climbs stone-stepped hillside paths past fluttering prayer flags, pausing at carved brick courtyard shrines for sweet spiced milk tea and twice-daily lentil-and-rice meals."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "In under two hundred kilometers, lowland subtropical rhino jungles and terraced millet hills soar up to eight of the ten highest snow-locked summits on Earth."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-altitude trekking and mountaineering guiding pair with hand-knotted highland wool carpets, orthodox mountain teas, fragrant cardamom, diaspora remittances, and glacier-fed hydropower."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn Dashain raises towering bamboo village swings and crimson forehead blessings, followed by Tihar nights honoring crows, dogs, cows, and siblings with bright marigold garlands."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Landlocked South Asian mountain nation draped along the southern slope of the central Himalayas, wedged tightly between Asia's two largest countries."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tilted, thick horizontal brick slanting northwest to southeast across the Himalayan crest—compact from north to south yet stretching eight hundred kilometers wide."
+      }
+    ],
+    "foodClue": "Bottomless brass trays of steamed rice, golden spiced lentils, sautéed mustard greens, and tart radish relish share local menus with juicy hand-pleated dumplings and ring-shaped sweet rice doughnuts.",
+    "languageClue": "An Indo-Aryan mountain lingua franca written in sweeping top-barred Devanagari script shares rugged valleys with over a hundred distinct Himalayan highland and lowland regional tongues."
+  },
+  {
+    "code": "OM",
+    "persona": "A frankincense-harbor spice trader",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome visitors with \"As-salamu alaykum\" and pour small cups of rosewater-or-cardamom kahwa alongside sticky dates and warm caramelized jelly scented with saffron."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Celebratory shuwa slow-bakes spiced lamb wrapped in banana leaves underground for a full day over glowing embers, served atop saffron rice with charred coastal kingfish."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Men wear crisp white collarless dishdasha robes with a perfumed chest tassel and embroidered round kuma caps, scenting doorways and garments with smoldering local frankincense resin."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Ochre limestone canyons hide emerald swimming pools called wadis beside apricot dunes, sea-turtle nesting sands, and a misty southern coast turned lush green by summer monsoons."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Petroleum and liquefied natural gas complement deep-water maritime ports just outside a strategic strait, alongside dates, prized frankincense resin, copper, and tranquil desert-mountain tourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Eid mornings gather whole villages to unearth steaming communal roasting pits, followed by rhythmic sword-and-shield razha chants inside mud-brick forts and breezy southern monsoon fairs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Southeastern corner of Western Asia's great desert peninsula, curving along the open Arabian Sea with a tiny rocky northern tip watching a vital shipping strait."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long curving coastal crescent backed by straight inland desert borders, plus a detached craggy northern finger jutting into a narrow strait beyond a neighbor."
+      }
+    ],
+    "foodClue": "Twenty-four-hour underground-roasted spiced meat perfumed with cloves and black lime shares festive spreads with smoky street skewers and glossy, gelatinous cardamom-nut halwa.",
+    "languageClue": "A clear coastal and mountain variety of right-to-left Arabic echoes historic maritime spice routes, complemented by coastal Swahili, Balochi, and ancient southern mountain tongues."
+  },
+  {
+    "code": "PK",
+    "persona": "A hand-painted highway truck artist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We exchange \"Assalamu alaikum\" and \"Wa alaikum assalam\" with a gentle hand placed over the heart before brewing thick simmering doodh patti milk tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Sizzling iron-wok tomato-and-ginger karahi curries mopped up with charred oven naan sit beside fragrant layered potato-and-meat biryani and slow-simmered dawn marrow stews."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Highway cargo trucks roll by covered head-to-tail in bright floral paint, jingling chains, and poetic couplets, while evening lanes erupt into passionate tape-ball cricket games."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Glaciated Karakoram spires—including the world's second-tallest summit—feed a mighty river watering lush northern fields before crossing arid southern deserts to a warm sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vast cotton textile mills, fragrant long-grain basmati rice, hand-stitched world-tournament soccer balls, precision surgical instruments, pink rock salt, and rising software exports drive commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Glowing Chand Raat markets buzz with glass bangles and intricate henna on the eve of Eid, while shrine courtyards resonate with hand-clapped devotional qawwali vocals."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "South Asian nation spanning the full length of the Indus valley from towering glaciated northern mountains down to a broad southwestern Arabian Sea shore."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall diagonal silhouette tilted northeast to southwest—like a playful standing dinosaur—broad across its dry southwestern plateau and narrowing toward lofty northern glaciers."
+      }
+    ],
+    "foodClue": "Charcoal-grilled minced-meat skewers, tangy blistered tomato wok curries, rich overnight-simmered nihari stews, and honey-sweet summer mangoes define generous family feasts.",
+    "languageClue": "Urdu, written right-to-left in graceful cascading diagonal Nastaliq calligraphy, serves as the poetic national bridge across vibrant Punjabi, Sindhi, Pashto, and Balochi tongues."
+  },
+  {
+    "code": "PH",
+    "persona": "A chrome-painted jeepney driver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We ask \"Kumusta?\" with an easy grin, while younger people gently press an elder's knuckles to their forehead in the respectful mano po blessing."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Glossy garlic-and-vinegar braised adobo accompanies sour tamarind sinigang soup, crisp whole spit-roasted lechon at fiestas, and towering shaved-ice halo-halo layered with purple yam."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Commuters hop aboard brightly painted chrome jeepneys, family birthdays always feature impassioned karaoke anthems, and holiday star lanterns start twinkling as early as September."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Over seven thousand tropical volcanic islands hold ancient carved mountain rice terraces, symmetrical cones, chocolate-colored limestone hills, and dazzling emerald karst lagoons."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "A global hub for customer-service and tech outsourcing pairs with semiconductor assembly, golden mangoes, coconut products, and remittances from skilled nurses and seafarers worldwide."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Thundering January street festivals burst with feathered headdresses and rhythmic drums, while Christmas glows for months with giant translucent capiz-shell star lanterns."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Archipelagic Southeast Asian nation along the western Pacific Ring of Fire, separating the vast open Pacific from a busy western marginal sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A sprawling north-to-south cluster of more than seven thousand jagged islands—anchored by a big hooked northern island, a scattered central archipelago, and a lobed southern island."
+      }
+    ],
+    "foodClue": "Savory soy-vinegar stews, bright sour tamarind broths, garlic-fried breakfast rice with cured beef, and rainbow shaved-ice desserts topped with sweet beans and purple yam headline every spread.",
+    "languageClue": "An Austronesian national tongue rooted in Tagalog weaves hundreds of Spanish and English loanwords into effortless bilingual street banter written in the Latin alphabet."
+  },
+  {
+    "code": "QA",
+    "persona": "A sunset-corniche falcon trainer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome guests with \"As-salamu alaykum\" and pour pale cardamom-spiced coffee into tiny handleless cups until a polite sideways tilt of the cup signals you are full."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Spiced slow-cooked lamb machboos perfumed with black lime shares holiday trays with silky whipped wheat-and-meat harees porridge and crisp honey-drizzled luqaimat dough puffs."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Friends unwind in cushioned evening majlis lounges, stroll curved waterfront promenades lined with wooden dhows, and head into cool winter dunes with prized hunting falcons."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Wind-carved golden sand dunes drop straight into an inland tidal sea, while avant-garde limestone-and-glass museums gleam across calm turquoise bay waters."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of the planet's foremost exporters of liquefied natural gas from a giant offshore reserve pairs with global aviation, sovereign investments, and marquee international sports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Mid-December heritage parades showcase traditional ardha sword dances and decorated camel lines, while Ramadan Garangao nights send singing children collecting colorful bags of nuts and sweets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Low-lying Western Asian peninsula jutting sharply northward into a warm shallow gulf, joined by just one short southern land border to a huge desert neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A clean, upright thumb or rounded finger projecting straight north into turquoise water, barely eighty kilometers wide with a gently curved southern land base."
+      }
+    ],
+    "foodClue": "Velvety slow-beaten wheat and tender meat drizzled with spiced ghee joins fragrant clove-and-lime rice platters and sweet crunchy saffron dumplings soaked in date syrup.",
+    "languageClue": "Gulf Arabic written in flowing right-to-left calligraphy echoes through traditional stone souks, sharing cosmopolitan glass towers and coastal walkways with everyday English."
+  },
+  {
+    "code": "SA",
+    "persona": "A desert-oasis date-palm grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome guests with \"As-salamu alaykum\" and \"Hala wallah,\" promptly offering tiny porcelain cups of pale roasted cardamom coffee paired with soft caramel-sweet dates."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Heaping communal platters of kabsa pile spiced cinnamon-and-black-lime rice beneath tender roasted lamb or chicken, flanked by creamy crushed-wheat jareesh and golden syrup-dipped dough balls."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Cool desert nights invite kashta camping with woven rugs unrolled beside crackling woodfires, while crisp white thobes and red-checked headwear brighten bustling late-night cafés."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "The planet's largest unbroken sea of crimson sand dunes stretches beside sheer desert escarpments, ancient rock-carved oasis tombs, and vibrant western coral reefs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Massive crude petroleum production and petrochemicals lead exports alongside sweeping investments in solar power, futuristic desert megaprojects, logistics ports, and heritage tourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Eid gatherings ring with drumming ardha sword dances and generous feasts, while annual pilgrimage seasons welcome millions dressed in seamless white cloths to two revered sanctuaries."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Sprawling Western Asian desert giant covering roughly four-fifths of a huge arid peninsula, bordered by a long narrow sea westward and a shallow gulf eastward."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A massive chunky shield or tilted boot spanning most of its peninsula—with a long diagonal western shoreline, notched northern desert lines, and broad southern borders."
+      }
+    ],
+    "foodClue": "Long-grain rice perfumed with cardamom, bay leaf, and dried black lime crowns roasted meats, served alongside smoky subterranean-baked mandi and dozens of heirloom date varieties.",
+    "languageClue": "A classical right-to-left Semitic language of sweeping cursive calligraphy anchors religious scholarship worldwide, spoken locally in crisp desert and coastal peninsular dialects."
+  },
+  {
+    "code": "SG",
+    "persona": "An open-air hawker-center chicken-rice cook",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We toss out a brisk \"Hello, eat already?\" at lively morning coffee shops, peppering warm everyday banter with unmistakable little endings like \"lah\" and \"can lah!\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Silky poached chicken over ginger-scented rice with bright chili-garlic sauce shares hawker trays with messy sweet-chili mud crab and crisp coconut-jam toast beside thick dark kopi."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Diners reserve open-air food-court seats by setting a pocket tissue pack on the table, commute on spotless driverless trains, and stroll beneath towering sky-garden canopies."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Lush vertical-garden skyscrapers and glowing glass conservatory domes rise right beside dense equatorial rainforest reserves and hundreds of anchored cargo vessels."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of Earth's busiest container transshipment ports powers global wealth management, semiconductor fabs, biotech labs, and refined fuels—built with virtually zero raw natural resources."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Multicultural streets glow year-round through Lunar New Year parades, fragrant Deepavali flower arches, bustling Hari Raya lantern bazaars, and choreographed August bay fireworks."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Tiny equatorial island city-state in Southeast Asia tucked immediately below the southern tip of a long mainland peninsula, guarding a vital global shipping strait."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "One compact, horizontally stretched diamond-shaped main island barely forty-five kilometers across, ringed by roughly sixty flat offshore islets."
+      }
+    ],
+    "foodClue": "UNESCO-recognized open-air hawker halls serve glossy fragrant chicken rice, peppery pork-rib herbal soup, smoky charred rice noodles, and rich spiced coconut laksa at plastic tables.",
+    "languageClue": "Four official tongues—English, Mandarin, Malay, and Tamil—cross-pollinate into a famously snappy, efficiency-loving local English cadence sprinkled with borrowed particles."
+  },
+  {
+    "code": "LK",
+    "persona": "A misty highland tea-estate plucker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We fold palms near the chest with \"Ayubowan\"—wishing you a long life—or \"Vanakkam,\" accompanied by an affectionate side-to-side head wobble."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Lacy bowl-shaped rice-flour hoppers baked with a soft egg inside join fiery grated coconut sambol, roasted-cinnamon dark curries, and rhythmically chopped street-griddle kottu flatbread."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Locals brew sweet milky highland tea throughout the day, lean from open doorways of slow blue mountain trains, and turn sandy seaside stretches into lively cricket pitches."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Palm-fringed golden surf beaches climb steeply into cool mist-cloaked central tea hills, roaring cascades, ancient cliff-top palace ruins, and wild elephant parks."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "World-prized fragrant black highland tea, sweet true cinnamon quills, glowing blue sapphires, natural rubber, apparel workshops, and coastal wildlife tourism anchor island life."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer torchlight Perahera parades send whip-crackers, fire-twirlers, agile drummers, and richly caparisoned temple elephants marching beneath a full moon, complemented by joyous April solar new-year games."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Lush tropical island republic in South Asia resting just southeast of a colossal subcontinental tip, linked across shallow water by a narrow chain of limestone shoals."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A classic, unmistakable hanging teardrop or pear—tapering to a slender northern point and swelling smoothly into a broad rounded southern curve."
+      }
+    ],
+    "foodClue": "Clanging metal blades chop flatbread, curry, egg, and vegetables on hot street griddles, while home tables overflow with fragrant coconut-milk curries and crisp bowl-shaped rice crepes.",
+    "languageClue": "Two official tongues with famously looping, rounded scripts—Sinhala and Tamil—share road signs and island storytelling alongside everyday English."
+  },
+  {
+    "code": "SY",
+    "persona": "A vaulted-souk olive-soap maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome callers with \"Ahlan wa sahlan\" and a warm \"Marhaba, kifak?\" beside shaded stone courtyard fountains scented with climbing white jasmine."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crisp torpedo-shaped bulgur-and-lamb kibbeh seasoned with pomegranate molasses meets smoky red-pepper walnut muhammara, nutty pistachio phyllo pastries, and creamy chickpea-yogurt fatteh drizzled with sizzling ghee."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Shoppers wander vaulted medieval stone bazaars fragrant with stacked cubes of bay-laurel olive soap and roasted spices, pausing under shaded arcades for brisk games of backgammon."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Terraced Mediterranean olive hills rise across ancient limestone ridges before opening eastward into wide dry plains carved by a broad historic river valley."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Centuries-old olive-and-laurel soap crafting, fragrant green pistachios, rich olive oil, inlaid mother-of-pearl woodwork, cotton weaving, and phosphate deposits reflect enduring local skill."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Eid mornings fill stone alleys with the sweet aroma of date-and-pistachio maamoul cookies stamped in carved wooden molds, joined by springtime blossom fairs and courtyard music."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Historic Eastern Mediterranean country in the Levant of Western Asia, linking a compact fertile western coast to vast dry plains stretching east toward the Euphrates."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A sturdy, slanted diamond or chunky arrowhead—bounded by a short western coastline, a long gentle northern rim, and sharp diagonal desert borders meeting eastward."
+      }
+    ],
+    "foodClue": "Tart pomegranate molasses, toasted walnuts, and fruity sun-dried crimson pepper flakes brighten crisp bulgur shells, layered yogurt-bread casseroles, and delicate ice cream pounded chewy with orchid root.",
+    "languageClue": "A musical Levantine variety of right-to-left Arabic flows through ancient stone courtyards, joined in northern hills and quiet mountain villages by Kurdish and pockets of ancient Aramaic."
+  },
+  {
+    "code": "TJ",
+    "persona": "A high-Pamir apricot-orchard keeper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer \"Salom aleikum\" with the right palm pressed gently over the heart before tearing round patterned flatbread by hand—never with a blade."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Warm flaky flatbread torn into a wide wooden bowl anchors qurutob—drenched in tangy melted yogurt sauce, sizzling linseed oil, caramelized onions, fresh herbs, and bright tomatoes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families dine cross-legged on colorful stitched cotton floor quilts around a low cloth, pouring green tea back and forth three times to blend its warmth before serving."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Over ninety percent dramatic alpine peaks—known as the Roof of the World—cradle turquoise glacier rivers, high windswept passes, and narrow blossom-filled apricot valleys."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Colossal mountain hydroelectric dams power major aluminum smelting, paired with sun-sweetened dried apricots, valley cotton harvests, gold mining, and cross-border worker remittances."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Navruz spring equinox fills mountain squares with wrestling bouts, flute melodies, and steaming cauldrons of sweet sprouted-wheat pudding called sumanak stirred overnight by singing women."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Compact, completely landlocked Central Asian mountain republic tucked high into the Pamir range along lofty borders meeting towering Himalayan spurs to the east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An intricately jagged, crooked wing or claw—broadest across its lofty southeastern mountains, pinched tightly at its waist, and hooking a narrow arm into a fertile northern valley."
+      }
+    ],
+    "foodClue": "Torn buttery flatbread steeped in sour melted cheese-curd broth and topped with fresh herbs shares communal wooden bowls alongside celebratory carrot-and-mutton plov.",
+    "languageClue": "A lyrical highland sibling of classical court poetry uniquely written in Cyrillic rather than right-to-left calligraphy, echoing across soaring mountain valleys alongside ancient Pamiri dialects."
+  },
+  {
+    "code": "TH",
+    "persona": "A midnight wok-noodle cart cook",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We greet guests with \"Sawasdee krub\" or \"Sawasdee ka,\" pressing palms together in a graceful wai bow paired with an easy, reassuring smile."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fragrant hot-and-sour lemongrass shrimp soup joins crunchy pounded green-papaya salad, tamarind-bright stir-fried rice noodles with crushed peanuts, and sweet ripe mango over glossy coconut sticky rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Shoes stay neatly outside temple halls and homes, voices remain calm under the easygoing \"mai pen rai\" ethos, and zippy three-wheeled tuk-tuks weave through neon night markets."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Misty teak-forested northern hills and glittering gilded temple spires descend across lush central rice plains to dramatic vertical limestone towers rising straight from emerald bays."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Fragrant jasmine rice and natural rubber lead farm exports alongside Southeast Asia's premier auto-assembly hub, electronics factories, and globally magnetic culinary and beach tourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Mid-April Songkran turns sweltering streets into joyful water-splashing arenas, while November's Loy Krathong sends candlelit banana-leaf floats drifting downriver under rising sky lanterns."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mainland Southeast Asian crossroads curving around a warm southern gulf before extending down a long narrow peninsula separating two tropical seas."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Famously shaped like an elephant's head in profile—a broad rounded northern and eastern ear and brow, dangling a long slender southern trunk down a narrow peninsula."
+      }
+    ],
+    "foodClue": "Every bite balances fiery bird's-eye chili, tart lime, salty fish sauce, and palm sugar—whether in velvety green coconut curry, pounded papaya salad, or fragrant herb soups.",
+    "languageClue": "A five-tone Kra-Dai language written left-to-right in a looping, space-free script where vowels perch above, below, before, or after each ornate consonant."
+  },
+  {
+    "code": "TL",
+    "persona": "A highland shade-coffee grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer a cheerful \"Bondia\" or \"Di'ak ka lae?\"—Are you well?—often draping honored guests in a brightly striped handwoven ceremonial tais sash."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hearty highland batar daan simmers whole corn kernels with mung beans and sweet pumpkin, served alongside charcoal-grilled coastal fish basted in tangy tamarind-chili sauce."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Village artisans weave bold striped tais fabrics on backstrap looms while steep-roofed stilt sacred houses called uma lulik stand watch over misty mountain hamlets."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rugged misty eucalyptus ridges drop sharply into some of Earth's richest coral dive waters, ringed by quiet pebble bays and rugged white-sand coves."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore seabed petroleum and gas reserves complement prized organic shade-grown mountain Arabica coffee, fragrant sandalwood heritage, vanilla pods, and untouched marine ecotourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Village dancers beat small hand-held baba drums while swaying in vivid woven sashes for May independence celebrations and candlelit hilltop feast-day processions."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Asia's youngest sovereign republic, occupying the rugged eastern end of a mountainous archipelago island southeast of the main Southeast Asian chain, just across a warm sea from northern Australia."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A crooked, tapering eastern half of a diagonal island pointing northeast, plus a small detached western coastal enclave and two modest offshore islands."
+      }
+    ],
+    "foodClue": "Comforting corn-and-pumpkin stews pair with smoky roasted cassava, spicy tamarind-brushed mackerel, and strong aromatic mountain coffee brewed fresh in cool highland mist.",
+    "languageClue": "Two official languages—indigenous Austronesian Tetum and Portuguese—both use the Latin alphabet, sharing mountain markets with dozens of local village tongues."
+  },
+  {
+    "code": "TR",
+    "persona": "A strait-side tulip-glass tea brewer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome visitors with \"Merhaba\" and \"Hoş geldiniz,\" pouring ruby-red black tea into tulip-shaped glasses and sending friends off with \"Güle güle\"—go smiling."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Vertical spits of sizzling shaved lamb wrap into warm bread beside razor-crisp spiced meat flatbreads (lahmacun), smoky yogurt eggplant dips, pistachio baklava, and chewy fruit lokum."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Friends read playful fortunes from dark coffee grounds inside upturned porcelain cups, hang blue-glass evil-eye charms over doorways, and doting neighborhoods care for roaming street cats."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Volcanic fairy chimneys and chalk-white terraced thermal pools lie between pine-scented turquoise Mediterranean bays and misty emerald Black Sea tea hills."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "The planet's largest hazelnut and dried-apricot harvests join major automotive and appliance plants, woven rugs and cotton textiles, aerospace manufacturing, and immense cultural beach tourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Sweet post-Ramadan \"Sugar Feast\" visits fill trays with syrupy pastries, while summer brings olive-oil-slicked grass wrestling bouts and energetic folk circles led by booming drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Transcontinental Western Asian powerhouse straddling two continents across a pair of narrow strategic straits linking the Black Sea to the Mediterranean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A bold, roughly rectangular east-west peninsula—deeply scalloped along its western coast, topped by a small European corner across narrow straits, and rising into high eastern peaks."
+      }
+    ],
+    "foodClue": "Generous weekend breakfasts overflow with sesame-crusted rings, salty white cheese, honeyed clotted cream, and spiced tomato eggs before evening tables light up with charcoal kebabs and syrupy pastries.",
+    "languageClue": "A crisp, vowel-harmonizing agglutinative tongue builds whole phrases by chaining suffixes onto one root, written in a phonetic Latin alphabet featuring both dotted and dotless i's."
+  },
+  {
+    "code": "TM",
+    "persona": "A crimson-medallion desert carpet weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer \"Salam aleýkum\" and a friendly \"Gowumy?\" before slicing cool sun-sweetened desert melons and pouring steaming bowls of green tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crumbly flatbread torn into rich lamb-and-onion broth makes hearty dograma, joining fragrant carrot-and-mutton palaw, crescent fried meat dumplings, and clay-oven pumpkin pies."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Artisans knot deep crimson geometric wool carpets honored right on our flag, breeders groom gleaming metallic-coated desert horses, and elders sport tall shaggy sheepskin telpek hats."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Vast golden-black sand dunes cover four-fifths of the horizon—hiding a fiery gas crater burning for decades—between sheer western canyon cliffs, marble avenues, and an inland sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Some of Earth's richest natural gas fields piped across Eurasia pair with vast irrigated cotton harvests, intricate wool rugs, fine textiles, and prized golden-coated horses."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring equinox Novruz feasts precede late-summer Melon Day honoring dozens of fragrant local varieties and festive April parades showcasing shimmering Akhal-Teke stallions."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mostly desert, landlocked Central Asian republic without open-ocean access, stretching eastward from the salty Caspian shore toward the Oxus river and dry southern ranges."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, tilted crescent or leaning croissant—curved along its western inland-sea coast with a huge round lagoon, stretching diagonally southeast into arid steppes."
+      }
+    ],
+    "foodClue": "Torn round clay-oven loaves soaked in steaming mutton broth and sweet raw onion share desert tables with crisp herb-stuffed crescents and honey-sweet late-summer melons.",
+    "languageClue": "An Oghuz steppe language written in a tailored Latin script featuring distinct curved and accented vowels, carrying lyrical oral epics accompanied by the two-stringed dutar lute."
+  },
+  {
+    "code": "AE",
+    "persona": "A golden-dune heritage falconer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"As-salamu alaykum\" and \"Marhaba,\" with traditional men's greetings sometimes marked by a friendly nose-to-nose tap before sharing pale cardamom coffee and sweet dates."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Breakfast pairs sweet saffron-cardamom vermicelli topped with a thin omelet (balaleet), while dinners bring spiced lamb machboos, grilled gulf kingfish, and warm syrup-drizzled dough puffs."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Scorching summers move into airy glass promenades while crisp winter weekends draw families into red desert dunes for falconry, camel races, and starlit campfire gatherings."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sweeping apricot dunes and rugged eastern mountains frame turquoise mangrove lagoons, palm-shaped reclaimed coastal islands, and the world's tallest needle-like glass skyscraper."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Major hydrocarbon output powers a global crossroads of megahub aviation, deep-water shipping ports, financial free zones, desert solar parks, and ambitious Mars space missions."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "December federation festivities light futuristic skylines with choreographed drone swarms alongside rhythmic traditional al-ayyala cane dances and lively Ramadan night markets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Federation of seven coastal sheikhdoms along the southeastern rim of Western Asia's great desert peninsula, facing two warm gulfs beside a vital narrow strait."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A graceful upward-curving coastal hook sweeping northeast along a shallow island-dotted gulf to a sharp mountainous point, backed by crisp angular desert borders."
+      }
+    ],
+    "foodClue": "Sweet-and-savory saffron breakfast noodles crown traditional hospitality alongside slow-spiced black-lime rice platters, tender braised meats, and warm date-syrup glazed luqaimat.",
+    "languageClue": "A warm Gulf variety of right-to-left Semitic script serves as the official tongue while English, Hindi, Tagalog, and dozens more echo across extraordinarily cosmopolitan towers."
+  },
+  {
+    "code": "UZ",
+    "persona": "A cobalt-tile oasis silk dyer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"Assalomu alaykum\" with the right hand gently over the chest before offering a patterned porcelain bowl filled just halfway so your green tea stays piping hot."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Giant cast-iron cauldrons steam fragrant plov layered with golden carrots, chickpeas, sweet raisins, and tender lamb, joined by blistered clay-oven samsa pies and round stamped sesame loaves."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighbors lounge outdoors on elevated wooden daybed platforms called tapchan draped in silk cushions, sipping tea beside juicy grapes and wearing luminous hand-dyed ikat robes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Vast red-sand deserts open onto fertile green river oases where gleaming turquoise-ribbed medieval domes and cobalt tilework courtyards shimmer beneath clear skies."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Major gold, uranium, and natural gas extraction runs beside thriving cotton textiles, mulberry silk weaving, orchard cherries and melons, and revived Silk Road heritage tourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Navruz spring equinox bubbles with overnight cauldrons of sweet sprouted-wheat sumalak, followed by fragrant summer melon festivals and colorful oasis craft and silk fairs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "One of only two doubly landlocked countries on Earth, positioned at the heart of Central Asia between two historic rivers flowing from eastern peaks toward a vanished inland sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A wide, gnarled horizontal shape—a broad flat rectangular desert plateau in the west pinching through a narrow waist and flaring eastward into a forked mountain valley."
+      }
+    ],
+    "foodClue": "Slow-steamed cauldron rice perfumed with cumin and yellow carrots headlines every wedding and noon rush, flanked by crispy flaky meat turnovers and chewy hand-pulled noodle stews.",
+    "languageClue": "A Karluk Turkic national language written in a crisp Latin alphabet—with older Cyrillic still visible on signs—links ancient oasis poetry with lively bazaar chatter."
+  },
+  {
+    "code": "VN",
+    "persona": "A sidewalk iced-coffee and pho vendor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We say \"Xin chào\" paired with family-style kinship titles chosen by age—older sister, younger brother, uncle—before pouring pale jasmine tea or slow-dripped iced coffee."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Star-anise-scented rice-noodle pho piled with fresh herbs meets crusty airy baguettes stuffed with pickled daikon and savory pork, plus translucent shrimp spring rolls."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Locals perch on knee-high plastic sidewalk stools for steaming dawn soup, weave smoothly through humming rivers of motorbikes, and swirl thick dark coffee over sweet condensed milk."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering emerald limestone pillars rise straight from a misty northern bay, cascading southward past stepped northern rice terraces, lantern-lit river towns, and a lush labyrinthine delta."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Fast-growing electronics, smartphone, footwear, and garment manufacturing thrive alongside world-leading robusta coffee, black pepper, cashew nut, and fragrant rice exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Tết lunar new year brightens homes with pink peach branches up north and golden apricot blooms down south, square banana-leaf sticky-rice cakes, and crisp lucky red envelopes."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Elongated Southeast Asian coastal nation hugging the entire eastern rim of the mainland peninsula along a warm tropical sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An unmistakable slender, graceful S-curve—flared wide across its rugged northern highlands, pinched razor-thin along a narrow central coast, and curving out into a broad southern delta."
+      }
+    ],
+    "foodClue": "Fresh mint, basil, lime, and crisp bean sprouts brighten aromatic charred-ginger noodle broths, smoky grilled-pork noodle bowls, and crackly herb-packed banh mi sandwiches.",
+    "languageClue": "A six-tone Austroasiatic tongue uniquely written in a Latin alphabet crowned with stacked accent marks indicating both distinct vowel qualities and rising, dipping, or sharp tones."
+  },
+  {
+    "code": "YE",
+    "persona": "A cliffside terraced-coffee grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome guests with \"As-salamu alaykum\" and \"Kaif halak?\" while pouring steaming qishr—fragrant roasted coffee-husk tea spiced warmly with ginger and cardamom."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Bubbling stone-pot saltah crowns savory meat stew with frothy whipped fenugreek foam scooped up in giant puffed flatbread, alongside smoky pit-baked spiced mandi rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Men tuck a curved ornamental jambiya dagger into embroidered wide belts, gathering in sunlit upper rooms with stained-glass fanlights for long afternoon talk over ancient hillside coffee terraces."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering multi-story mud-brick desert towers and cliff-clinging stone mountain villages watch over arid canyon wadis, plus a remote island famed for umbrella-crowned dragon's blood trees."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Historic mountain highland coffee that gifted the world the name \"mocha\" joins prized golden sidr tree honey, coastal fishing fleets, and oil and gas fields."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Joyous Eid mornings ring with rhythmic bar'a dagger dances performed by circles of men in mountain squares, accompanied by flaky honey-drenched layered bint al-sahn pastries."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Southwestern corner of Western Asia's huge desert peninsula, commanding a long southern open gulf and the strategic narrow strait opening into the Red Sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A chunky, slightly angled southern corner rectangle—straight desert frontiers to the north, a short western Red Sea coast, a long scalloped southern shore, and a striking southeastern island."
+      }
+    ],
+    "foodClue": "Piping-hot black soapstone bowls of whipped fenugreek-topped stew arrive with blistered layered flatbreads, fiery chili-coriander zhug relish, and honey-drizzled flaky celebration cakes.",
+    "languageClue": "Ancient, richly poetic southern dialects of right-to-left Arabic retain classical vocabulary lost elsewhere, joined on rugged coasts and a remote island by rare Modern South Arabian tongues."
+  },
+  {
+    "code": "PS",
+    "persona": "An heirloom olive-grove presser",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We welcome visitors with \"As-salamu alaykum\" and the heartfelt \"Ahlan wa sahlan\"—you have come to family and smooth ground—before serving fragrant sage tea or cardamom coffee."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Sumac-crusted roasted chicken piled over caramelized onions and olive-oil flatbread (musakhan) shares family spreads with upside-down spiced rice maqluba and crisp orange-hued cheese kunafa."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Generations embroider intricate crimson-and-black cross-stitch tatreez motifs onto heirloom garments, unite every October to hand-harvest gnarled olive boughs, and dance joyous stomping dabke lines."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Pale limestone hills striped with ancient dry-stone terraces and silver-green olive groves drop east toward desert valleys and a salty rift lake, paired with a sandy Mediterranean shore."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Cold-pressed heirloom olive oil, traditional pure olive-oil bar soap, hand-carved olivewood crafts, blue-and-white glazed ceramics, citrus and date harvests, and fine embroidery sustain livelihoods."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn olive-harvest days echo with traditional folk songs beneath ancient trees, while generous Eid feasts pass trays of date-filled semolina maamoul cookies across every doorway."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Historic Levantine homeland in Western Asia composed of two separated areas—one across rugged limestone hills west of a rift river, the other along a short Mediterranean coast."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two disconnected territories—a larger kidney-bean-shaped highland interior carved into a neighboring plateau, plus a narrow rectangular coastal ribbon along the southeastern Mediterranean."
+      }
+    ],
+    "foodClue": "Dramatic upside-down pots of spiced rice, golden cauliflower, and tender meat are flipped tableside beside tangy sumac flatbreads, smoky green roasted wheat, and warm sweet cheese pastry.",
+    "languageClue": "A lyrical Levantine dialect of right-to-left Arabic rich in rural harvest proverbs and storytelling traditions fills sunlit hillside markets and coastal lanes."
+  },
+  {
+    "code": "TW",
+    "persona": "A neon night-market bubble-tea shaker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "We offer \"Ni hao\" or a warm local \"Jia ba buay?\"—Have you eaten full yet?—with an easy bow across bustling morning breakfast counters and neighborhood tea stalls."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Rich star-anise braised beef noodle soup joins crispy five-spice chicken cutlets, chewy tapioca pearls bobbing in creamy iced milk tea, pungent crisp fermented tofu, and savory braised-pork rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings unfold strolling glowing night markets from snack stall to stall, listening for classical tunes played by neighborhood recycling trucks, and steeping oolong leaves in tiny clay pots."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A dramatic spine of forested peaks soaring near four thousand meters drops into sheer marble river gorges, steaming volcanic hot springs, misty tea terraces, and Pacific cliffs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "The planet's premier advanced semiconductor foundries run alongside precision computer hardware, high-end bicycles, machine tools, and world-celebrated high-mountain oolong teas."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Lunar New Year reunions lead into luminous Lantern Festival nights when glowing paper sky lanterns drift over hillside train tracks, followed by thundering June dragon-boat races."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Subtropical mountainous island in East Asia straddling the Tropic of Cancer, separated from the continental mainland by a narrow western strait and washed eastward by the Pacific."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An unmistakable plump upright sweet potato or leaf—smooth along its flat western coastal plain, steepest along its rugged eastern mountain shore, ringed by tiny offshore islets."
+      }
+    ],
+    "foodClue": "Night-market alleys serve chewy tapioca milk tea, flaky scallion pancakes, steaming oyster omelets, and comforting bowls of aromatic soy-braised minced pork over white rice.",
+    "languageClue": "A tonal East Asian national tongue written in ornate traditional logographic characters shares lively streets with resonant coastal Hokkien, Hakka, and diverse indigenous Austronesian mountain languages."
+  }
+]

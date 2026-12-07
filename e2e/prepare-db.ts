@@ -20,7 +20,40 @@ if (!existsSync(resolve(root, "dist/server/wrangler.json"))) {
   process.exit(1);
 }
 rmSync(stateDir, { recursive: true, force: true });
-execFileSync(wrangler, ["d1", "migrations", "apply", "originlegame", "--local", "--persist-to", stateDir], { cwd: root, stdio: "inherit" });
+const migrationDir = resolve(root, "db/migrations");
+for (const requiredMigration of ["0001_init.sql", "0002_game_stats_and_challenges.sql"]) {
+  if (!existsSync(resolve(migrationDir, requiredMigration))) {
+    console.error(`Missing required migration: db/migrations/${requiredMigration}`);
+    process.exit(1);
+  }
+}
+const wranglerEnv = { ...process.env, CI: "1" };
+execFileSync(wrangler, ["d1", "migrations", "apply", "originlegame", "--local", "--persist-to", stateDir], {
+  cwd: root,
+  stdio: "inherit",
+  env: wranglerEnv,
+});
+const tableCheck = execFileSync(
+  wrangler,
+  [
+    "d1",
+    "execute",
+    "originlegame",
+    "--local",
+    "--persist-to",
+    stateDir,
+    "--json",
+    "--command",
+    "SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('puzzles', 'daily_score_buckets', 'grid_cell_picks', 'ugc_challenges') ORDER BY name;",
+  ],
+  { cwd: root, encoding: "utf8", env: wranglerEnv },
+);
+for (const table of ["puzzles", "daily_score_buckets", "grid_cell_picks", "ugc_challenges"]) {
+  if (!tableCheck.includes(table)) {
+    console.error(`Expected migrated D1 table "${table}" was not found after applying migrations.`);
+    process.exit(1);
+  }
+}
 
 const quote = (value: string | null) => (value === null ? "NULL" : `'${value.replace(/'/g, "''")}'`);
 const today = gameDateAt(new Date());
@@ -41,4 +74,8 @@ for (const offset of [0, 1, 2]) {
 mkdirSync(resolve(root, ".wrangler"), { recursive: true });
 const file = resolve(root, ".wrangler/e2e-seed.sql");
 writeFileSync(file, statements.join("\n"));
-execFileSync(wrangler, ["d1", "execute", "originlegame", "--local", "--persist-to", stateDir, "--file", file], { cwd: root, stdio: "inherit" });
+execFileSync(wrangler, ["d1", "execute", "originlegame", "--local", "--persist-to", stateDir, "--file", file], {
+  cwd: root,
+  stdio: "inherit",
+  env: wranglerEnv,
+});

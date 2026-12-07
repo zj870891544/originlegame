@@ -11,7 +11,7 @@ export function Awaiting({ state, placement }: { state: TodayState; placement: "
   const { today, ok, latestReleased } = state;
   const hiatus = isConfirmedHiatus(state);
   return (
-    <div className="sheet p-5 sm:p-7" role="status" {...PENDING_PUZZLE_ATTRIBUTES}>
+    <div className="sheet p-5 sm:p-7" role="status" {...(hiatus ? {} : PENDING_PUZZLE_ATTRIBUTES)}>
       <p className="font-display text-[1.5rem] font-semibold">
         {hiatus ? "Originle is on hiatus" : "Today's Originle puzzle is unavailable"}
       </p>
@@ -35,8 +35,22 @@ export function Awaiting({ state, placement }: { state: TodayState; placement: "
         </p>
       ) : null}
       <div className="mt-5 flex flex-wrap gap-3">
-        <Link href="/archive" className="btn btn-primary">Replay past puzzles</Link>
-        {hiatus ? <PatternHackerLink placement={placement} className="btn btn-ghost" /> : null}
+        {hiatus ? (
+          <>
+            <Link href="/play" className="btn btn-primary" data-ga-event="hiatus_play_click">
+              Play today&apos;s free mystery
+            </Link>
+            <Link href="/play/unlimited" className="btn btn-ghost">
+              Unlimited mode
+            </Link>
+            <Link href="/archive" className="btn btn-ghost">
+              Replay past puzzles
+            </Link>
+            <PatternHackerLink placement={placement} className="btn btn-ghost" />
+          </>
+        ) : (
+          <Link href="/archive" className="btn btn-primary">Replay past puzzles</Link>
+        )}
       </div>
     </div>
   );

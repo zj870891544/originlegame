@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { DossierGame } from "@/components/game/DossierGame";
 import { PlayOfficial } from "@/components/puzzle/PlayOfficial";
 import { Faq } from "@/components/shared/Faq";
 import { JsonLd } from "@/components/shared/JsonLd";
@@ -8,13 +9,14 @@ import { CLUES, GUESSES, MAX_SCORE } from "@/lib/official/scoring";
 import { originleGameJsonLd } from "@/lib/seo/jsonld";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { officialUrl } from "@/lib/seo/site";
+import { gameDateAt } from "@/lib/time/game-day";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Guess Where Someone Is From Game: Meet Originle",
+  title: "Guess Where I'm From Game — Play Free Daily & Unlimited",
   description:
-    "The game where you watch a real person talk and guess which country they're from is Originle. What it is, where to play it free, how it works, and how to read the clues.",
+    "Play a free 'Guess Where I'm From' country game right in your browser — 8 progressive cultural clues, 3 tries, unlimited rounds & friend challenges — plus the full Originle guide and archive.",
   path: "/guess-where-im-from-game",
 });
 
@@ -66,30 +68,97 @@ const FAQ = [
     answer: "Yes. The game keeps an archive of every past guest, playable with the same three guesses. Our archive has hints and the answer for each one.",
   },
   {
+    question: "What is the 'Where am I from?' game where you guess the person's country?",
+    answer:
+      "The viral video version is Originle (originle.io), which paused on hiatus after 31 daily guests on November 4, 2026. Right at the top of this page you can also play Passport Dossier — our free daily and unlimited cultural country guessing game using the same progressive-clue, 3-guess, border-distance format, or build a custom link so friends can guess where you're from.",
+  },
+  {
     question: "Can I be a guest on Originle?",
     answer: "Yes. The game's Questions panel has a sign-up link for would-be guests, and Originle says it pays $25 to each guest it selects.",
   },
 ];
 
 export default function GuessWhereImFromPage() {
+  const today = gameDateAt(new Date());
   return (
     <PageShell
       path="/guess-where-im-from-game"
-      crumbName="Guess where someone is from"
-      title="The game where you guess where someone is from"
+      crumbName="Guess where I'm from game"
+      title="Guess where someone is from — play free right here"
       lead={
         <>
-          Saw someone on a stream or in a clip watching a stranger talk, then guessing their country? That game is almost certainly{" "}
-          <strong>Originle</strong>, and it&apos;s free to play at originle.io.
+          Looking for the <strong>&ldquo;Where am I from?&rdquo;</strong> country guessing game? Play today&apos;s free 8-clue cultural mystery
+          right below with zero sign-up, or scroll down for the complete guide to <strong>Originle</strong> (the viral video game at originle.io)
+          and its 31-guest archive.
         </>
       }
     >
+      <div className="mb-10 min-w-0">
+        <DossierGame mode="daily" initialGameDate={today} showPlaylistBar />
+      </div>
+
+      <section aria-labelledby="play-now-here" className="sheet mb-12 border-teal/40 p-5 sm:p-7">
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div className="min-w-0 max-w-[60ch]">
+            <p className="text-xs font-bold uppercase tracking-wider text-teal">Keep playing · Free in your browser</p>
+            <h2 id="play-now-here" className="heading mt-1">
+              More &ldquo;Guess Where I&apos;m From&rdquo; modes &amp; friend challenges
+            </h2>
+            <p className="mt-2 muted">
+              Finished today&apos;s mystery? Switch to endless practice across all 197 countries, focus on food or language clues, or send friends a custom link to guess your own roots.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2.5">
+            <Link href="/play/unlimited" className="btn btn-primary">
+              Play Unlimited Mode
+            </Link>
+            <Link href="/play/create" className="btn btn-ghost">
+              Challenge friends
+            </Link>
+          </div>
+        </div>
+        <ul className="mt-6 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+          <li className="flex flex-col rounded-md border border-rule bg-paper p-4">
+            <h3 className="font-display text-lg font-semibold">
+              <Link href="/play/unlimited" className="inline-link">Unlimited Country Mystery</Link>
+            </h3>
+            <p className="mt-1.5 text-sm muted">
+              Play back-to-back cultural dossiers across all 197 countries with continent filters and endless streak tracking.
+            </p>
+          </li>
+          <li className="flex flex-col rounded-md border border-rule bg-paper p-4">
+            <h3 className="font-display text-lg font-semibold">
+              <Link href="/play/food" className="inline-link">Guess by Food</Link>
+            </h3>
+            <p className="mt-1.5 text-sm muted">
+              Identify countries strictly from signature dishes, spices, street snacks, and culinary traditions.
+            </p>
+          </li>
+          <li className="flex flex-col rounded-md border border-rule bg-paper p-4">
+            <h3 className="font-display text-lg font-semibold">
+              <Link href="/play/language" className="inline-link">Guess by Language</Link>
+            </h3>
+            <p className="mt-1.5 text-sm muted">
+              Read scripts, everyday greetings, and linguistic clues to pinpoint the country behind the words.
+            </p>
+          </li>
+          <li className="flex flex-col rounded-md border border-rule bg-paper p-4">
+            <h3 className="font-display text-lg font-semibold">
+              <Link href="/play/create" className="inline-link">Challenge Friends</Link>
+            </h3>
+            <p className="mt-1.5 text-sm muted">
+              Create your own &ldquo;guess where I&apos;m from&rdquo; clue card for any of 197 countries and share a link in seconds.
+            </p>
+          </li>
+        </ul>
+      </section>
+
       <nav aria-label="Start with Originle" className="mb-10 flex flex-wrap gap-3">
-        <a href={officialUrl("/", "guess_where_from_intro")} className="btn btn-primary" target="_blank" rel="noopener" data-ga-event="official_link_click">
-          Play at originle.io
+        <a href={officialUrl("/", "guess_where_from_intro")} className="btn btn-ghost" target="_blank" rel="noopener" data-ga-event="official_link_click">
+          Visit official originle.io archive
         </a>
         <Link href="/hints" className="btn btn-ghost">Today&apos;s Originle hints</Link>
-        <Link href="/archive" className="btn btn-ghost">Browse past guests</Link>
+        <Link href="/archive" className="btn btn-ghost">Browse 31 past Originle guests</Link>
       </nav>
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
         <div className="min-w-0 space-y-16">

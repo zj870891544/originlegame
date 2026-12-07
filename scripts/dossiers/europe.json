@@ -1,0 +1,2210 @@
+[
+  {
+    "code": "AL",
+    "persona": "A cobbled-bazaar coffee roaster",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors greet you with 'Mirëdita' or the poetic 'Tungjatjeta'—literally wishing you a long life—before insisting you sit for an espresso."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Clay dishes of 'tavë kosi' pair tender baked lamb and rice beneath a tangy, soufflé-like yogurt custard seasoned with garlic and oregano."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "At dusk, entire towns stroll arm-in-arm during the 'xhiro,' guided by the ancestral 'besa' code that treats every traveler as an honored guest."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Jagged northern limestone peaks drop down to olive-cloaked stone hill towns, turquoise southern coves, and thousands of mossy Cold War concrete bunkers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Sun-soaked coastal tourism, mountain river hydropower, chromium mining, footwear workshops, and wild sage and oregano harvested across rocky slopes drive daily trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each March on 'Dita e Verës,' families tie red-and-white 'verore' bracelets for luck, bake cornmeal 'ballokume' cookies, and gather for multi-voice folk polyphony."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Stretches along the western edge of the Balkan Peninsula, facing the Adriatic and Ionian Seas across a narrow strait from a boot-shaped neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A slender, upright vertical silhouette tilted slightly northwest-to-southeast, broader across its rugged northern highlands and tapering neatly toward its southern coastal strait."
+      }
+    ],
+    "foodClue": "Flaky spiral 'byrek' pies stuffed with wild greens or salty curd, bubbling clay-pot 'fërgesë' of roasted peppers and cheese, and crisp grape 'raki' poured at dusk.",
+    "languageClue": "Forms its own solitary branch of the Indo-European family in Latin script, pairing digraphs like 'dh,' 'gj,' and 'xh' with the muted vowel 'ë.'"
+  },
+  {
+    "code": "AD",
+    "persona": "A high-pass ski patroller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Shopkeepers and trail hikers trade a crisp 'Bon dia' in the morning and 'Adéu' at sunset, switching smoothly between three neighboring tongues."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming winter bowls of 'escudella' simmer pork, sausage, chickpeas, and giant pasta shells into a mountain stew built for freezing pass winds."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Winter mornings start by clipping into skis minutes from home, followed by duty-free errands along stone streets and evening walks past Romanesque chapels."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Deep glacial valleys slice through the eastern Pyrenees, lined with dry-stone terraces, pine-rimmed tarns, and jagged granite ridges towering past 2,900 meters."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-altitude ski resorts, thermal mineral spas, duty-free retail arcades, cross-border finance, and heritage valley tobacco curing sustain this mountain principality."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "On summer solstice eve, villagers whirl blazing 'falles' fireballs in glowing circles through stone plazas before dancing traditional 'sardana' rings at August fairs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked microstate tucked high in the eastern Pyrenees, wedged neatly between two much larger Western European neighbors to its north and south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, ragged mountain polygon resembling a tilted cushion or broad diamond, deeply notched around its rim by alpine passes and rushing valleys."
+      }
+    ],
+    "foodClue": "Stone 'bordes' taverns serve pan-fried 'trinxat' of winter cabbage, potato, and crisp bacon beside grilled river trout and fresh 'mel i mató' honeyed curd.",
+    "languageClue": "The only sovereign state whose sole official tongue is a Pyrenean-Mediterranean Romance language, spotted by its raised-dot 'l·l' spelling and warm 'Bon dia' greetings."
+  },
+  {
+    "code": "AT",
+    "persona": "A marble-table coffeehouse waiter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Polite strangers open with 'Grüß Gott,' close friends trade 'Servus' for both hello and goodbye, and coworkers chorus 'Mahlzeit!' every noon."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Slow-simmered 'Tafelspitz' beef arrives in clear broth with chive sauce and apple-horseradish, sharing Sunday menus with crisp golden breaded cutlets and lingonberry jam."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Locals linger for hours over one frothy 'Melange' coffee and a cold water glass at marble-topped cafés, reading newspapers clipped into bentwood frames."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Snow-crowned Eastern Alpine peaks tower over emerald glacial lakes, terraced Danube wine slopes, green pastures, and onion-domed baroque abbeys."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Precision industrial machinery, year-round Alpine tourism, renewable hydroelectricity, sustainable forestry, specialty steel, and world-renowned classical concert traditions keep workshops humming."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Winter brings formal waltz balls and clanging, horned 'Krampus' parades through snowy alleys, while warm months fill baroque halls with landmark opera festivals."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked Central European crossroads straddling the Danube and Eastern Alps, bordered by eight neighbors from Alpine west to Pannonian east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An elongated east-to-west silhouette like a sideways tadpole or frying pan, with a narrow Alpine handle stretching west and a broad rounded body eastward."
+      }
+    ],
+    "foodClue": "Paper-thin 'Apfelstrudel' dusted with icing sugar, caramelized shredded 'Kaiserschmarrn' pancakes with plum compote, and peppery 'Grüner Veltliner' poured at hillside 'Heuriger' taverns.",
+    "languageClue": "Everyday chat flows in a musical Alpine variety of a major Central European tongue, replacing stiff salutations with 'Servus' and softening nouns with playful '-erl' endings."
+  },
+  {
+    "code": "BY",
+    "persona": "A birch-forest linen weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends wave with 'Pryvitannie' or a warm 'Dobry dzień' across leafy courtyards, thanking neighbors with a crisp 'Dziakuj.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Grated potato 'draniki' pancakes sizzle golden in cast-iron skillets, served piping hot beside thick sour cream or clay-pot 'machanka' pork gravy."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Autumn weekends pull families into birch groves with wicker baskets for boletus mushrooms and wild cranberries, followed by birch-twig steam baths at rural 'dachas.'"
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Broad flat plains weave past glassy glacial lakes, misty lowland marshes, and primeval oak-and-spruce forest where Europe's heaviest wild bison still roam."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Giant mining dump trucks, farm tractors, potash fertilizers, fine flax linen textiles, dairy farms, timber mills, and software hubs anchor production."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "On 'Kupalle' midsummer night, celebrants weave wildflower wreaths to float down dark rivers, leap glowing bonfires, and search forests for a mythical fern blossom."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A flat, landlocked Eastern European country bordered by five neighbors, forming a gentle watershed between rivers bound for the Baltic and Black Seas."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, compact diamond or rounded maple-leaf polygon, gently scalloped along its northern lake district and jutting out to a blunt southwestern corner."
+      }
+    ],
+    "foodClue": "Chilled ruby-pink 'khaladnik' beet soup studded with dill and egg, crisp-edged 'draniki' potato pancakes, and baked 'babka' potato casserole laced with smoky bacon.",
+    "languageClue": "Two official East Slavic tongues share Cyrillic script here, with the native speech standing out through its distinctive curved 'ў' letter and soft 'dz' cadence."
+  },
+  {
+    "code": "BE",
+    "persona": "A cobblestone-square waffle maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A morning 'Goedendag' in northern canal towns turns into 'Bonjour' across the southern hills, with a quiet pocket of 'Guten Tag' along the eastern border."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming iron pots of celery-simmered mussels arrive alongside cones of twice-fried crisp 'frites' topped with rich mayonnaise and dark-ale 'carbonnade' beef stew."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Locals debate the best neighborhood 'fritkot' stand, insist every Trappist abbey beer be poured into its exact branded chalice, and line cobbled lanes for spring cycling classics."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Flat North Sea polders and stepped-gable brick guildhalls in the north rise smoothly into misty, winding river valleys and dense Ardennes pinewoods to the south."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Diamond cutting and major maritime port logistics, pharmaceuticals, specialty chemicals, fine chocolate ateliers, monastic brewing, and European diplomatic hubs keep towns buzzing."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Pre-Lent carnivals parade ostrich-plumed 'Gilles' tossing blood oranges to cheering crowds, while summer squares occasionally bloom beneath intricate floral carpets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A compact Western European crossroads opening onto a short North Sea coast and bordered by four neighbors across the Scheldt and Meuse basins."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tidy, tilted triangular wedge pointing southeast, bordered by a smooth diagonal northwestern shoreline and a narrow forested tail dipping south."
+      }
+    ],
+    "foodClue": "Caramelized pearl-sugar street waffles, glossy praline chocolates filled with hazelnut ganache, and spiced 'speculoos' biscuits tucked beside every afternoon coffee cup.",
+    "languageClue": "Three official tongues meet along crisp internal borders: a northern Low Countries tongue, a Western Romance speech in the south, and a small eastern border community."
+  },
+  {
+    "code": "BA",
+    "persona": "A copper-alley coffee smith",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Bazaar artisans greet guests with 'Dobar dan' or a warm 'Bujrum'—meaning 'please, make yourself at home'—before reaching for a long-handled copper pot."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Chargrilled spiced meat links called 'ćevapi' nestle inside steamy 'somun' flatbread with chopped onion and velvety 'kajmak' cream, beside spiral phyllo pies."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Unhurried afternoons unfold over thick copper-pot 'džezva' coffee poured with a dipped sugar cube; rushing a cup here misses the whole point of company."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Emerald karst rivers rush beneath high arched Ottoman stone bridges, framed by steep Dinaric pine slopes, thundering travertine waterfalls, and hillside red-tiled quarters."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Mountain hydroelectricity, timber and solid-wood furniture workshops, metalwork, traditional hammered copperware, coal mining, and growing heritage and rafting tourism support local livelihoods."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Brave summer divers plunge from centuries-old limestone bridge arches into icy green currents, while late August brings celebrated regional cinema to lantern-lit stone courtyards."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Occupies the rugged mountainous heart of the western Balkans, nearly landlocked save for a brief 20-kilometer window onto the Adriatic Sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A roughly downward-pointing triangle or tilted heart-shaped wedge, cradled snugly inside the sweeping curved embrace of its coastal western neighbor."
+      }
+    ],
+    "foodClue": "Hand-stretched 'burek' meat coils baked under glowing iron domes ('sač'), walnut-stuffed 'tufahije' poached apples, and smoky 'ćevapi' tucked inside pillowy grilled flatbread.",
+    "languageClue": "Three mutually intelligible South Slavic standards share daily life, written in both caron-accented Latin letters ('č,' 'ć,' 'š') and Cyrillic, spiced with historic Ottoman loanwords."
+  },
+  {
+    "code": "BG",
+    "persona": "A rose-valley oil distiller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends call out 'Zdravey' or 'Dobar den,' though newcomers quickly learn that a slow nod can mean 'no' while a gentle head shake signals 'yes.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crisp 'shopska' salad of ripe tomatoes, cucumbers, and roasted peppers sits buried beneath snowy grated 'sirene' brine cheese alongside chilled yogurt-and-dill 'tarator' soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families bake tiny folded lucky charms into New Year's flaky pies, pick wild mountain herbs at dawn, and gather in shaded courtyard 'mehanas' for evening folk music."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Fragrant valley rose fields stretch beneath forested Balkan ridges, glacial alpine lakes, frescoed mountain monasteries, and sweeping golden Black Sea beaches."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "World-leading rose-oil distillation for fine perfumery, software engineering hubs, grain and sunflower harvests, copper smelting, boutique wines, and coastal and ski resorts drive growth."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each March 1st for 'Baba Marta,' everyone exchanges red-and-white 'martenitsa' yarn charms until spotting the first spring stork, following winter's fur-clad 'Kukeri' bell dancers."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Anchors the eastern Balkan Peninsula in Southeastern Europe, bordered along its northern edge by the lower Danube and opening eastward onto the Black Sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A sturdy, slightly tilted horizontal rectangle wider east-to-west than north-to-south, pinched sharply at its northwestern mountain corner."
+      }
+    ],
+    "foodClue": "Flaky coiled 'banitsa' layered with tangy sheep's cheese, creamy live-culture yogurt cooled with walnuts and cucumber in 'tarator,' and bubbling clay-pot 'kavarma' pork stew.",
+    "languageClue": "A South Slavic tongue written solely in the Cyrillic alphabet—first codified in its medieval literary academies—and distinctive for attaching definite articles onto noun endings."
+  },
+  {
+    "code": "HR",
+    "persona": "A limestone-harbor ferry skipper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Everyone from schoolchildren to shopkeepers trades a breezy 'Bok!' for both hello and goodbye, adding a polite 'Dobar dan' in formal rooms."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Coastal kitchens slow-bake tender octopus and potatoes beneath an ember-covered iron bell ('peka'), while ink-black cuttlefish risotto and sweet-sour 'pašticada' beef rule Sunday tables."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Saturdays revolve around the unhurried 'špica' ritual—dressing up to sip a single coffee for two hours along sunlit stone promenades while catching up with every passerby."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Over a thousand pale-limestone Adriatic islands shimmer beside walled terracotta harbors, emerald terraced forest waterfalls, Roman stone arenas, and green inland river plains."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Island-hopping coastal tourism, yacht charters and shipbuilding, olive oil and forest truffle harvests, pharmaceuticals, electric supercar engineering, and maritime transit power local life."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Galloping horsemen aim lances through a tiny suspended iron ring at the centuries-old 'Sinjska Alka,' while coastal winters roar with shaggy 'Zvončari' bell-ringer carnivals."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Bridges Central Europe and the western Balkans, pairing flat inland river valleys with a dramatic, island-studded Adriatic coastline."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An unmistakable sweeping boomerang or crescent—an inland northern arm hooking sharply down into a narrow, island-fringed coastal ribbon."
+      }
+    ],
+    "foodClue": "Warm baked 'štrukli' cheese-stuffed pastry pillows, salt-cured 'Paški sir' sheep cheese from windswept rocky islands, and earthy white truffles shaved over handmade 'fuži' pasta.",
+    "languageClue": "A South Slavic tongue written exclusively in Latin script, punctuated with carons ('č,' 'š,' 'ž') and crossed 'đ,' and famous for playful 'Bok!' everyday greetings."
+  },
+  {
+    "code": "CY",
+    "persona": "A sun-baked olive-grove vintner",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Depending on which side of the island's buffer line you stand, morning coffee starts with a warm 'Kalimera' or a cheerful 'Günaydın.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Grills sear slices of firm, squeaky 'halloumi' cheese beside juicy watermelon, anchoring sprawling twenty-plate 'meze' feasts and slow-cooked clay-oven 'kleftiko' lamb."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Elders rattle wooden 'tavli' backgammon dice beneath vine-shaded village trellises while extended families turn Sunday lunch into an all-afternoon marathon."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sun-bleached coastal cliffs and ancient tiled mosaics rise inland to cedar-scented mountain peaks that can catch winter snow just an hour above turquoise bays."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Global maritime ship management, year-round sun tourism, specialty grilling-cheese exports, citrus orchards, olive groves, winemaking, and regional financial services anchor trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Early summer's 'Kataklysmos' water festival fills seaside promenades with playful splashes, boat races, and improvised rhyming folk-poetry duels."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The Mediterranean's third-largest island, anchored in its far eastern corner south of Anatolia and west of the Levantine shore."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A wide horizontal island silhouette with a rounded western coast and a long, narrow finger-like peninsula pointing sharply northeast."
+      }
+    ],
+    "foodClue": "Golden-seared 'halloumi' cheese that keeps its bite on open coals, charcoal-turned 'souvla' lamb skewers, and 'Commandaria'—one of the world's oldest named sweet dessert wines.",
+    "languageClue": "Two official languages meet across a divided island: one written in an ancient 24-letter Aegean alphabet and another vowel-harmonizing Anatolian tongue in dotted-and-dotless Latin script."
+  },
+  {
+    "code": "CZ",
+    "persona": "A cellar-tavern brewmaster",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Even hundreds of kilometers from any ocean, friends cheerfully shout the sailor's 'Ahoj!' for both hello and goodbye alongside formal 'Dobrý den.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Slow-braised 'svíčková' beef swims in velvety root-vegetable cream sauce crowned with cranberries and lemon, mopped up with sliced steamed bread dumplings ('knedlíky')."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings unfold in vaulted beer halls where crisp golden lager is poured with dense wet foam, while Fridays send families north to woodland 'chata' cabins."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Pastel Renaissance town squares give way to fairy-tale hilltop castles, towering sandstone rock labyrinths, misty carp-breeding ponds, and rolling southern wine hills."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Automaking, precision engineering, pioneering pale-lager brewing, hand-cut crystal glassworks, software startups, and historic-town tourism power a busy industrial core."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Costumed villagers march in late-winter 'Masopust' processions before autumn harvests fill sunlit squares with fizzy young 'burčák' wine and string-quartet concerts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked basin in the geographic heart of Central Europe, framed by wooded border highlands and shared with four neighboring countries."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A plump, slightly tilted horizontal oval or sideways leaf, widest across its western basin and tapering gently toward a hilly eastern rim."
+      }
+    ],
+    "foodClue": "Roast duck with sweet-sour red cabbage and fluffy 'knedlíky' dumplings, crisp fried 'smažený sýr' cheese with tartar sauce, and golden bottom-fermented pilsner poured fresh from tanks.",
+    "languageClue": "A West Slavic tongue in Latin script famous for its singular trilled 'ř' sound, consonant-only tongue twisters like 'strč prst skrz krk,' and breezy 'Ahoj!' greetings."
+  },
+  {
+    "code": "DK",
+    "persona": "A harbor-side cycle commuter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Breezy 'Hej!' greetings echo along morning bike lanes, and every shared meal closes with a sincere 'Tak for mad'—thanks for the food."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Knife-and-fork 'smørrebrød' open sandwiches stack dark seeded rye bread with pickled herring, crispy fried plaice, remoulade, pickled beets, and fresh dill."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Commuters pedal upright bikes through coastal wind and drizzle before retreating to candlelit 'hygge' evenings, raising miniature red-and-white flags for every birthday."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Green coastal farmland, bright chalk cliffs, shifting northern dunes where two seas collide, and pastel waterfront townhouses connect across sweeping sea bridges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore wind turbines, giant global container shipping lines, pharmaceuticals, iconic interlocking plastic toy bricks, modernist furniture design, and sustainable dairy farming lead exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Crowds sing around crackling 'Sankt Hans' midsummer beach bonfires, while February's 'Fastelavn' sees costumed children whack wooden barrels to crown a 'cat king.'"
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Guards the maritime straits linking the North Sea and the Baltic in Northern Europe, pairing one southern land border with over four hundred islands."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A northward-pointing peninsula shaped like a crowned profile, flanked closely to the east by a tight cluster of larger and smaller islands."
+      }
+    ],
+    "foodClue": "Buttery multi-layered morning 'wienerbrød' pastries, pan-browned 'frikadeller' meatballs with braised red cabbage, and dark malted rye 'smørrebrød' piled high with curried herring.",
+    "languageClue": "A North-European tongue written with extra vowels 'æ,' 'ø,' and 'å,' recognized by its soft, swallowing rhythm and glottal 'stød' catch in everyday speech."
+  },
+  {
+    "code": "EE",
+    "persona": "A cobblestone-lane tech founder",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Quiet smiles accompany a crisp 'Tere' or 'Tere hommikust' in the morning, answered with an appreciative 'Aitäh.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Slices of dense, malted black rye bread ('must leib') carry spiced Baltic sprats and sliced egg beside hearty barley-and-potato 'mulgipuder' mash."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Citizens sign contracts and file taxes online in minutes from remote forest cabins, then alternate wood-fired smoke saunas with brisk plunges into icy bogs."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Wooden boardwalks thread across misty raised peat bogs, limestone northern bluffs, medieval watchtowers, and more than two thousand quiet pine-clad sea islands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Digital-governance platforms, nimble software startups, sustainable timber and prefabricated wooden homes, electronics assembly, and green forest tourism keep cities inventive."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every five years at 'Laulupidu,' tens of thousands of singers unite under one massive acoustic arch, while white-night 'Jaanipäev' bonfires glow across coastal meadows."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The northernmost of the three eastern Baltic states, facing a chilly northern gulf and sharing land borders with two neighbors to its east and south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, jagged east-west mainland paired with two large rounded islands standing guard across its western bay."
+      }
+    ],
+    "foodClue": "Tangy 'kohuke' chocolate-glazed sweet curd bars, cold whipped 'kama' roasted-grain buttermilk dessert, and dark sourdough 'must leib' topped with salted silver sprats.",
+    "languageClue": "A Uralic tongue outside the Indo-European family, featuring fourteen grammatical cases, three distinct vowel lengths, and the distinctive tilde vowel 'õ' alongside 'ä,' 'ö,' and 'ü.'"
+  },
+  {
+    "code": "FI",
+    "persona": "A lakeside sauna stoker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm, unhurried 'Moi!' or 'Hei!' greetings come with comfortable silences and a sincere 'Kiitos' whenever someone passes the coffee pot."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Velvety 'lohikeitto' salmon soup perfumed with fresh dill shares tables with pinched rye-crust rice pies ('karjalanpiirakka') spread thickly with chopped egg butter."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Nearly every home and cottage hides a glowing wooden sauna for daily steam followed by snow or lake plunges, fueled by the world's highest coffee appetite."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Nearly two hundred thousand pine-fringed lakes mirror vast taiga forests, granite island archipelagos, and northern Arctic fells painted by auroras and midnight summer suns."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Clean-tech forestry and paper engineering, hit mobile games, telecom equipment, polar icebreaker shipyards, industrial lifts, and timeless minimalist glassware lead exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Cities empty to lakeside cottages for never-dark 'Juhannus' midsummer bonfires, while 'Vappu' May Day parks fill with white graduation caps and sparkling 'sima' mead."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A high-latitude Nordic country bordered by three land neighbors, stretching northward from the upper Baltic Sea well beyond the Arctic Circle."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall north-south silhouette resembling a robed figure with one arm raised toward the far northwest and a lacy archipelago fringing its southwest shore."
+      }
+    ],
+    "foodClue": "Amber cloudberry jam spooned over warm squeaky 'leipäjuusto' baked cheese, creamy 'lohikeitto' salmon soup, and intensely salty 'salmiakki' licorice candies beloved nationwide.",
+    "languageClue": "A Uralic language unrelated to most European neighbors, packed with double vowels and consonants, fifteen noun cases, zero grammatical gender, and wonderfully long compound words."
+  },
+  {
+    "code": "FR",
+    "persona": "A dawn-shift neighborhood baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Stepping into any bakery begins with an essential 'Bonjour'—or 'Bonsoir' after dusk—often followed among friends by light cheek kisses called 'la bise.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crackling crusty baguettes accompany slow-braised red-wine 'boeuf bourguignon' or Provencal 'ratatouille,' with a dedicated cheese board bridging main course and dessert."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighbors queue daily for oven-warm loaves, treat midday meals as sacrosanct social hours, and browse bustling weekly open-air village produce markets."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Purple lavender plateaus, snow-capped Alps, chalk northern sea cliffs, chateau-studded river valleys, pine-backed Atlantic surf dunes, and sunlit vineyards span one dramatic map."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Aerospace jets and high-speed rail engineering, fine wine and luxury fashion houses, nuclear energy, pharmaceuticals, agriculture, and the world's busiest cultural tourism industry."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer solstice turns every plaza into free live concerts for 'Fête de la Musique,' followed closely by July fireworks and nationwide yellow-jersey cycling fever."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Sweeps across Western Europe from cool northern channel straits and the open Atlantic down to the Pyrenees, towering Alps, and warm Mediterranean shores."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, roughly six-sided polygon tapering to a rocky northwestern peninsula, accompanied by a mountainous oval island off its southeastern sea coast."
+      }
+    ],
+    "foodClue": "Flaky crescent butter 'croissants,' crisp buckwheat 'galettes,' hundreds of regional raw-milk cheeses, and upside-down caramelized apple 'tarte Tatin' warm from village ovens.",
+    "languageClue": "A velvety Western Romance tongue shaped by nasal vowels, silent final consonants, acute and cedilla marks ('é,' 'è,' 'ç'), and polite 'vous' versus familiar 'tu.'"
+  },
+  {
+    "code": "DE",
+    "persona": "A half-timbered town baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A clear 'Guten Tag' greets shoppers nationwide, turning into a breezy 'Moin' along the northern coast and a cheerful 'Danke' at every counter."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Glossy lye-dipped 'Brezeln' and crusty sourdough rye loaves join beechwood-grilled 'Bratwurst,' tangy braised 'Sauerbraten,' and crisp potato pancakes with applesauce."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Quiet Sunday 'Ruhetag' rules close shops for long afternoon forest walks ('Spaziergang'), meticulous 'Pfand' bottle returns, and shaded chestnut-tree beer-garden gatherings."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Storybook cliffside castles overlook terraced wine rivers, misty conifer hills, white Baltic chalk bluffs, tidal northern mudflats, and sharp southern Alpine ridges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Precision automotive engineering, industrial robotics, renewable wind and solar hardware, pharmaceuticals, specialty chemicals, and thousands of family-run 'Mittelstand' manufacturers lead global trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "December squares glow with wooden 'Weihnachtsmärkte' stalls fragrant with spiced 'Glühwein,' while autumn harvest tents echo with brass bands and spring carnivals take over river towns."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Anchors Central Europe between the North Sea and the Baltic Sea in the north and the Alps in the south, sharing borders with nine neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall, chunky upright polygon narrower at its northern sea-framed neck, widening steadily across broad central plains and forested southern highlands."
+      }
+    ],
+    "foodClue": "More than three thousand regional crusty bread styles, silky 'Spätzle' egg noodles, smoky 'Currywurst' street snacks, and dark cherry-and-cream 'Schwarzwälder Kirschtorte' layer cake.",
+    "languageClue": "Capitalizes every noun, snaps concepts together into wonderfully long compound words, pairs three umlauts ('ä,' 'ö,' 'ü') with the sharp 'ß,' and prizes clear directness."
+  },
+  {
+    "code": "GR",
+    "persona": "A whitewashed-harbor fisherman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sunlit alleys ring with 'Kalimera' before noon, a breezy 'Yiasou' for hello or cheers, and a heartfelt 'Efcharisto' over every shared platter."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Bubbling baked 'moussaka' layers spiced meat, eggplant, and golden béchamel beside crisp village salads crowned with an uncrumbled slab of feta and wild oregano."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Mornings ease in over tall iced 'freddo espresso' glasses, elders click amber 'komboloi' worry beads, and lively open-air tavernas scarcely fill before nine at night."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Whitewashed cubic villages cling to volcanic island cliffs above cobalt waters, looking inland toward silver olive groves, rugged marble temples, and steep limestone gorges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of the world's largest merchant shipping fleets, sun-and-antiquity tourism, golden extra-virgin olive oil, sheep-milk feta cheese, cotton, and island ferries drive commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midnight Easter processions glow with tapered beeswax candles and red-egg cracking ('tsougrisma'), while summer 'panigyria' village feasts spin circular folk dances till dawn."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Forms the sun-drenched southern tip of the Balkan Peninsula between the Ionian and Aegean Seas, scattering thousands of islands across the eastern Mediterranean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A deeply indented mainland splintering into a hand-like southern peninsula and hundreds of island stepping-stones arcing southeast across the sea."
+      }
+    ],
+    "foodClue": "Charcoal-seared 'souvlaki' wrapped in warm pita with garlicky 'tzatziki,' crispy phyllo 'spanakopita' spinach pies, and fragrant wild thyme honey poured over thick strained yogurt.",
+    "languageClue": "Stands as its own ancient Indo-European branch written in a 24-letter script ('α,' 'β,' 'γ,' 'Ω') whose first two letters inspired the word 'alphabet' itself."
+  },
+  {
+    "code": "HU",
+    "persona": "A thermal-bath attendant",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends wave with a cheerful 'Szia' for both hello and goodbye, offering a polite 'Jó napot' to elders and 'Köszönöm' with every favor."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Brick-red 'gulyás' soup simmers tender beef, root vegetables, and sweet crimson paprika in iron cauldrons, paired with garlicky deep-fried 'lángos' flatbread topped with sour cream and cheese."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Residents soak year-round in steaming domed thermal bathhouses—sometimes playing chess on floating boards—before raising sweet dessert wine with a resonant 'Egészségedre!'"
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Broad sunlit 'puszta' grasslands meet Central Europe's largest shallow turquoise lake, terraced volcanic vineyard hills, and grand palace facades reflected in the Danube."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Automotive assembly plants, electronics, pharmaceuticals, prized crimson paprika and sweet Tokaji wines, software engineering, and historic thermal-spa tourism anchor the economy."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "February's raucous 'Busójárás' sends fleece-coated marchers in carved horned wooden masks through river towns to banish winter, followed by massive August island music festivals."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked Central-Eastern European nation occupying the fertile Carpathian Basin, bisected north-to-south by the Danube and encircled by seven neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A softly curved horizontal oval or tilted kidney running southwest-to-northeast, gently pinched near its center and broader across its eastern plains."
+      }
+    ],
+    "foodClue": "Velvety 'csirkepaprikás' stewed in sweet red paprika over tiny 'nokedli' egg dumplings, spiral sugar-crusted 'kürtőskalács' chimney cake, and amber honeyed Tokaji dessert wine.",
+    "languageClue": "A Uralic tongue unrelated to its surrounding Slavic and Romance neighbors, gluing chains of suffixes onto roots with strict vowel harmony and double-acute 'ő' and 'ű.'"
+  },
+  {
+    "code": "IS",
+    "persona": "A geothermal greenhouse grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friendly 'Hæ!' or 'Góðan daginn' welcomes greet everyone on a first-name basis—even the president—followed by a warm, crisp 'Takk.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Free-roaming highland lamb simmers into comforting 'kjötsúpa' root soup beside spoon-thick 'skyr' cultured dairy and dark 'rúgbrauð' rye bread slow-baked in volcanic ground heat."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighbors trade gossip year-round inside steaming outdoor geothermal 'heitur pottur' pools, and gift brand-new books every Christmas Eve ('Jólabókaflóð') to read into the night."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Black volcanic basalt beaches, steaming milky-blue hot springs, moss-draped lava fields, thundering waterfalls, and massive white glaciers sit atop rumbling volcanic fissures."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Abundant geothermal and hydroelectric clean power, sustainable North Atlantic fishing, aluminum smelting, nature tourism, biotech research, and hand-knit wool 'lopapeysa' sweaters fuel life."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midwinter 'Þorrablót' banquets honor ancient sagas with traditional cured dishes, June celebrates bright midnight-sun music, and New Year's Eve erupts in neighborhood fireworks."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A solitary volcanic island in the far North Atlantic, straddling the Mid-Atlantic tectonic rift just beneath the Arctic Circle."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A stout, jagged island oval carved with deep coastal fjords, highlighted by a splayed claw-like peninsula thrusting out from its northwest corner."
+      }
+    ],
+    "foodClue": "Tangy velvety 'skyr' topped with wild bilberries, sweet geothermal-steamed 'rúgbrauð' rye bread smeared with butter and smoked trout, and famous crispy-onion harbor hot dogs.",
+    "languageClue": "Preserves Old West Nordic grammar so faithfully that modern readers still follow 13th-century sagas, keeping medieval letters 'þ' and 'ð' while inventing native words for new technology."
+  },
+  {
+    "code": "IE",
+    "persona": "A peat-hearth ballad fiddler",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Strangers greet warmly with 'Dia dhuit'—literally 'God be with you'—or grin and ask 'What's the craic?' before trading stories over a fresh pot of tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hearty slow-simmered lamb stew arrives beside flour-dusted brown soda bread slathered in golden grass-fed butter and creamy 'colcannon' mashed potatoes folded with kale."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Rainy evenings warm up around peat fires in snug timber pubs where fiddles, accordions, and bodhrán drums slip into spontaneous traditional 'trad' sessions."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Emerald stone-walled pastures roll out to sheer Atlantic sea cliffs, misty blanket bogs, medieval round stone towers, and brightly painted harbor shopfronts."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Global cloud-software and biopharma hubs, rich pasture-raised dairy and beef exports, triple-distilled whiskey, dry dark stout brewing, and coastal literary tourism keep towns thriving."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Mid-March turns streets emerald with brass parades, August 'Fleadh Cheoil' jams pack village lanes with musicians, and ancient 'Samhain' harvest lore birthed modern Halloween."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "An Atlantic island on Europe's far northwestern edge, sharing one northeast land border on the same island and facing a larger neighbor across a narrow sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A plump, softly scalloped oval tilted slightly northeast-to-southwest, deeply frayed along its wild Atlantic west coast and notched out at the northeast corner."
+      }
+    ],
+    "foodClue": "Crusty griddle-baked soda bread spread with salted cultured butter, velvety dark dry stout poured in two patient stages, and creamy Atlantic smoked-haddock chowder.",
+    "languageClue": "Road signs pair a rhythmic, musical North Sea tongue with an ancient Goidelic Celtic language marked by long vowel 'fada' accents ('á,' 'é,' 'í,' 'ó,' 'ú') and initial consonant shifts."
+  },
+  {
+    "code": "IT",
+    "persona": "A terraced-hillside olive miller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "An effortless 'Ciao' works for both hello and goodbye among friends, while 'Buongiorno' and expressive hand gestures open every morning exchange."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Every province guards its own pasta shape, blistered wood-fired flatbreads shine with sweet crushed tomatoes and buffalo mozzarella, and northern pans stir creamy saffron 'risotto.'"
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Morning milky 'cappuccino' is downed standing at a marble bar before noon, dusk brings the social 'passeggiata' stroll, and bittersweet 'aperitivo' whets appetites for late supper."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Cypress-lined rolling hills, pale jagged Dolomite spires, cliff-hugging pastel fishing villages, smoking volcanic islands, and sun-baked marble piazzas crowd a compact peninsula."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Precision industrial machinery, haute fashion and fine leatherwork, sculpted sports cars, celebrated wines and olive oils, pharmaceuticals, and boundless art-and-heritage tourism lead output."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Ornate masked lagoon 'Carnevale' parades dazzle winter canals, bareback 'Palio' horses thunder around medieval brick squares, and autumn village 'sagre' toast truffles and new olive oil."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A long Southern European peninsula extending from the high Alpine arc deep into the central Mediterranean, flanked by two large western and southern islands."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An unmistakable high-heeled boot striding southeast toward a triangular island at its toe, with a bold rectangular island anchored further west."
+      }
+    ],
+    "foodClue": "Dense artisan 'gelato' churned with toasted pistachio or fig, crumbly aged 'Parmigiano' cheeses, espresso-soaked 'tiramisù,' and fiercely defended regional pasta sauces.",
+    "languageClue": "A musical Latin-derived tongue whose words nearly always end in open vowels, donating global tempo terms like 'allegro,' 'piano,' and 'forte' to sheet music everywhere."
+  },
+  {
+    "code": "LV",
+    "persona": "A pine-coast amber jeweler",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friendly 'Sveiki!' welcomes greet friends and groups alike, paired with a polite 'Labdien' at market stalls and a warm 'Paldies' of thanks."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Plump grey peas tossed with smoky fried bacon ('pelēkie zirņi ar speķi') anchor hearty meals alongside fragrant caraway dark rye bread and chilled pink kefir-beet soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Country weekends center on aromatic oak-branch whiskings inside steaming wooden 'pirts' bathhouses, autumn chanterelle foraging, and knitting geometric folk-symbol wool mittens."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Endless powdery Baltic beaches backed by fragrant pine dunes sweep inland to winding sandstone-cliffed river valleys, lush stork meadows, and ornate Art Nouveau facades."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Sustainable timber and engineered wood, pharmaceuticals, networking hardware, busy ice-free maritime ports, rye-and-dairy foods, and hand-shaped Baltic amber jewelry power local industry."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "On 'Jāņi' midsummer night, revelers stay awake until sunrise wearing oak-leaf and wildflower crowns, sharing caraway 'Jāņu siers' cheese and singing ancient four-line 'dainas' songs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Sits squarely in the middle of the three eastern Baltic states, curving around a broad sandy northern gulf and bordered by four land neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A wide crab-claw silhouette—a broad rounded gulf bites deeply into its northern shore, leaving a prominent hooked peninsula curving west."
+      }
+    ],
+    "foodClue": "Caraway-studded 'Jāņu siers' solstice cheese, layered dark rye-bread 'rupjmaizes kārtojums' parfait with whipped cream and lingonberry jam, and velvety bitter herbal balsam.",
+    "languageClue": "One of only two surviving Baltic languages, written in Latin script with length-marking macrons ('ā,' 'ē,' 'ī,' 'ū') and cedillas ('ķ,' 'ļ,' 'ņ'), consistently stressing the first syllable."
+  },
+  {
+    "code": "LI",
+    "persona": "A vineyard-slope stamp designer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors and trail hikers trade a breezy 'Hoi!' at every turn, softening into a polite 'Grüezi' in formal valley shops."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming bowls of 'Käsknöpfle' pasta dumplings melted with pungent alpine cheese and crispy fried onions arrive right beside sweet homemade applesauce."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Life hums at an unhurried Alpine pace—leaving bicycles unlocked in quiet hamlets, cycling flat Rhine levees at lunch, and gathering for annual castle-meadow wine toasts."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Steep limestone mountain walls plunge directly into one sunlit glacial river valley striped with manicured hillside vineyards, timber chalets, and a cliff-perched stone castle."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Precision cordless construction tools, ceramic dental implants, micro-electronics, private wealth management, prized collector postage stamps, and boutique valley vineyards punch far above its size."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "August 15th turns castle lawns into an open national picnic capped by mountain fireworks, while autumn 'Alpabfahrt' parades escort flower-crowned cattle down from high meadows."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "One of only two doubly landlocked nations on Earth, tucked into a slender Alpine valley along the upper Rhine between two neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A slim, upright vertical wedge or narrow arrowhead running north-to-south, pinched sharply at its northern river tip and broader along its southern ridge."
+      }
+    ],
+    "foodClue": "Toasted buttered cornmeal 'Ribel' once eaten daily by mountain farmers, rich 'Käsknöpfle' cheese dumplings with caramelized onions, and silky southwest-slope Pinot Noir.",
+    "languageClue": "Official notices use standard Central European umlaut script, while everyday village talk flows in a melodic High Alemannic dialect where 'Hoi!' greets almost everyone."
+  },
+  {
+    "code": "LT",
+    "persona": "A river-bend rye baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends greet warmly with 'Labas!'—literally meaning 'good'—while polite introductions use 'Laba diena' and conclude with a crisp 'Ačiū.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hearty airship-shaped potato dumplings ('cepelinai') stuffed with savory meat arrive under sour cream and crispy bacon bits beside vibrant neon-pink cold beet soup ('šaltibarščiai')."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighborhood basketball hoops echo like a second religion, autumn families comb pine woods for wild mushrooms, and folk carvers maintain lacy wooden roadside crosses."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sweeping golden sand dunes along a narrow Baltic lagoon spit give way to flat emerald pastures, red-brick island castles in glassy lakes, and Baroque church spires."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Cutting-edge ultrafast scientific lasers, fintech and biotech startups, wood furniture factories, amber crafts, maritime port logistics, and dairy farming power modern trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Masked 'Užgavėnės' revelers devour pancakes to chase away winter's chill, and March's 'Kaziuko mugė' fills cobbled streets with intricately woven dried-flower 'verbos' bouquets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The southernmost and largest of the three eastern Baltic states, bordering four neighbors and opening westward onto a short, dune-lined Baltic Sea coast."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A chunky, rounded polygon often compared to a miniature tilted continent or stout heart, slightly wider east-to-west with a narrow sandy coastal spit."
+      }
+    ],
+    "foodClue": "Electric-pink 'šaltibarščiai' chilled beet-and-kefir soup served with hot boiled potatoes, towering spiky 'šakotis' spit-roasted tree cake, and smoky rye-bread garlic croutons ('kepta duona').",
+    "languageClue": "Treasured by linguists as the most archaic living Indo-European language, retaining Sanskrit-like noun cases alongside tail-marked vowels ('ą,' 'ę,' 'į,' 'ų') and dotted 'ė.'"
+  },
+  {
+    "code": "LU",
+    "persona": "A cliffside-tram commuter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Whether morning, noon, or twilight, locals open conversations with a cheerful 'Moien!' and part with 'Äddi,' gliding smoothly among three official tongues."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Tender smoked pork collar simmered with creamy broad beans ('Judd mat Gaardebounen') shares cozy bistro menus with crispy herb-flecked potato fritters ('Gromperekichelcher')."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Commuters hop aboard completely fare-free trains, buses, and trams across the entire nation, pausing on sunny afternoons for pastry breaks along viaduct overlooks."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Deep sandstone gorges wind beneath towering stone arches, linking misty castle-dotted northern plateaus ('Éislek') with sunlit terraced vineyards along the Moselle River."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Cross-border banking and fund administration, legacy steelmaking, satellite communications, space-resource tech startups, European court institutions, and crisp sparkling wines fuel prosperity."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late summer revives the 'Schueberfouer' funfair founded in 1340, while June's eve of National Day lights steep river valleys with torch parades and bridge fireworks."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A compact landlocked grand duchy in Western Europe, tucked neatly among three larger neighbors between the wooded Ardennes and the Moselle valley."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tidy upright silhouette resembling a narrow pear or vintage shoe, tapering to a wooded northern tip and broadening gently along its southern border."
+      }
+    ],
+    "foodClue": "Crisp 'Gromperekichelcher' potato pancakes dipped in applesauce, late-summer 'Quetschentaart' damson-plum tarts, and bright bubbly Moselle 'Crémant' poured at hillside cellars.",
+    "languageClue": "Three official tongues share daily life: a native Moselle-Franconian home speech opening with 'Moien' alongside two major Western Romance and Central European neighbor tongues."
+  },
+  {
+    "code": "MT",
+    "persona": "A sandstone-harbor boatbuilder",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm island welcomes ring out with 'Bonġu' at sunrise, 'Merħba' at the doorway, and 'Saħħa'—wishing good health—as friends part ways."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Slow-simmered 'stuffat tal-fenek' rabbit stewed in red wine, garlic, and bay leaf headlines Sunday feasts, while corner bakeries pull flaky diamond 'pastizzi' from sizzling trays."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Wooden 'luzzu' fishing boats painted with watchful carved eyes bob in limestone creeks while neighbors chat from colorful overhanging timber balconies ('gallariji')."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Honey-gold limestone cliffs plunge into glassy cobalt coves, crowned by fortress bastions, cactus-lined rubble walls, and megalithic stone temples older than Egypt's pyramids."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of Europe's largest ship registries, sun-and-heritage tourism, digital gaming software, pharmaceuticals, micro-electronics, and giant ocean-horizon film water tanks anchor commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every summer weekend erupts into a parish 'festa,' draping baroque domes in crimson velvet as brass bands march beneath thunderous rooftop fireworks."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A tiny central Mediterranean island nation positioned just south of Sicily and north of North Africa along an ancient crossroads of sea routes."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A crisp diagonal pair of oval islands aligned northwest-to-southeast, with a tiny sun-bleached islet nestled inside the bright channel between them."
+      }
+    ],
+    "foodClue": "Flaky pocket 'pastizzi' oozing hot spiced ricotta or mushy peas, crusty sourdough 'ftira' layered with capers and tomato paste, and bittersweet 'Kinnie' citrus-herb soda.",
+    "languageClue": "The European Union's only official Semitic language, written in Latin script with barred 'ħ' and dotted 'ċ,' 'ġ,' and 'ż,' fusing Arabic roots with Mediterranean Romance words."
+  },
+  {
+    "code": "MD",
+    "persona": "A limestone-cellar winemaker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors offer a polite 'Bună ziua' or flash a grin with 'Noroc!'—a spirited greeting that doubles as both hello and a toast to good luck."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming domes of golden 'mămăligă' cornmeal are sliced with thread and plated beside salty sheep's 'brânză,' thick sour cream, and savory 'friptură' pork stew."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Hospitality begins in cool home cellars pouring family-pressed barrel wine for visitors, while village rooms showcase bold floral wool carpets hand-woven on wooden looms."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rolling golden hills striped with sunlit vineyards and sunflowers hide chalky riverside cliff monasteries and hundreds of kilometers of subterranean limestone wine tunnels."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Celebrated winemaking—including the world's largest underground bottle galleries—sunflower oil, orchard plums and walnuts, apparel stitching, and agile software outsourcing drive exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "March 1st pins red-and-white 'Mărțișor' silk tassels onto coats to summon spring, while October's National Wine Day fills main squares with folk brass and harvest pours."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked Eastern European country nestled neatly between the Prut and Dniester river valleys, just northwest of the Black Sea coast."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A slender north-to-south shape often likened to a hanging bunch of grapes, fuller across its rolling northern uplands and tapering to a thin southern tail."
+      }
+    ],
+    "foodClue": "Spiral hand-stretched 'plăcintă' pies baked with salty curd and dill or tart sour cherries, rolled 'sarmale' grape leaves, and velvety cellar-aged red vintages.",
+    "languageClue": "An Eastern Latin-derived tongue written in Latin script with comma-below 'ș' and 'ț,' sharing mutual intelligibility with its western neighbor and greeting friends with 'Noroc!'"
+  },
+  {
+    "code": "MC",
+    "persona": "A terraced-harbor yacht rigger",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A polished 'Bonjour' echoes down sleek harbor promenades, while old cliffside lanes still greet neighbors with the coastal heritage hello 'Bongiurnu.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crispy golden 'barbajuan' fritters stuffed with Swiss chard, rice, and ricotta kick off evening gatherings beside peppery chickpea 'socca' flatbread and slow-simmered 'stocafi' cod."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Residents skip steep climbs by riding public cliff-carved elevators between terraced avenues and marble-decked marinas, pausing for sunset espresso overlooking gleaming superyachts."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Dramatic limestone cliffs drop straight into sapphire Mediterranean coves, stacked with Belle Époque balconies, lush hanging succulent gardens, and a fortified rocky headland."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Private wealth management, luxury hospitality, superyacht services, marine conservation science, high-value real estate, and marquee global motorsport events fuel this tiny principality."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each May, screaming open-wheel race cars thread tight harbor hairpins and rock tunnels, alternating through the year with winter circus galas and gleaming autumn yacht shows."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The world's second-smallest independent state, a sunlit Mediterranean microstate carved into Riviera cliffs and enclosed on land by one larger neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A hair-thin coastal ribbon scarcely a few kilometers long, curling tightly around a fortified rocky headland and terraced marina bays."
+      }
+    ],
+    "foodClue": "Crisp-fried 'barbajuan' savory pastries filled with chard and ricotta, blistered wood-oven chickpea 'socca,' and orange-blossom 'fougasse' flatbread glazed with anise and nuts.",
+    "languageClue": "Daily official business runs in a nasal-voweled Western Romance tongue, while historic street plaques preserve a native Ligurian coastal dialect taught in local schools."
+  },
+  {
+    "code": "ME",
+    "persona": "A fjord-like bay stonecutter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Locals welcome travelers with a hearty 'Zdravo' or 'Dobar dan,' often smiling and adding 'polako'—reminding you there is no reason to hurry."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Rich highland 'kačamak' beats boiled potatoes, cornmeal, and tangy melted 'kajmak' cream into velvety comfort food beside beechwood-smoked mountain 'pršut' ham."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Unrushed 'polako' living sets the tempo: lingering over dark coffee beneath Venetian-era stone bell towers while steep dark peaks cast long afternoon shadows over clear bays."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A dramatic fjord-like mountain-ringed coastal bay leads inland to Europe's deepest river canyon, emerald glacial lakes, ancient olive groves, and sheer dark karst peaks."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Adriatic marina and alpine adventure tourism, hydroelectricity, maritime shipping, artisanal air-cured ham, bold red winemaking, and bauxite mining drive local commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late winter blooms yellow during the seaside 'Mimosa Festival' with brass parades and fish feasts, while August nights light up bays for the 'Bokeljska Noć' decorated-boat pageant."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A compact southwestern Balkan country fronting the deep-blue Adriatic Sea and rising abruptly into the jagged karst ridges of the Dinaric Alps."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, spiky diamond or ragged shield indented deeply along its western shoreline by a dramatic twin-lobed mountain-framed bay."
+      }
+    ],
+    "foodClue": "Beechwood-smoked highland 'pršut' cured where alpine winds meet sea salt, buttery potato-and-cornmeal 'kačamak,' and full-bodied ruby 'Vranac' red wine from stony vineyards.",
+    "languageClue": "A melodic South Slavic tongue recognizing both Latin and Cyrillic scripts officially, famously adding two distinct soft letters ('ś' and 'ź') for local mountain speech."
+  },
+  {
+    "code": "NL",
+    "persona": "A canal-side flower auctioneer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Casual 'Hoi!' or 'Hallo!' greetings ring out from ringing bicycle bells, paired with a direct, cheerful 'Dank je wel' at every counter."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Winter suppers center on hearty 'stamppot' mashed potatoes folded with kale and smoked sausage, while street stands serve brined raw herring topped with crisp diced onions."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Everyone pedals sturdy upright bikes through rain or shine—balancing kids or bouquets on front racks—and leaves living-room curtains open at dusk to share cozy 'gezellig' warmth."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Ruler-straight canals, below-sea-level green polders guarded by monumental dikes and timber windmills, spring carpets of blooming tulips, and windswept North Sea dunes stretch to the horizon."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Europe's busiest maritime container gateways, high-tech greenhouse farming and flower auctions, cutting-edge microchip lithography machines, flood-control engineering, and dairy exports lead trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "April's 'Koningsdag' drenches every canal and square in bright orange outfits, turning sidewalks into joyful nationwide 'vrijmarkt' flea markets and floating boat concerts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A flat North Sea nation in northwestern Europe sculpted by the wide delta of the Rhine, Meuse, and Scheldt rivers, bordered by two land neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact vertical form curving around a broad central inland lake, topped by an arc of northern barrier islands and tapering into a narrow southern tail."
+      }
+    ],
+    "foodClue": "Warm caramel-filled 'stroopwafels' softened over steaming coffee mugs, crisp gravy-filled 'bitterballen' croquettes with mustard, aged wheels of 'Gouda,' and buttery powdered-sugar 'poffertjes.'",
+    "languageClue": "A candid Low Countries tongue distinguished by throaty 'g' and 'ch' sounds, double vowels like 'ij' and 'oe,' and an affectionate habit of shrinking words with '-je.'"
+  },
+  {
+    "code": "MK",
+    "persona": "A lakeside bazaar potter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Market stalls echo with a warm 'Zdravo' or 'Dobar den,' answered with a friendly 'Fala' or formal 'Blagodaram.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Terracotta bowls of 'tavče gravče' bake plump white beans with sweet crimson paprika, onions, and dried mint alongside smoky roasted-pepper 'ajvar' spread."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Each autumn, courtyards fill with woodsmoke as families roast crates of sweet red peppers to jar winter 'ajvar,' followed by evening 'korzo' strolls and icy grape 'rakija.'"
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "One of Europe's oldest and deepest tectonic lakes glitters beneath medieval stone chapels, surrounded by pine-clad Balkan ridges, deep river canyons, and sunlit valley vineyards."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Automotive components manufacturing, apparel workshops, vibrant red wines and orchard produce, marble quarries, ferroalloys, and historic lakeside tourism sustain daily industry."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer's highland 'Galičnik' wedding festival resounds with booming 'tapan' drums and embroidered costumes, while January's 'Vevčani' carnival lampoons current events behind wild masks."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked nation in the central-southern Balkans, organized along the fertile Vardar River corridor and ringed by five neighboring countries."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, chunky horizontal oval or squat walnut silhouette, softly indented along its northern and southwestern highland borders."
+      }
+    ],
+    "foodClue": "Sizzling earthenware 'tavče gravče' baked beans, boat-shaped 'pastrmajlija' flatbread crowned with salted pork cubes, and crisp syrup-drenched 'tulumba' fried dough ridges.",
+    "languageClue": "A South Slavic language written in a crisp phonetic Cyrillic alphabet—including distinctive letters 'ѓ,' 'ќ,' and 'ѕ'—that attaches three-way definite articles onto noun ends."
+  },
+  {
+    "code": "NO",
+    "persona": "A deep-fjord mail-boat captain",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A bright 'Hei!' breaks the ice everywhere, while reuniting friends warmly say 'Takk for sist'—literally thanking each other for the last time they met."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hearty autumn 'fårikål' simmers tender mutton, cabbage, and whole black peppercorns, while breakfast waffles wear thin curls of sweet caramel-toned brown whey cheese ('brunost')."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Locals embrace 'friluftsliv'—open-air life—stuffing oranges and four-finger chocolate bars into backpacks for Sunday forest hikes or cross-country skis no matter the weather."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering sheer-walled fjords ribboned with silver waterfalls carve between snowy peaks, red turf-roofed timber cabins, coastal fishing racks, and gleaming Arctic glaciers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore North Sea energy funding a vast sovereign savings fund, near-total hydroelectricity, Atlantic salmon and cod fisheries, maritime shipping, and electric-car leadership define work."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "May 17th Constitution Day fills towns with children's marching bands, hand-embroidered wool 'bunad' folk costumes, waving flags, and celebratory mountains of ice cream and hot dogs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Spans the dramatic western edge of the Scandinavian Peninsula along the North Atlantic and Arctic waters, sharing land borders with three eastern neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An elongated, curving spoon or guitar silhouette arching far north and east over the Arctic Circle, its entire oceanfront shredded into deep fjords and islands."
+      }
+    ],
+    "foodClue": "Fudgy caramel 'brunost' cheese shaved with a locally invented wire-bladed 'ostehøvel,' winter steamed 'pinnekjøtt' lamb ribs, and sweet cold-water shrimp peeled fresh on harbor piers.",
+    "languageClue": "A melodic, pitch-accented Nordic tongue using 'æ,' 'ø,' and 'å,' unusual for keeping two official written standards ('Bokmål' and 'Nynorsk') while celebrating regional spoken dialects."
+  },
+  {
+    "code": "PL",
+    "persona": "A brick-square milk-bar cook",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends greet with a brisk, consonant-rich 'Cześć!' for both hello and goodbye, while polite shopkeepers offer 'Dzień dobry' and a warm 'Dziękuję.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crescent 'pierogi' dumplings filled with potato and farmer's cheese or wild forest mushrooms share cozy tables with tangy fermented rye soup ('żurek') and slow-simmered 'bigos' hunter's stew."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Diners grab homestyle lunches at beloved 'bar mleczny' milk bars, comb autumn pine woods for mushrooms, and set one extra Christmas Eve plate for an unexpected guest."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Amber-strewn Baltic dunes roll south across glassy lake districts, primeval lowland bison forests, colorful brick market squares, and sharp granite Tatra mountain ridges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Automotive assembly, furniture and home-appliance factories, acclaimed video-game studios, vast apple orchards and dairy farms, copper mining, and cross-continental logistics power growth."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "On 'Tłusty Czwartek' (Fat Thursday), long morning queues form outside bakeries for rose-jam 'pączki' doughnuts, while summer solstice 'Wianki' floats candlelit flower wreaths down rivers."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Covers a wide Central-Eastern European plain stretching from the Baltic Sea coast south to the Carpathian and Sudeten mountains, bordered by seven neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A remarkably compact, rounded near-square—almost as tall as it is wide—with a softly indented northern bay and a slender sandy spit."
+      }
+    ],
+    "foodClue": "Pan-seared 'pierogi' crowned with sweet caramelized onions, tangy 'żurek' soup served inside crusty hollowed bread bowls, and smoky highland 'oscypek' sheep cheese grilled with cranberries.",
+    "languageClue": "A West Slavic tongue in Latin script famed for brisk consonant clusters ('sz,' 'cz,' 'rz'), the w-sounding slashed 'ł,' and surviving nasal vowels 'ą' and 'ę.'"
+  },
+  {
+    "code": "PT",
+    "persona": "A tiled-alley pastry baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors open with a warm 'Olá' or 'Bom dia,' saying 'Obrigado' or 'Obrigada'—shifting the final vowel depending on the speaker's own gender."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Home cooks boast a recipe for every day of the year using salted dried cod ('bacalhau'), balanced in summer by smoky charcoal-grilled sardines on thick rustic bread."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Days run on short, velvety 'bica' espressos at corner tiled cafés, sunset gatherings along Atlantic cliffs, and late-night acoustic 'fado' ballads steeped in bittersweet 'saudade.'"
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Hand-painted blue-and-white 'azulejo' tilework brightens hilly streets looking out toward towering ocean surf cliffs, terraced northern river vineyards, cork-oak plains, and volcanic islands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "The world's largest natural cork harvests, fine leather footwear, olive oil, fortified terraced-valley wines, wind and wave renewables, and coastal surf tourism keep workshops humming."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "June's 'Santos Populares' drapes narrow stone alleys in paper garlands, filling warm nights with sizzling street sardines, lively marches, and tiny potted basil gifts with love rhymes."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Hugs the western Atlantic edge of the Iberian Peninsula with one long eastern and northern land border, paired with two volcanic mid-Atlantic archipelagos."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall, clean vertical rectangle facing the open Atlantic along its western and southern coasts, slightly fuller across its northern river valleys."
+      }
+    ],
+    "foodClue": "Blistered flaky 'pastéis de nata' custard tarts dusted with cinnamon, velvety 'caldo verde' kale-and-chorizo soup, and rich fortified sweet wines aged in terraced northern river cellars.",
+    "languageClue": "A hushed, rhythmic Western Romance tongue spoken by over 250 million people worldwide, marked by tilde nasal vowels ('ã,' 'õ'), soft 'sh' endings, and the poignant word 'saudade.'"
+  },
+  {
+    "code": "RO",
+    "persona": "A Carpathian-foothill woodcarver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friendly 'Salut!' greetings and polite 'Bună ziua' exchanges open village porches, answered with a warm 'Mulțumesc' as hosts bring out strong plum brandy."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Tangy fermented-bran 'ciorbă' soups precede slow-simmered 'sarmale' stuffed cabbage rolls served beside golden 'mămăligă' cornmeal and sizzling grilled 'mici' rolls with mustard."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Each March 1st brings red-and-white 'mărțișor' luck pins, mountain hamlets still stack hand-scythed hay domes, and guests rarely leave a home without sipping fiery 'țuică.'"
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A dramatic horseshoe arc of forested Carpathian peaks shelters wild brown bears, cliffside gothic castles, jewel-bright painted monasteries, and Europe's lush Danube river delta."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Budget-friendly automobile factories, booming software and engineering centers, fertile grain and vineyard plains, timber crafts, energy grids, and wildlife-and-castle tourism drive steady growth."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Winter 'Colinde' carol troupes parade through snowy lanes in dramatic bear and goat costumes to bless homes, while summer folk fairs animate medieval fortified church courtyards."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A Southeastern European crossroads curving around the Carpathian mountains down to the lower Danube and Black Sea shoreline, bordered by five neighboring countries."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A plump, softly rounded oval often compared to a fish swimming west, with a wide marshy river delta fanning out along its eastern tail."
+      }
+    ],
+    "foodClue": "Warm fried cottage-cheese 'papanași' doughnuts crowned with thick sour cream and sour-cherry jam, smoky mustard-dipped 'mici,' and braided walnut-swirl 'cozonac' holiday bread.",
+    "languageClue": "An isolated Eastern Latin-derived tongue surrounded by Slavic and Uralic neighbors, written with 'ă,' 'â,' 'î,' 'ș,' and 'ț' and fastening definite articles to the ends of nouns."
+  },
+  {
+    "code": "RU",
+    "persona": "A sleeper-train tea steward",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends say 'Privet!' while formal encounters begin with 'Zdravstvuyte'—literally wishing good health—and close with an appreciative 'Spasibo.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming bowls of ruby 'borscht' or sour-pickle 'solyanka' warm winter nights alongside crescent 'pelmeni' meat dumplings dipped in thick sour cream and thin lacy 'blini.'"
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Travelers sip hot black tea in filigree metal holders across multi-day sleeper trains, steam with birch twigs in wooden 'banyas,' and never shake hands across a doorway threshold."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Endless silver-birch taiga forests, frozen Arctic tundra, golden onion-domed cathedrals, smoking Pacific volcanoes, and the world's deepest freshwater lake span a staggering canvas."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vast oil and natural gas fields, massive wheat harvests, industrial metals and timber, nuclear power engineering, heavy transcontinental railways, and orbital space launchers anchor output."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late-winter 'Maslenitsa' celebrates the returning sun with tall stacks of buttery 'blini' and straw bonfires, while glittering New Year trees welcome Grandfather Frost ('Ded Moroz')."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A transcontinental giant spanning Eastern Europe and all of Northern Asia across eleven time zones, reaching from the Baltic and Black Seas to the Pacific Ocean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A colossal horizontal landmass sweeping nearly halfway around the northern globe, fringed by icy Arctic islands and a long volcanic peninsula in the far east."
+      }
+    ],
+    "foodClue": "Golden lacy 'blini' pancakes folded around salted salmon or red caviar, warm stuffed 'pirozhki' hand pies, and tangy fermented rye-bread 'kvas' served chilled in summer.",
+    "languageClue": "The most widely spoken East Slavic language, written in a 33-letter Cyrillic alphabet featuring silent hard and soft signs ('ъ,' 'ь') and six flexible grammatical cases."
+  },
+  {
+    "code": "SM",
+    "persona": "A cliff-tower watchmaker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Echoing across steep medieval stone alleys, locals exchange an effortless 'Ciao' or polite 'Buongiorno' with views rolling all the way out to the sea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Warm griddle-baked 'piadina' flatbread wraps creamy 'squacquerone' cheese and cured ham beside bowls of hand-twisted 'strozzapreti' pasta simmered in rich hillside ragù."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Residents walk car-free ramparts above drifting clouds, keep historic crossbow guilds sharp, and swear in a fresh pair of co-ruling heads of state every six months."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A dramatic pale limestone ridge crowned by three linked medieval stone fortress towers overlooks terraced olive groves and green foothills stretching toward the Adriatic coast."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Heritage day-trip tourism, boutique banking, prized collector postage stamps and commemorative euro coins, ceramic workshops, precision machinery, and hillside vineyards power this ancient republic."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer's 'Giornate Medioevali' turns cliffside plazas into torchlit 14th-century banquets filled with whirling flag-throwers, armored drummers, and fiercely contested crossbow shoots."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "An ancient landlocked microstate completely enclaved inside the northeastern Apennine foothills of one larger peninsular Southern European neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tiny, jagged tilted kite or ragged diamond barely sixty square kilometers wide, clinging along a single steep limestone mountain ridge."
+      }
+    ],
+    "foodClue": "Crisp five-layer chocolate-hazelnut 'Torta Tre Monti' wafer cake honoring its three cliff towers, savory 'cappelletti' broth pasta, and warm cheese-filled 'piadina' flatbread.",
+    "languageClue": "Shares the musical vowel-ending Romance tongue of its surrounding peninsula, while hilltop neighborhoods still sprinkle conversations with an older local Gallo-Italic dialect."
+  },
+  {
+    "code": "RS",
+    "persona": "A riverside kafana accordionist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A lively 'Zdravo!' or 'Ćao!' opens café conversations, paired with polite 'Dobar dan' greetings and warm three-cheek kisses at family reunions."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Chargrilled 'pljeskavica' spiced meat patties stuffed with melting cheese arrive beside flaky 'gibanica' egg-and-cheese phyllo pie and jars of rich roasted red-pepper 'ajvar.'"
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families host an annual hereditary patron-saint 'Slava' feast with braided ceremonial bread, while late evenings spill into cozy 'kafana' taverns humming with live accordion and tamburitza music."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Wide fertile plains along the sweeping Danube yield to steep river gorges, frescoed hillside monasteries, emerald orchard valleys, and pine-clad southern mountain ridges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "World-leading frozen raspberry harvests, automotive plants, thriving software and game studios, copper mining, grain agriculture, and river-port logistics anchor daily trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Thunderous 'Guča' brass-trumpet bands echo across rolling summer hills, rivaled by giant July music festivals staged inside an 18th-century Danube riverside fortress."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked crossroads of Central and Southeastern Europe, anchored where the Sava joins the Danube and rising southward into forested Balkan ridges."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An upright, softly pear-shaped silhouette—broad across its flat northern plains and narrowing gently southward into rugged highland valleys."
+      }
+    ],
+    "foodClue": "Smoky chargrilled 'pljeskavica' patties, sweet 'slatko' whole-fruit preserves offered to guests on a silver spoon, flaky 'gibanica' cheese pie, and fiery orchard-plum 'šljivovica.'",
+    "languageClue": "A South Slavic tongue notable for everyday digraphia—fluently using both a 30-letter phonetic Cyrillic alphabet and a matching Latin script where every letter maps to one exact sound."
+  },
+  {
+    "code": "SK",
+    "persona": "A mountain-meadow shepherd",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends wave with a buoyant 'Ahoj!' or 'Čau!' along alpine trails, while shop entrances echo with polite 'Dobrý deň' and heartfelt 'Ďakujem.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Pillowy potato dumplings ('bryndzové halušky') smothered in tangy sheep's-milk 'bryndza' cheese and sizzling smoked bacon bits headline hearty tables beside sauerkraut 'kapustnica' soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Weekends pull hikers up granite trails to wooden mountain huts ('chaty') and thermal mineral springs, while Easter Monday revives playful folk water-splashing and braided-willow traditions."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Jagged alpine granite peaks of the High Tatras tower above limestone ice caves, hilltop medieval fortresses, hand-joined wooden churches, and green Danube river plains."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "The world's highest per-capita car production, consumer electronics assembly, precision steel and engineering, thermal spa towns, and alpine ski resorts power a nimble economy."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer's 'Východná' folk gathering fills alpine meadows with embroidered vests, stomping dances, and the haunting deep resonance of tall wooden 'fujara' shepherd flutes."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked Central European country curving along the western Carpathian arc, sharing borders with five neighboring states."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A slender, graceful horizontal crescent or elongated teardrop curving east-to-west, fullest in its southwestern river plain and tapering toward a narrow eastern tail."
+      }
+    ],
+    "foodClue": "Creamy 'bryndzové halušky' sheep-cheese potato gnocchi, tender potato 'lokše' pancakes brushed with goose fat or poppy seeds, and crisp garlic-rubbed 'zemiakové placky' fritters.",
+    "languageClue": "A West Slavic tongue in Latin script featuring vowel-less words built on syllabic 'r' and 'l' (even accented 'ŕ' and 'ĺ'), soft carons, and the distinct umlaut 'ä.'"
+  },
+  {
+    "code": "SI",
+    "persona": "A painted-hive beekeeper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Hikers and neighbors cheerily call out 'Živjo!'—literally wishing you to live well—alongside polite 'Dober dan' and appreciative 'Hvala.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Swirled walnut 'potica' roll cake shares festive spreads with smoky garlic 'kranjska klobasa' sausage and multi-layered 'prekmurska gibanica' bursting with poppy seeds, apples, and curd."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Residents tend colorful hand-painted wooden beehives across alpine meadows, ride bikes down emerald valleys, and consider climbing their triple-peaked highest limestone summit a rite of passage."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Glacial alpine lakes mirror tiny island church spires above immense underground karst caverns, turquoise rivers, terraced hill vineyards, and a sun-warmed sliver of Adriatic coast."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Pharmaceuticals, precision automotive components, sleek home appliances, boutique skin-contact wines, sustainable forestry, beekeeping heritage, and green outdoor tourism drive prosperity."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late winter's 'Kurentovanje' sends towering sheepskin-clad 'Kurenti' jingling heavy cowbells through stone lanes to chase frost away before autumn wine blessings toast new vintages."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A compact Central-Southern European crossroads where the Julian Alps, limestone karst plateaus, Pannonian hills, and a short Adriatic shoreline meet within two hours' drive."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Famously resembles a plump running hen facing east, complete with a raised northeastern beak and a tiny coastal toe dipping into the Adriatic."
+      }
+    ],
+    "foodClue": "Cloud-light custard-and-puff-pastry 'kremna rezina' squares by alpine lakes, rolled holiday 'potica' nut cake, and dark nutty pumpkin-seed oil drizzled over salads and vanilla ice cream.",
+    "languageClue": "A South Slavic tongue in Latin script treasured by linguists as one of Europe's rare modern languages keeping a full grammatical dual form solely for pairs of two."
+  },
+  {
+    "code": "ES",
+    "persona": "A shaded-plaza olive-oil taster",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sunny plazas ring with '¡Hola! ¿Qué tal?' and rapid-fire double cheek kisses, turning polite 'Buenos días' mornings into lively late-night farewells."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Wide shallow pans simmer saffron-gold 'paella' down to a prized crispy rice crust ('socarrat'), joined by chilled tomato 'gazpacho' and thick potato-and-onion 'tortilla' omelets."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings unfold hopping between lively counters for shared 'tapas,' eating supper past nine, and lingering in joyful 'sobremesa' conversation long after plates are cleared."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "High golden plateaus, misty green Atlantic mountains, endless southern olive groves, dramatic Moorish palaces, sunlit Mediterranean coves, and volcanic island peaks share one vast terrain."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "World-leading olive oil and wine harvests, global fast-fashion retail, automotive plants, high-speed rail engineering, wind and solar power, and sun-and-culture tourism anchor industry."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "March's 'Las Fallas' torches giant satirical sculptures in thunderous fireworks, spring 'Ferias' swirl with flamenco guitars, and summer plazas cheer towering 'castells' human towers."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Occupies most of the southwestern Iberian Peninsula between the Atlantic Ocean and the Mediterranean Sea, extending outward to Mediterranean and volcanic Atlantic archipelagos."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, blocky pentagon—often likened to a stretched bull's hide—spanning most of a southwestern peninsula except for a tall rectangular strip missing along its western ocean flank."
+      }
+    ],
+    "foodClue": "Silky slices of acorn-fed 'jamón ibérico' cured ham, crisp cinnamon-dusted 'churros' dipped in thick dark chocolate, and spicy 'patatas bravas' shared across standing bars.",
+    "languageClue": "A global Romance tongue instantly recognized by inverted '¿' and '¡' punctuation and the tilde 'ñ,' thriving at home beside co-official regional tongues including an ancient isolate."
+  },
+  {
+    "code": "SE",
+    "persona": "A red-cottage cinnamon baker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A cheerful 'Hej!'—or doubled 'Hej hej!'—starts conversations everywhere, closing with 'Hej då' and a crisp 'Tack' guided by 'lagom,' just the right amount."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Tender pan-browned 'köttbullar' meatballs swim in creamy gravy beside mashed potatoes and tart lingonberry jam, joined by dill-cured 'gravlax' salmon and crisp rye 'knäckebröd.'"
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Workdays pause faithfully for sacred 'fika'—coffee paired with a freshly baked cardamom or cinnamon bun—and weekends roam freely through wild woods under 'Allemansrätten.'"
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Iron-red timber cottages dot birch-rimmed lakes, granite archipelagos of tens of thousands of islets, sprawling boreal pine forests, and snow-swept northern reindeer tundra."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Flat-pack minimalist furniture, global music streaming and game design, heavy trucks and telecom gear, iron ore, sustainable forestry, and prestigious annual science prizes lead exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Flower-crowned revelers dance around leafy 'Midsommar' maypoles under bright June skies, while candlelit December 'Lucia' choirs bring warm song to winter's darkest morning."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The largest nation on the Scandinavian Peninsula, stretching along the western Baltic Sea and Kattegat straits while sharing two land borders."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long, slender vertical ribbon running northeast-to-southwest down a northern peninsula, flanked off its southeastern shore by two elongated coastal islands."
+      }
+    ],
+    "foodClue": "Fragrant pearl-sugar 'kanelbullar' cinnamon rolls, festive 'smörgåsbord' pickled-herring spreads, and buttery cardamom 'semla' buns bursting with almond paste and whipped cream.",
+    "languageClue": "A sing-song North-European tongue featuring distinctive musical pitch accents and three extra letters ('å,' 'ä,' 'ö'), turning simple 'Hej hej!' into a warm melody."
+  },
+  {
+    "code": "CH",
+    "persona": "A mountain-railway conductor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Depending on which valley train you step off, conductors greet you with 'Grüezi,' 'Bonjour,' 'Buongiorno,' or a cheerful alpine 'Allegra!'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Communal cauldrons of bubbling white-wine cheese 'fondue' coat crusty bread cubes alongside scraped 'raclette' over baby potatoes and golden grated-potato 'Rösti' skillets."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Clockwork-punctual trains climb sheer passes, summer locals drift down crystal rivers clutching dry-bags, and citizens vote directly on national referendums several times each year."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Pyramidal snow-hooded glaciers tower over cow-belled emerald pastures, glassy cobalt lakes, red cogwheel mountain railways, and wooden chalets overflowing with geraniums."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Precision mechanical watchmaking, pharmaceuticals and life sciences, global banking and insurance, silky conched chocolate, tunnel engineering, and refined alpine hospitality anchor wealth."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Pre-dawn lantern-lit 'Fasnacht' fife-and-drum marches banish winter, spring 'Sechseläuten' burns a stuffed snowman to forecast summer, and autumn 'Désalpe' parades flower-crowned cattle."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked Alpine crossroads in Western-Central Europe, bordered by five neighbors and forming the snowy headwaters of both the Rhine and Rhône rivers."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, spiky horizontal oval or stubby star wider east-to-west, indented with rugged Alpine notches pointing southward and eastward."
+      }
+    ],
+    "foodClue": "Velvety milk chocolate crafted with alpine dairy, nutty aged 'Gruyère' and hole-studded 'Emmentaler' cheeses, and wholesome overnight 'Birchermüsli' oats invented at a mountain clinic.",
+    "languageClue": "Four official languages share cantonal borders harmoniously—distinct Alpine spoken dialects of a Central European tongue, two Romance tongues, and an ancient valley Rhaeto-Romance speech."
+  },
+  {
+    "code": "UA",
+    "persona": "A sunflower-steppe ceramicist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends call out a bright 'Pryvit!' across leafy courtyards, while polite meetings start with 'Dobryi den' and close with a warm 'Diakuiu.'"
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Deep-crimson 'borscht' beet soup arrives with garlic-glossed 'pampushky' rolls and sour cream, followed by plump hand-pinched 'varenyky' dumplings stuffed with tart cherries or potato."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families treasure regional cross-stitched linen 'vyshyvanka' shirts for celebrations, paint geometric wax-resist 'pysanky' Easter eggs, and bake braided 'korovai' ceremonial loaves."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Horizon-wide golden wheat and sunflower steppes nourished by jet-black 'chornozem' soil stretch between wooded Carpathian ridges, the broad Dnieper River, and sunlit Black Sea bluffs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Europe's vast 'breadbasket' exporting grain, corn, and sunflower oil joins resilient software engineering hubs, steelmaking, honey harvests, and aviation heritage."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midsummer 'Ivana Kupala' floats candlelit wreaths across rivers beside crackling bonfires, while vibrant winter 'Malanka' street plays and May 'Vyshyvanka Day' parades burst with color."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A vast Eastern European nation spanning from the Carpathian Mountains to the Black Sea and Sea of Azov, sharing borders with seven neighboring countries."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, sweeping horizontal expanse—the largest country lying wholly within Europe—crowned at its southern coast by a distinctive diamond-shaped peninsula."
+      }
+    ],
+    "foodClue": "UNESCO-recognized crimson 'borscht,' juicy sour-cherry 'varenyky' dumplings finished with butter and sugar, and crisp golden 'deruny' potato pancakes dipped in cool sour cream.",
+    "languageClue": "A melodic East Slavic tongue written in a distinct Cyrillic alphabet featuring 'ї,' 'є,' and 'ґ,' prized for lyrical vowels and tender everyday diminutives."
+  },
+  {
+    "code": "GB",
+    "persona": "A rainy-lane secondhand bookseller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Passersby nod with a breezy 'Alright?'—requiring only an 'Alright' back—and pepper every errand with cheerful 'Cheers!' and reflexive polite 'Sorry!'s."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Paper-wrapped crisp battered cod and thick-cut 'chips' doused in malt vinegar share comfort-food glory with Sunday roasts, gravy, and puffy 'Yorkshire pudding.'"
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Orderly queues form instinctively everywhere, any passing storm is cured by putting the kettle on for milky black tea, and evenings wind down at the corner pub."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Bright white coastal chalk cliffs, heather-blanketed misty highlands and deep lochs, stone-walled green pastures, ancient standing circles, and red-brick canal towns pack four distinct landscapes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Global finance, acclaimed film and music studios, jet engines, life-sciences research, offshore wind farms, historic universities, and smoky single-malt whisky distilling power trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Crisp November 5th skies explode with 'Bonfire Night' fireworks, muddy summer fields roar with iconic music festivals, and August cobbled lanes host sprawling fringe theater."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A sovereign archipelago off northwestern Europe occupying one large main island, the northeastern corner of a neighboring western island, and hundreds of smaller surrounding isles."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall, jagged main island widening along its southern base and tapering into a fjord-notched northern crown, paired with a compact patch across a narrow western sea."
+      }
+    ],
+    "foodClue": "Warm buttermilk 'scones' layered with thick clotted cream and jam for afternoon tea, rich spiced chicken tikka masala, and tangy aged farmhouse 'Cheddar' with chutney.",
+    "languageClue": "Its globally spoken North Sea tongue blends old Germanic roots with Norman vocabulary, packing dozens of distinct regional accents plus living Celtic tongues onto one island chain."
+  },
+  {
+    "code": "VA",
+    "persona": "A frescoed-gallery archivist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Quiet marble cloisters echo with polite 'Buongiorno,' classical 'Salve,' and solemn blessings of 'Pax vobis'—peace be with you."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Simple central-peninsula lunches pair peppered 'cacio e pepe' pasta with crispy fried artichokes, orchard figs, crusty bread, and pressed garden olive oil."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Morning bronze basilica bells set the schedule as striped Renaissance-uniformed guards stand watch at arched gates and visitors mail cards through a famously swift tiny post office."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A colossal soaring dome rises over sweeping curved marble colonnades, manicured terraced hilltop gardens, masterpiece frescoed ceilings, and fortified travertine walls."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "World-famous art museum admissions, rare collector postage stamps and euro coins, multilingual scholarly publishing, conservation labs, and global voluntary contributions sustain operations."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midnight Christmas Eve and Easter Sunday choral masses fill an immense marble square beneath a central balcony delivering seasonal blessings to millions watching worldwide."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "The smallest independent state on Earth by both area and population—a walled sovereign enclave nestled entirely inside one historic city west of the Tiber River."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A miniature irregular polygon spanning less than half a square kilometer, anchored along its eastern edge by a grand keyhole-shaped square."
+      }
+    ],
+    "foodClue": "Classic central-peninsula 'cacio e pepe' pecorino pasta, crispy trimmed artichokes, and unassuming courtyard refectory suppers of fresh seasonal fruit, olives, and espresso.",
+    "languageClue": "Keeps ancient liturgical Latin alive for official decrees, stone inscriptions, and even cash-machine menus, while everyday office life runs in the surrounding peninsula's melodic Latin-derived tongue."
+  },
+  {
+    "code": "XK",
+    "persona": "A bustling boulevard macchiato barista",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Lively pedestrian streets buzz with a crisp 'Tung!' or warm 'Mirëdita' and 'Përshëndetje,' echoed by 'Dobar dan' in neighboring valley communities."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Labor-of-love 'flija' layers dozens of thin crepe-like batter and cream petals slow-baked outdoors beneath glowing metal 'sač' domes alongside savory baked 'tava' lamb."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Europe's youngest population turns sunlit boulevards into nonstop open-air lounges, lingering for hours over remarkably silky, micro-foamed 'macchiato' coffees."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering serrated alpine peaks frame fertile highland basins, white-water marble gorges, arched Ottoman stone bridges, and frescoed hilltop medieval monasteries."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Energetic young tech and software teams, global diaspora ties, mineral and energy reserves, sweet hillside vineyards, and hand-twisted filigree silver craftsmanship drive commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every August, celebrated 'DokuFest' screens international documentaries outdoors beside historic stone bridges and riverbeds, joined by packed summer park music festivals."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "A landlocked highland country in the western Balkans, cradled inside a natural amphitheater of mountain crests and bordered by four neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, softly rounded tilted diamond or broad rhomboid framed cleanly on almost every side by highland mountain ridges."
+      }
+    ],
+    "foodClue": "Sunburst-patterned 'flija' baked layer by layer under glowing embers with tangy 'kajmak,' oven-stuffed 'speca të mbushur' peppers, and silky café 'macchiato' served everywhere.",
+    "languageClue": "Spoken mainly in a solitary Indo-European branch using Latin letters with 'ë' and 'ç'—where 'Tung' greets friends—alongside an official South Slavic tongue."
+  }
+]

@@ -60,8 +60,30 @@ const REGIONS: Record<string, { continent: string; codes: string }> = {
 };
 
 const LANDLOCKED = new Set(
-  "AF AD AM AT AZ BY BT BO BW BF BI CF TD CZ SZ ET HU KZ XK KG LA LS LI LU ML MD MN NP NE MK PY RW SM RS SK SS CH TJ UG VA ZM ZW UZ TM".split(" "),
+  "AF AD AM AT AZ BY BT BO BW BF BI CF TD CZ SZ ET HU KZ XK KG LA LS LI LU MW ML MD MN NP NE MK PY RW SM RS SK SS CH TJ UG VA ZM ZW UZ TM".split(" "),
 );
+
+/** Sovereign island / maritime states with no land borders and island geography. */
+const ISLANDS = new Set(
+  "AG BS BH BB CV KM CU CY DM FJ GD IS JM JP KI MG MV MT MH MU FM NR NZ PW PH KN LC VC WS ST SC SG SB LK TO TT TV VU TW".split(" "),
+);
+
+/** Clean canonical URL slugs where display name includes a parenthetical alternate. */
+const SLUG_OVERRIDES: Record<string, string> = {
+  MM: "myanmar",
+};
+
+function toCountrySlug(code: string, name: string): string {
+  if (SLUG_OVERRIDES[code]) return SLUG_OVERRIDES[code];
+  return name
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/&/g, " and ")
+    .replace(/['’ʼ.]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 /** Capitals that are disputed or easily misread; the hints never need them. */
 const NO_CAPITAL = new Set(["IL", "PS"]);
@@ -87,6 +109,7 @@ const rows = CODES.map((code) => {
     .filter((lang): lang is string => Boolean(lang));
   return {
     code,
+    slug: toCountrySlug(code, name),
     name,
     flag: getEmojiFlag(code as never),
     continent: place.continent,
@@ -94,8 +117,15 @@ const rows = CODES.map((code) => {
     capital: NO_CAPITAL.has(code) ? null : fact.capital || null,
     languages: [...new Set(langs)],
     landlocked: LANDLOCKED.has(code),
+    island: ISLANDS.has(code),
   };
 });
+const seenSlugs = new Set<string>();
+for (const row of rows) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)) throw new Error(`Invalid slug for ${row.code}: ${row.slug}`);
+  if (seenSlugs.has(row.slug)) throw new Error(`Duplicate slug: ${row.slug}`);
+  seenSlugs.add(row.slug);
+}
 const unused = [...regionOf.keys()].filter((code) => !CODES.includes(code));
 if (unused.length) throw new Error(`Regions list codes the game doesn't use: ${unused.join(" ")}`);
 

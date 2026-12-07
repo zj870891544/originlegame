@@ -1,0 +1,2354 @@
+[
+  {
+    "code": "AG",
+    "persona": "A yacht-harbor steelpan player",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends hail each other along sun-drenched lanes with a warm \"Wah gwaan?\" or a melodic \"Good morning\" that always earns a lingering smile."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Our national comfort plate pairs golden cornmeal-and-okra fungee with hearty pepperpot stew, alongside sweet spiced ducana steamed inside banana leaves."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Sunday afternoons climb up to a breezy clifftop lookout where locals and sailors dance to steelbands and sizzling barbecue as the sun drops into the sea."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "People boast we have a powdery beach for every single day of the year, backed by rolling green hills, coral lagoons, and a historic stone naval dockyard."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Boutique coastal tourism, world-class yacht regattas, and marine hospitality anchor our island livelihood alongside small-scale fishing and sweet black pineapples."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every spring our harbors fill with racing sails for Sailing Week, followed in August by an exuberant Emancipation Carnival of calypso, feathered costumes, and Jouvert dawn parades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit in the Eastern Caribbean's Leeward Islands where the Atlantic meets turquoise reefs, east of Saint Kitts and Nevis and north of Guadeloupe."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two main limestone-and-coral islands—a ragged scalloped southern orb paired with a flat northern sister housing a broad lagoon—plus one tiny rocky islet to the southwest."
+      }
+    ],
+    "foodClue": "Steamed cornmeal-and-okra dumplings called fungee soak up rich spinach-and-meat pepperpot, often followed by tangy sweet-potato ducana and honey-sweet black pineapple.",
+    "languageClue": "English is official, yet everyday market banter flows in a rhythmic Leeward Creole peppered with \"Me nah know\" and playful clipped island vowels."
+  },
+  {
+    "code": "AR",
+    "persona": "A neighborhood parrilla grill master",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Conversations open with an affectionate \"Che, ¿todo bien?\" and a single cheek kiss, spoken in a sing-song cadence that bends Spanish verbs toward \"vos.\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Sunday revolves around a slow wood-fired asado glistening with herbaceous chimichurri, crimped baked empanadas, and flaky alfajores oozing caramel dulce de leche."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Friends circle up in parks passing a single hollowed gourd of hot bitter yerba mate through a metal bombilla, then linger over sobremesa past midnight."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Our scenery leaps from roaring subtropical jungle waterfalls and vast cattle-dotted grasslands to wind-scoured Patagonian steppes and jagged southern glaciers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Fertile plains yield soybeans, wheat, and prized pasture-raised beef, joined by high-altitude Malbec vineyards, lithium salt flats, and an ambitious software sector."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn brings grape-harvest Vendimia pageants in the Andean foothills, while winter warms up with late-night tango milongas and roaring football stadium chants."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor the southeastern Southern Cone of South America, stretching from subtropical borders with Brazil and Paraguay all the way to subantarctic Tierra del Fuego."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long, tapering vertical wedge framed by an endless jagged mountain border to the west and an indented Atlantic coastline narrowing to a southern point."
+      }
+    ],
+    "foodClue": "Wood-embered beef ribs brushed with garlicky parsley chimichurri share the table with hand-crimped empanadas and shortbread cookies sandwiching thick caramelized milk.",
+    "languageClue": "Rioplatense Spanish softens double-L sounds into a crisp \"sh\" and greets friends with \"Che\" and \"¿Cómo andás?\" in a distinctly Italian-inflected lilt."
+  },
+  {
+    "code": "AU",
+    "persona": "A coastal flat-white barista",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Strangers flash an easy grin and call out \"G'day, how ya going?\" before shortening every afternoon into \"arvo\" and every breakfast into \"brekkie.\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Mornings start with a thin scrape of dark savory yeast spread on buttered toast, while weekends bring flaky meat pies, chocolate-coconut lamingtons, and crisp meringue pavlova."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Early risers grab a velvety flat white after dawn ocean swims, and neighbors gather around sizzling park barbecues and summer backyard cricket pitches."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Red-ochre desert monoliths and aromatic eucalyptus bushland run outward toward blinding white surf beaches and the planet's largest living coral reef system."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Massive shipments of iron ore, lithium, coal, and liquefied natural gas sail from our ports alongside fine merino wool, wheat, wine, and world-class research."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer rings in with dazzling harbor fireworks and a beloved Boxing Day Test cricket match, while spring pauses nationwide for a storied thoroughbred horse race."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We occupy an entire island continent in the Southern Hemisphere between the Indian and South Pacific Oceans, south of Indonesia and west of New Zealand."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, kidney-shaped mainland punctuated by a big northern gulf and a sweeping southern bight, accompanied below by a compact heart-shaped island."
+      }
+    ],
+    "foodClue": "Hot hand-held beef pies dotted with tomato sauce, dark salty yeast spread on toast, and spongy coconut-rolled cake squares define casual dining from coast to Outback.",
+    "languageClue": "English is spoken nationwide in a laid-back drawl famous for clipping words—\"servo,\" \"barbie,\" \"no worries\"—alongside hundreds of resilient Indigenous Dreamtime languages."
+  },
+  {
+    "code": "BS",
+    "persona": "A conch-shack fisherman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors call out \"Hey bey, how you makin' out?\" with a musical coastal lilt that turns casual street encounters into unhurried porch chats."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Freshly scored conch salad tossed with lime, sweet peppers, and fiery goat pepper joins golden cracked conch fritters, peas 'n' rice, and warm rum-sauced guava duff."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Artisans plait dried palm fronds into vibrant straw baskets by day, and seaside fish fries fill with clinking dominoes and rake-and-scrape accordion rhythms at dusk."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Electric-turquoise shallows, pink-sand coves, and deep sapphire limestone blue holes stretch across hundreds of low coral cays—some even patrolled by swimming pigs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Crystal-water resort tourism, mega-yacht marinas, international financial services, and a major maritime shipping registry keep our island chain thriving."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Before dawn on Boxing Day and New Year's Day, Junkanoo erupts in towering crepe-paper costumes, thundering goatskin drums, brass horns, and shimmering cowbells."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form a sprawling Atlantic archipelago of 700 islands and over 2,000 cays lying just southeast of Florida and north of Cuba."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A graceful northwest-to-southeast sweep of slender, boomerang-shaped coral islands and speckled cays draped across shallow aquamarine banks."
+      }
+    ],
+    "foodClue": "Crisp battered sea snail known as cracked conch and zesty lime-cured conch salad sit beside thyme-scented peas 'n' rice and rolled guava pastry glazed in butter-rum sauce.",
+    "languageClue": "English shares the streets with a bright, clipped Atlantic Creole where \"bey\" addresses any friend and \"t'ing\" or \"muddo sick\" punctuates lively storytelling."
+  },
+  {
+    "code": "BB",
+    "persona": "A rum-shop dominoes regular",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Locals greet you with a lively \"How yuh doin'?\" or an amazed \"Wuhloss!\" in a brisk, staccato cadence unmistakable across the islands."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Our signature dish blends silky cornmeal-and-okra cou-cou with herb-seasoned flying fish, flanked by golden baked macaroni pie and crisp salted fish cakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "On Friday nights everyone crowds seaside fish-fry stalls for sizzling marlin, loud domino slaps in painted village rum shops, and spirited cricket debates."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Unlike our volcanic neighbors, we rose from ancient coral limestone, offering calm turquoise western bays, underground stalactite caverns, and wild Atlantic surf on the east."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Centuries-old sugarcane estates still distill some of the world's earliest aged rums, now joined by luxury hospitality, international business services, and renewable solar initiatives."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Summer peaks with Crop Over, a historic sugarcane-harvest festival culminating in Grand Kadooment Day's dazzling feathered procession and non-stop soca anthems."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit completely on our own out in the open Atlantic as the easternmost island of the Lesser Antilles, well east of Saint Vincent and Saint Lucia."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A single, tidy pear-shaped coral island—just 34 kilometers tall—tapering smoothly toward its northern headland and widening across its southern coast."
+      }
+    ],
+    "foodClue": "Velvety cornmeal-and-okra cou-cou topped with tangy Creole-sauced flying fish leads the menu, paired with spicy mustard-laced macaroni pie and nutmeg-dusted rum punch.",
+    "languageClue": "Standard English blends effortlessly with a crisp, rhythmic island dialect packed with vivid proverbs and swift greetings like \"Wah happenin', man?\""
+  },
+  {
+    "code": "BZ",
+    "persona": "A barrier-reef dive boat captain",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Down by the pier you'll hear a cheerful \"Weh di go aan?\" in Kriol, answered just as warmly with \"Buenas\" or a Maya greeting farther inland."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Puffy golden fry jacks open the morning, while lunch centers on recado-spiced stewed chicken with coconut rice and beans, caramelized plantains, and tangy potato salad."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Sandy island towns live by the motto \"Go Slow\" aboard rattling golf carts, while southern coastal villages gather for hypnotic Garifuna drumming and punta dancing."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Our shoreline guards the Western Hemisphere's longest barrier reef and a famous circular Great Blue Hole, while emerald jungle hides towering limestone Maya temples."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Reef-and-rainforest eco-tourism pairs with sugarcane, citrus groves, cacao, bananas, and marine exports like spiny lobster and farmed shrimp."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each November 19, dugout canoes paddle ashore at dawn amid drumming and yellow-and-black flags for Garifuna Settlement Day, right after exuberant September patriotic parades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are Central America's only English-speaking nation, facing the Caribbean Sea right below Mexico's Yucatán Peninsula and east of Guatemala."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact vertical rectangle with a straight western jungle border, notched at the northeast by a broad bay and fringed offshore by a dotted string of coral cays."
+      }
+    ],
+    "foodClue": "Rich coconut-milk fish stew called hudut served with pounded plantain shares the spotlight with puff-fried breakfast dough and annatto-rubbed chicken over coconut rice and beans.",
+    "languageClue": "English is the sole official tongue in Central America here, woven daily with lively Kriol (\"Weh di go aan?\"), Spanish, Garifuna, and indigenous Maya languages."
+  },
+  {
+    "code": "BO",
+    "persona": "A high-plateau textile merchant",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "In chilly mountain plazas greetings shift gracefully between \"Buen día,\" Aymara \"Kamisaki,\" and Quechua \"Allillanchu,\" reflecting dozens of living official tongues."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Mid-morning calls for juicy, broth-filled baked salteña pastries, followed later by sizzling pique macho platters or warm spiced purple-corn api morado with crisp buñuelos."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Cholita women in jaunty bowler hats and layered pollera skirts navigate bustling highland markets, where shoppers sip fragrant coca-leaf tea to soothe the thin altitude."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "High-altitude horizons span the sky-reflecting Salar de Uyuni salt flats and deep cobalt Lake Titicaca before plunging down sheer cloud-forest roads into Amazonian plains."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vast lithium-rich salt brines, natural gas, tin, silver, and zinc sustain our highlands, while fertile eastern lowlands harvest soybeans, quinoa, and Brazil nuts."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Pre-Lenten Carnival transforms a high mining city into a spectacle of horned Diablada devil dancers, while January's Alasitas fair trades tiny miniature charms for good fortune."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit high and landlocked in the heart of South America, ringed by five neighbors: Brazil, Paraguay, Argentina, Chile, and Peru."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, faceted inland polygon sloping from a jagged western Andean spine across vast eastern river basins and southern dry plains."
+      }
+    ],
+    "foodClue": "Sweet-crusted baked salteñas brimming with savory meat broth are eaten upright at 10 a.m., often chased with steaming cinnamon-spiced purple corn drink and golden fried dough.",
+    "languageClue": "Spanish stands alongside thirty-six recognized indigenous tongues—above all Aymara and Quechua—preserving greetings like \"Kamisaki\" across high-altitude valleys and markets."
+  },
+  {
+    "code": "BR",
+    "persona": "A seaside samba percussionist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends swoop in with warm cheek kisses and an upbeat \"Oi, tudo bem?\"—almost always answered with an enthusiastic \"Beleza!\" and a thumbs-up."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Saturdays smell of slow-simmered black-bean feijoada served with toasted cassava farofa and orange slices, while bakeries pull trays of chewy cheese bread (pão de queijo) from the oven."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Afternoons pause for tiny sweet cafézinho shots, foot-volleyball rallies on golden beaches, and spontaneous neighborhood roda de samba circles pulsing into the night."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "We shelter the lion's share of the Amazon rainforest and wildlife-rich Pantanal wetlands alongside dramatic granite coastal peaks and sweeping Atlantic dunes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We lead the globe in coffee, soybeans, orange juice, and sugarcane ethanol while also exporting iron ore, beef, oil, and regional passenger jets."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Before Lent, colossal samba-school parades and neighborhood street blocos stop the whole country, followed in June by rural Festas Juninas with bonfires and plaid-shirt folk dances."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We cover nearly half of South America along a massive Atlantic shoreline, bordering every mainland neighbor on the continent except Chile and Ecuador."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An immense, eastward-jutting rounded triangle with a sprawling northern rainforest dome tapering neatly into a narrow southern boot-like wedge."
+      }
+    ],
+    "foodClue": "Earthy black-bean and pork feijoada topped with crunchy manioc flour shares national affection with warm tapioca cheese puffs, chilled purple açaí bowls, and fudgy brigadeiro truffles.",
+    "languageClue": "We are the sole Portuguese-speaking nation in the Western Hemisphere, bending everyday speech into musical, open vowels filled with \"Tudo joia?\" and \"Valeu!\""
+  },
+  {
+    "code": "CA",
+    "persona": "A sugar-shack maple tapper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Whether someone opens with \"Hey, how's it going, eh?\" or a crisp \"Bonjour, ça va?\", an unhurried apology is almost always ready if shoulders brush."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming fries layered with squeaky fresh cheese curds and rich brown gravy define late-night comfort, chased by gooey butter tarts and golden maple taffy rolled on clean snow."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Winters revolve around frozen neighborhood ice rinks and morning \"double-double\" coffee runs, while brief warm summers scatter families toward cedar lakeside cabins and canoes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Turquoise glacier-fed alpine lakes and endless boreal pine forests stretch past crimson autumn maples all the way north to polar tundra and aurora-lit skies."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Softwood lumber, potash, wheat, hydroelectric power, crude oil, and world-leading maple syrup groves run alongside aerospace engineering, visual effects, and clean technology."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Sub-zero February nights light up with carved ice-palace winter carnivals and canoe races across frozen rivers, while July 1 decks every town square in red and white."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We crown northern North America along the 49th parallel as the world's second-largest country, touching the Atlantic, Pacific, and Arctic Oceans."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A colossal northern landmass sliced cleanly across much of its southern edge, cradling a giant inland bay and topped by a sprawling maze of Arctic islands."
+      }
+    ],
+    "foodClue": "Crisp fries smothered in squeaky cheese curds and hot gravy anchor casual diners, paired with spiced tourtière meat pies, Nanaimo bars, and amber maple syrup drizzled over snow.",
+    "languageClue": "Officially bilingual in English and French, everyday conversation switches effortlessly from \"Bonjour-Hi\" in eastern boulevards to friendly \"eh?\" tags and dozens of First Nations and Inuktitut languages."
+  },
+  {
+    "code": "CL",
+    "persona": "A highland stargazing guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends rattle off a rapid, melodic \"¿Cómo estái, po?\" and check that you follow along with a friendly \"¿Cachái?\" at the end of every story."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Clay bowls of golden sweet-corn pastel de choclo and hearty cazuela stew share the table with giant oven-baked empanadas de pino and hot dogs piled high with mashed avocado."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Instead of a heavy dinner, families gather around early evening for \"once\"—a cozy spread of tea, toasted marraqueta bread, ripe avocado, and sweet manjar."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Travel down our length and you cross the planet's driest star-drenched desert, Mediterranean vineyard valleys, emerald volcano-ringed lakes, and shattered subpolar fjords."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We lead the world in copper mining and export huge volumes of lithium, farmed Pacific salmon, crisp coastal wines, and fresh southern-hemisphere fruit."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every mid-September, Fiestas Patrias erupts in open-air fondas with fluttering white-handkerchief cueca dances, rodeo rings, and sweet fermented chicha toasts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We cling to South America's southwestern Pacific edge, walled off from Argentina to the east by the towering Andes and reaching south toward Antarctica."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An astonishingly thin, ribbon-like vertical sliver stretching over 4,300 kilometers north to south before splintering into a lacy archipelago of icy fjords."
+      }
+    ],
+    "foodClue": "Baked sweet-corn casserole over seasoned beef, smoky merkén-spiced seafood stews, and crusty rolls loaded with creamy avocado define meals from desert coast to southern archipelago.",
+    "languageClue": "Fast-paced Spanish drops final S sounds and tacks \"po\" onto quick phrases like \"Sí, po\" and \"¿Cachái?\", alongside indigenous Mapudungun spoken in the forested south."
+  },
+  {
+    "code": "CO",
+    "persona": "A cloud-forest coffee grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Shopkeepers welcome you with a gracious \"A la orden\" while old friends trade a musical \"¿Qué más, pues?\" in warm, unhurried Spanish."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Heaping bandeja paisa platters stack red beans, rice, crispy pork belly, avocado, and fried plantain beside griddled corn arepas and comforting three-potato ajiaco soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Street vendors pour steaming paper cups of sweet black tinto coffee at dawn, and warm evenings swirl with nimble salsa steps, vallenato accordions, and cumbia beats."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Three towering Andean mountain chains shelter valleys of sky-high wax palms and misty coffee slopes, flanked by Caribbean reefs, Pacific jungle, and Amazon tributaries."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-altitude mild arabica coffee, vivid green emeralds, vibrant cut flowers, bananas, and petroleum fuel an energetic, diverse workforce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "A joyful Caribbean-coast Carnival fills February streets with cumbia parades, while August honors highland growers who carry colossal floral displays on wooden frames across their backs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form the northwestern gateway of South America—the continent's only country with shorelines on both the Pacific Ocean and the Caribbean Sea—linking to Panama."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A rough diamond perched at the top-left of South America, notched by dual western and northern coasts with a boxy rainforest tail reaching southeast."
+      }
+    ],
+    "foodClue": "Warm griddled cornmeal arepas filled with melted cheese sit beside hearty mountain platters of red beans, crisp chicharrón, sweet plantain, and herb-scented potato soup.",
+    "languageClue": "Renowned for clear, polite Spanish rich with \"con mucho gusto\" and regional warmth like \"parcero\" or \"chevere,\" spoken alongside over sixty indigenous and Creole tongues."
+  },
+  {
+    "code": "CR",
+    "persona": "A cloud-forest naturalist guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Two sunny words—\"Pura vida!\"—serve equally as hello, thank you, you're welcome, and an entire coastal-and-mountain outlook on living well."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Every morning smells of gallo pinto—savory rice and black beans perfumed with tangy vegetable-spice sauce—paired with fried sweet plantains, sour cream, and fresh eggs."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Coffee brews slowly through a cotton chorreador sock over wooden stands, and locals gather at family-run soda diners for generous midday casado lunch plates."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Protected cloud forests alive with resplendent quetzals and tree-hugging sloths drape steaming volcanic cones, while twin coastlines invite surfers and nesting sea turtles."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Having abolished our standing army decades ago, we thrive on green eco-tourism, high-tech medical device manufacturing, specialty highland coffee, and sweet golden pineapples."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every September 14, children parade handmade glowing paper lanterns through twilight streets, while regional fiestas showcase intricately hand-painted wooden oxcarts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We span the narrow Central American bridge between Nicaragua to the north and Panama to the south, facing both the Pacific Ocean and Caribbean Sea."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A gently curving diagonal waist pinched between two oceans, scalloped with two distinct peninsulas along its Pacific edge and a smooth Caribbean arc."
+      }
+    ],
+    "foodClue": "Savory black-bean-and-rice gallo pinto splashed with mild spiced Lizano sauce anchors breakfast, while midday casado plates balance stewed meat, crispy plantains, and fresh cabbage salad.",
+    "languageClue": "Polite Central American Spanish softens R sounds, embraces affectionate diminutives like \"poquito\" and \"cafecito,\" and sums up every greeting with \"Pura vida!\""
+  },
+  {
+    "code": "CU",
+    "persona": "A vintage-sedan street mechanic",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "From shaded balconies comes a breezy \"¿Qué bolá, asere?\" spoken in swift, drum-beat Spanish that turns every sidewalk chat into theater."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Tender braised shredded beef (ropa vieja) meets fragrant black beans cooked with rice—nicknamed Moors and Christians—alongside twice-fried green plantain coins."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Dominoes slap fiercely onto corner wooden tables beside gleaming 1950s chrome sedans, while tiny shots of jet-black sweet cafecito fuel evening son and salsa rhythms."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Emerald tobacco valleys rise into dramatic dome-shaped limestone mogotes inland, while powdery white cays and coral reefs ring a long sun-bleached seawall coast."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Hand-rolled artisanal cigars, aged sugarcane rum, nickel mining, seaside tourism, and an internationally dispatched corps of physicians define our livelihood."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Sweltering summer nights burst with brass-and-conga Carnival comparsas, while December's Parrandas pit rival neighborhoods against each other in dazzling handmade floats and fireworks."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the largest island in the Caribbean Sea, stretched across the mouth of the Gulf just south of Florida and west of Hispaniola."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long, gently arching island silhouette famously likened to a resting green crocodile facing west, trailed by one rounded island off its southwestern belly."
+      }
+    ],
+    "foodClue": "Slow-simmered tomato-and-pepper shredded beef (ropa vieja) pairs with garlic-scented black beans and rice, crispy smashed plantain tostones, and syrupy espresso shots.",
+    "languageClue": "Lively Caribbean Spanish clips final consonants, rolls smoothly over African-rooted slang like \"¿Qué bolá?\" and \"chévere,\" and carries the unmistakable pulse of island music."
+  },
+  {
+    "code": "DM",
+    "persona": "A rainforest trail herbalist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Along misty mountain footpaths neighbors call out a bright \"Sa ka fèt?\" in melodic Kwéyòl or a warm \"Good morning\" echoed by rushing creek water."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming bowls of earthy callaloo soup simmered with dasheen leaves and land crab accompany roasted breadfruit, boiled green bananas, and ginger-spiced bush tea."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Life follows the rain and the trails: hikers unwind in natural volcanic sulfur springs, and Kalinago artisans weave intricate waterproof baskets from split larouma reeds."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Nicknamed the Nature Island, our steep emerald peaks hold 365 rivers, thundering twin waterfalls, black volcanic coves, and the world's second-largest steaming Boiling Lake."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Sustainable rainforest eco-tourism, whale watching, aromatic bay-leaf oil, bananas, citrus, and geothermal energy projects keep our rugged island self-reliant."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "October rings out with the World Creole Music Festival's bouyon and zouk bands, while pre-Lenten Carnival fills narrow streets with stilt-walkers and fringe-costumed sensay masqueraders."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit in the mountainous Lesser Antilles of the Eastern Caribbean, tucked directly between the French-governed islands of Guadeloupe to the north and Martinique to the south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, upright almond-shaped volcanic island ridged steeply from north to south with almost no flat coastal plains."
+      }
+    ],
+    "foodClue": "Velvety green dasheen-leaf callaloo soup with crab and dumplings leads rustic meals alongside fire-roasted breadfruit, smoked river fish, and tangy passionfruit juice.",
+    "languageClue": "English is official, yet hillside villages sing in French-lexicon Antillean Kwéyòl—trading \"Sa ka fèt?\" and \"Mèsi anpil\"—beside the proud heritage of the Caribbean's largest Kalinago community."
+  },
+  {
+    "code": "DO",
+    "persona": "A corner-store bachata guitarist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends slap palms and trade an energetic \"¿Qué lo qué?\" or \"Dime a ver,\" turning every sidewalk meeting into warm, animated banter."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Breakfast shines with silky mashed green plantains (mangú) crowned with pickled red onions, fried cheese, and crispy salami—affectionately nicknamed \"the three hits.\""
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings spill out around lively colmadón corner stores pulsing with tender bachata guitars and brassy merengue, while sandlot baseball diamonds stay packed until sunset."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Powdery coconut-lined beaches and translucent azure lagoons rise inland toward amber-rich pine ridges and Pico Duarte, the highest mountain peak in the Caribbean."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Year-round beach tourism leads the region alongside gold mining, prized hand-rolled cigars, organic cocoa, medical instruments, and major baseball talent exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every February Sunday erupts in Carnival parades where horned, mirror-covered diablo cojuelo masqueraders twirl brightly colored capes and crack theatrical inflated bladders."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We occupy the eastern two-thirds of the Greater Antilles island of Hispaniola, sharing our western mountain border with Haiti across from Puerto Rico."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A chunky landmass clipped along a north-south western border, flaring eastward into a broad, beach-rimmed wedge with a small southern peninsula."
+      }
+    ],
+    "foodClue": "Creamy mashed green plantains topped with vinegary red onions, fried white cheese, and salami lead breakfast, while midday tables serve hearty seven-meat sancocho stew.",
+    "languageClue": "Rapid, joyful Caribbean Spanish drops syllable-final S sounds and greets pals with \"¿Qué lo qué?\" and \"¡Ta to'!\" over rhythmic island slang."
+  },
+  {
+    "code": "EC",
+    "persona": "A fine straw-hat weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Highland friends greet you with a warm \"¿Cómo estás, ñaño?\"—borrowing the Kichwa word for sibling right into everyday Spanish."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Golden potato-and-cheese llapingacho patties sit beside slow-roasted pork hornado and toasted corn, while coastal bowls brim with tomato-citrus shrimp ceviche topped with crunchy popcorn."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Skilled artisans hand-weave whisper-fine toquilla straw hats prized worldwide, while colorful mountain textile plazas hum with bargaining from early dawn."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "In a single day you can leave snow-capped volcanic cones along our Avenue of Volcanoes, cross dense Amazon headwaters, or sail out to Pacific islands of giant tortoises."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We ship billions of bananas, Pacific shrimp, long-stemmed highland roses, and rare fine-aroma cacao beans alongside crude oil—all traded in U.S. dollars."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "At midnight on New Year's Eve, streets blaze as families burn humorous papier-mâché años viejos effigies to leave past troubles behind, followed by fragrant February fruit-and-flower parades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We straddle the zero-degree latitude line on South America's Pacific coast, tucked cleanly between Colombia to the north and Peru to the south and east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact triangular wedge curving along the Pacific and narrowing east into the Amazon, accompanied far offshore by a volcanic cluster of Pacific islands."
+      }
+    ],
+    "foodClue": "Crispy griddled potato-and-cheese cakes called llapingachos accompany slow-roasted pork and hominy, while coastal shrimp ceviche arrives uniquely garnished with salty popcorn and plantain chips.",
+    "languageClue": "Clear Andean Spanish interweaves expressive Kichwa loanwords—like \"ñaño\" for brother and \"achachay!\" when it's chilly—spoken alongside indigenous Shuar and coastal dialects."
+  },
+  {
+    "code": "SV",
+    "persona": "A dusk-market pupusa maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends trade an upbeat \"¿Qué ondas, vos?\" and describe anything wonderful as \"¡Qué chivo!\" in warm, unhurried Central American Spanish."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "The unmistakable clap-clap of hands patting thick corn dough signals hot pupusas stuffed with gooey cheese, beans, and loroco flower buds under tangy curtido slaw."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Dusk gathers whole families around neighborhood griddles for steaming corn atol drinks, while dawn draws surfers onto black volcanic-sand point breaks."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Known as the Land of Volcanoes, our compact hills pack over twenty dramatic cones, shimmering sapphire crater lakes, and shade-grown highland coffee slopes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Apparel manufacturing, high-elevation coffee, raw sugar, regional air-and-port logistics, and pioneering digital payment initiatives power our bustling economy."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "August honors our patron saint with weeklong street parades, while one daring town hurls blazing kerosene-soaked rags through the dark in the annual Las Bolas de Fuego festival."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the smallest and most densely populated country on the Central American mainland, and the region's only nation fronting strictly the Pacific Ocean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tidy, horizontal trapezoid tucked snugly beneath Guatemala and Honduras along a sweeping volcanic Pacific coastline."
+      }
+    ],
+    "foodClue": "Hand-patted griddled corn tortillas stuffed with melty cheese, savory pork, and fragrant loroco blossoms are piled high with crunchy fermented cabbage slaw and mild red salsa.",
+    "languageClue": "Expressive voseo Spanish peppered with Nahuat roots turns \"cool\" into \"chivo,\" welcomes pals with \"¿Qué ondas?\", and preserves indigenous names across every volcano and town."
+  },
+  {
+    "code": "FJ",
+    "persona": "A coral-lagoon outrigger guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Every walkway rings with a booming, grin-splitting \"Bula!\"—a blessing of life and health that turns total strangers into instant neighbors."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Silky kokoda pairs raw reef fish cured in lime with rich coconut cream, sharing feasts with underground lovo earth-oven roasts and fragrant South Asian-style curry roti."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Villagers clap cupped hands around a carved wooden tanoa bowl to drink earthy kava (yaqona) at sunset, right after passionate village matches of rugby sevens."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "More than 300 emerald volcanic islands and coral atolls rise from kaleidoscopic soft-coral reefs, waterfalls, and mist-draped interior highlands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Warm island hospitality leads our livelihood alongside globally famous bottled artesian spring water, raw sugarcane, mahi-mahi fisheries, and mahogany timber."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Annual Hibiscus Festival parades burst with floral floats and choral singing, Diwali lights up autumn nights with clay lamps, and traditional firewalkers step calmly across white-hot stones."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We stand at the Melanesian-Polynesian crossroads of the South Pacific, sitting east of Vanuatu, west of Tonga, and north of New Zealand."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A scattered coral archipelago anchored by two big volcanic islands—one broad oval below and one elongated ridge northeast—circled by dozens of tiny islets."
+      }
+    ],
+    "foodClue": "Chilled citrus-cured reef fish bathed in thick coconut cream (kokoda) meets smoky underground earth-oven taro, tender cassava, and spiced curries wrapped in soft roti.",
+    "languageClue": "Three official tongues blend seamlessly: English, an Austronesian island language famous for the joyful greeting \"Bula!\" and \"Vinaka,\" and a lively local Hindi dialect."
+  },
+  {
+    "code": "GD",
+    "persona": "A hillside nutmeg sorter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Along spice-scented winding lanes, neighbors greet each other with a warm \"Wah happenin'?\" or an encouraging \"Big up yuhself.\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming cast-iron pots of oil down slow-simmer breadfruit, salted meat, callaloo, and dumplings in golden turmeric coconut milk until every last drop is absorbed."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Cooperative drying rooms hum as workers hand-sort lacy scarlet mace from glossy brown nutmeg kernels, while evenings linger over spiced cocoa tea along horseshoe harbors."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Lush volcanic peaks hide misty emerald crater lakes and cascading waterfalls above pastel red-roofed hillside towns, golden coves, and the world's first underwater sculpture park."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Celebrated as the Isle of Spice, we export aromatic nutmeg, mace, cloves, and cinnamon alongside tree-to-bar dark chocolate, yacht charters, and medical education."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "August ignites with Spicemas Carnival, famous for predawn Jab Jab revelers painted in charcoal or oil blowing conch shells to hypnotic steelpan and soca beats."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor the southern end of the Windward Islands in the southeastern Caribbean, just north of Trinidad and Venezuela and south of Saint Vincent."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, teardrop-shaped volcanic main island pointing northeast toward two smaller, sun-baked sister islets perched on coral reefs."
+      }
+    ],
+    "foodClue": "One-pot oil down stews breadfruit, green figs, and salted meat in saffron-bright coconut milk until velvety dry, followed by freshly grated nutmeg ice cream and spiced cocoa tea.",
+    "languageClue": "English blends with a musical Eastern Caribbean Creole and lingering French-Kwéyòl place names and phrases that drift through spice markets and seaside villages."
+  },
+  {
+    "code": "GT",
+    "persona": "A highland backstrap weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Cobblestone markets resound with a polite \"¿Qué tal, vos?\" in Spanish alongside Maya expressions like \"Maltiox\" when thanking a neighbor."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Rich toasted-seed and chili pepián stew bubbles beside smoky red kak'ik turkey broth, warm hand-patted corn tortillas, and savory tamales steamed in banana leaves."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Artisans weave dazzling geometric huipil tunics on backstrap looms—each village holding its own signature pattern—before spreading bolts of cloth across bustling open-air plazas."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Three dramatic volcanic cones watch over deep cobalt highland crater lakes, while dense northern rainforest conceals ancient steep-sided Maya limestone pyramids."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We are the world's top exporter of fragrant green cardamom alongside prized volcanic-soil coffee, bananas, cane sugar, jade craftsmanship, and vibrant woven textiles."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Holy Week transforms colonial cobblestones with breathtaking carpets of dyed sawdust, and November 1 lifts giant hand-painted tissue kites skyward over highland cemeteries."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit at the northern gateway of Central America directly south of Mexico, fronting the Pacific Ocean with a narrow Caribbean outlet beside Belize."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A chunky, rugged southern mass topped by a prominent, almost square jungle panhandle jutting straight north between Mexico and Belize."
+      }
+    ],
+    "foodClue": "Slow-simmered roasted pumpkin-seed and sesame pepián stew accompanies spiced turkey kak'ik broth, sweet plantain rellenitos stuffed with black beans, and fragrant mountain coffee.",
+    "languageClue": "Spanish coexists with over twenty living Maya languages—including K'iche', Q'eqchi', and Kaqchikel—plus Garifuna and Xinka, giving highland speech a quiet, courteous rhythm."
+  },
+  {
+    "code": "GY",
+    "persona": "A river-lodge wildlife tracker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "From breezy timber verandas comes a cheerful \"Wa'appen?\" or \"How yuh keepin'?\" spoken with Caribbean warmth on a continental shore."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Holiday pots simmer pepperpot—slow-braised meat darkened with bittersweet cassareep cassava syrup and cinnamon—alongside coconut cook-up rice and flaky dhal puri roti."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Coastal villages come alive with spirited afternoon cricket matches on grassy pastures, while wooden houses stand raised on stilts to catch steady Atlantic breezes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Untouched emerald rainforest covers more than eighty percent of our land, cut by immense jungle rivers and home to towering single-drop Kaieteur Falls."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Rapidly booming offshore crude oil fields now surge past our historic pillars of gold, bauxite, golden demerara sugar, rice paddies, and sustainable rainforest timber."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every February, Mashramani—meaning celebration after hard work—fills avenues with steelbands and costumed floats, while spring bursts in pastel Phagwah powder."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the only English-speaking country on the South American mainland, resting on the north Atlantic coast between Venezuela, Brazil, and Suriname."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A tall, slightly leaning vase-shaped block widening along a scalloped Atlantic coastline and narrowing toward dense interior savanna and jungle."
+      }
+    ],
+    "foodClue": "Deep mahogany pepperpot stew flavored with bitter-cassava cassareep and cloves is mopped up with dense plaited bread, joined by coconut pigeon-pea cook-up rice and spiced roti.",
+    "languageClue": "Unique on the South American continent for using English officially, daily speech flows in a vibrant Caribbean-inflected Creole alongside nine indigenous Amerindian languages."
+  },
+  {
+    "code": "HT",
+    "persona": "A hillside metal-drum sculptor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Every lively greeting begins with a rhythmic \"Sak pase?\"—instantly answered with a resilient, smiling \"N'ap boule!\" along bustling hillside streets."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crisp citrus-marinated fried pork (griot) arrives beside fiery pickled cabbage pikliz, twice-fried plantains, and golden pumpkin-squash soup joumou symbolizing freedom."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Hand-painted tap-tap trucks burst with folk proverbs, artisans hammer flattened oil drums into lacy steel art, and warm nights sway to smooth kompa grooves."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Steep limestone mountain spines earn us the name Land of High Mountains, crowned by an immense hilltop stone Citadelle fortress overlooking cobalt bays."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Smallholder farmers grow fragrant vetiver root for fine global perfumes alongside sweet mangoes, cacao, and coffee, paired with vibrant visual arts and garment workshops."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "New Year's Day unites every household over bowls of independence squash soup, followed by joyful Carnival floats and springtime Rara bamboo-horn street processions."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We occupy the rugged western third of Hispaniola in the Greater Antilles, facing Cuba across the Windward Passage and bordering our eastern island neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An unmistakable C-shaped claw—two long, outstretched mountainous peninsulas embracing a wide western gulf and a central offshore island."
+      }
+    ],
+    "foodClue": "Sour-orange braised and crisped pork griot topped with spicy scotch-bonnet pikliz shares pride of place with rich squash-and-beef soup joumou eaten every January 1.",
+    "languageClue": "French shares official status with a vivid, universally spoken French-based Creole where \"Sak pase?\" (\"What's happening?\") and \"Mèsi anpil\" anchor lyrical proverbs."
+  },
+  {
+    "code": "HN",
+    "persona": "A cloud-ridge coffee roaster",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Old friends call out \"¿Qué onda, alero?\" and seal every favor or agreement with a brisk, cheerful \"¡Cheque!\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Warm, thick hand-stretched flour tortillas called baleadas fold around creamy refried red beans, tangy mantequilla crema, and crumbly hard cheese, while coasts simmer coconut conch soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Misty pine-highland towns wake to sweet wood-roasted coffee on tiled porches, while colorful Garifuna villages along the northern shore dance to pounding seaside drums."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rugged pine mountains hide Copán's intricately carved Maya stone stelae, wild eastern Mosquitia rivers wind through dense jungle, and coral Bay Islands shimmer offshore."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-altitude arabica coffee leads Central America alongside textile manufacturing, sweet bananas, palm oil, farmed shrimp, and scuba tourism on the Mesoamerican Reef."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each May, a lively Caribbean port throws Central America's biggest street Carnival with dazzling floats and punta rhythms, while December fills neighborhoods with nativity gatherings."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We bridge the wide midsection of Central America with a long Caribbean shore and a tiny Pacific gulf, nestled between Guatemala, El Salvador, and Nicaragua."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad eastward-pointing wedge with a sweeping northern Caribbean coast, a sharp southeastern river border, and a small southern dip touching the Pacific."
+      }
+    ],
+    "foodClue": "Pillowy griddled flour-tortilla baleadas filled with velvety red beans and sour cream rival fragrant coconut-milk conch soup (sopa de caracol) and crispy green plantain tajadas.",
+    "languageClue": "Central American Spanish sings with warm \"vos\" phrasing, calling close pals \"alero\" or \"cipote,\" joined along the northern coast and reef islands by Garifuna, Miskito, and island English."
+  },
+  {
+    "code": "JM",
+    "persona": "A pimento-wood jerk pit chef",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Across bustling streets rings an unmistakable \"Wah gwaan?\"—often returned with a serene nod and \"Everything irie, mon!\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Chicken and pork rubbed in fiery scotch bonnet and allspice smoke over green pimento wood beside sweet fried festival dough, while Sunday mornings feature buttery ackee and saltfish."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Towering outdoor sound systems thump deep basslines through warm nights, dominoes crack hard on wooden boards, and schoolyard tracks train the planet's fastest sprinters."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Misty Blue Mountain slopes shelter rare coffee bushes above stepped limestone waterfalls, emerald fern gullies, and bamboo-raft rivers flowing to turquoise coves."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vibrant beach tourism, bauxite and alumina mining, rare Blue Mountain coffee, spiced rum, and globally influential reggae and dancehall culture carry our name everywhere."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Early August unites Emancipation and Independence in a blaze of black, green, and gold street galas, right after summer's open-air reggae concerts light up the coast."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the third-largest island in the Caribbean Sea, anchored in the Greater Antilles directly south of Cuba and west of Hispaniola."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A smooth, elongated east-west oval ridged down its mountainous spine and tapering neatly toward gentle points at both ends."
+      }
+    ],
+    "foodClue": "Smoky pimento-wood jerk meats spiced with allspice and scotch bonnet chili share national pride with yellow flaky beef patties and creamy sautéed ackee with salted cod.",
+    "languageClue": "Official English dances alongside an expressive, globally recognized island Patois packed with rhythmic cadence, \"Wah gwaan?\", \"Likkle more,\" and Rastafari-inspired \"I and I\" idioms."
+  },
+  {
+    "code": "KI",
+    "persona": "An atoll outrigger canoe builder",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Every guest is welcomed with a heartfelt \"Mauri!\"—one graceful word wishing health, peace, and blessing across sun-washed coral shores."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Translucent strips of raw yellowfin tuna marinated in fresh lime and coconut milk join flame-roasted breadfruit, coconut-creamed swamp taro, and sweet toddy tapped from palm blossoms."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Villagers gather beneath broad, open-sided thatched maneaba meeting houses where elders settle community matters by consensus and choreographed choruses sway like ocean birds."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Thirty-two razor-thin coral atolls and a single raised limestone island float barely meters above shimmering lagoons across an ocean expanse wider than a continent."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Our vast maritime zone yields crucial tuna-fishing license revenues alongside dried coconut copra, seaweed aquaculture, and skilled seafarers serving on ships worldwide."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "July's Independence Week fills calm turquoise lagoons with sleek outrigger canoe races and graceful traditional dances mimicking the wingbeats of soaring frigatebirds."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the only nation on Earth straddling all four hemispheres—north, south, east, and west—stretching across the central Pacific equator right at the International Date Line."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Three widely separated constellations of tiny ring-shaped coral atolls—spanning nearly 4,000 kilometers east to west—including one sweeping, boomerang-angled main atoll."
+      }
+    ],
+    "foodClue": "Fresh sashimi-style tuna tossed in lime and squeezed coconut cream accompanies roasted breadfruit, tender baked taro, and caramelized coconut-sap syrup called kamaimai.",
+    "languageClue": "English accompanies a melodic Micronesian tongue written with just thirteen letters, where \"ti\" sounds like \"s\" and \"Mauri\" opens every friendly exchange."
+  },
+  {
+    "code": "MH",
+    "persona": "A lagoon stick-chart navigator",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "One warm word—\"Yokwe!\"—does the work of hello, goodbye, and love all at once, echoing softly across sun-baked coral causeways."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Line-caught reef fish grilled over glowing coconut husks sits beside baked breadfruit, chewy sweet pandanus paste, and bite-sized coconut-rolled rice balls called chukuchuk."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Master weavers braid dried pandanus into fine geometric mats, honoring ancient ocean voyagers who mapped intersecting sea swells with lashed coconut-frond stick charts."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Twenty-nine narrow coral atolls and five low islets encircle luminous aquamarine lagoons, forming necklaces of white sand and swaying palms across open blue water."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We operate one of the world's largest international ship registries alongside commercial tuna fisheries, coconut-oil pressing, and delicate woven pandanus handicrafts."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late September brings Manit Day, celebrating island heritage with outrigger races, stick-chart demonstrations, chants, and communal feasts of roasted fish and taro."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We lie just north of the equator in the central Pacific, positioned east of the Caroline Islands, north of Kiribati, and southwest of Hawaii."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two nearly parallel northwest-to-southeast chains of tiny circular coral specks—the eastern Sunrise chain and western Sunset chain—scattered across blue ocean."
+      }
+    ],
+    "foodClue": "Coconut-husk grilled reef fish and smoky baked breadfruit share plates with nutty coconut-coated rice balls (chukuchuk) and sweet sun-dried pandanus fruit rolls.",
+    "languageClue": "English shares daily life with a distinct Micronesian language known for double consonants and the beloved all-purpose greeting \"Yokwe!\", meaning hello, farewell, and deep affection."
+  },
+  {
+    "code": "MX",
+    "persona": "A late-night street taquero",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Night-market banter kicks off with an easy \"¿Qué onda?\" or \"¿Qué tal?\", punctuated by warm handshakes and affectionate \"mi casa es tu casa\" hospitality."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Caramelized pork shaved off a spinning spit onto warm nixtamal corn tortillas sits alongside velvety chocolate-and-chili mole sauces, steamed tamales, and bright lime salsas."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Afternoons stretch over unhurried family comidas, evening plazas echo with brassy mariachi trumpets, and corner street stalls glow long past midnight."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Saguaro-studded deserts climb toward snow-dusted volcanic peaks and steep canyons before descending to jungle pyramids, crystalline limestone cenote sinkholes, and twin sunlit coasts."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We build millions of automobiles and electronics while leading the world in silver mining, creamy avocados, agave spirits, and cultural-and-coastal tourism."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Early November glows with marigold-strewn Día de los Muertos altars and sweet pan de muerto bread, while September erupts in fiery independence Grito fiestas."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor southern North America between the United States to the north and Belize and Guatemala to the south, spanning the Pacific and the Caribbean."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A sweeping curved cornucopia narrowing southward, flanked by a long slender desert peninsula down the west and an upturned limestone thumb on the east."
+      }
+    ],
+    "foodClue": "Achiote-marinated pork tacos al pastor topped with pineapple, complex thirty-ingredient chocolate-chili mole, and corn-husk tamales anchor one of the world's UNESCO-honored cuisines.",
+    "languageClue": "The world's largest Spanish-speaking population infuses lively idioms like \"¿Qué onda?\" and \"¡Órale!\" with Nahuatl, Maya, and dozens of vibrant indigenous languages."
+  },
+  {
+    "code": "FM",
+    "persona": "A basalt-ruins canoe guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Travel across our four island groups and a warm hello shifts from lush-island \"Kaselehlie!\" to western \"Mogethin!\", always delivered with quiet grace."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Freshly speared reef fish bakes alongside sweet ripe bananas, pounded taro, and breadfruit drenched in hand-squeezed coconut cream wrapped inside fragrant leaves."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "At dusk villagers pound peppery sakau roots on flat basalt stones to share from coconut-shell cups, while outer-island navigators still read stars and ocean swells."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rain-soaked emerald mountain peaks and mangrove channels shelter the ancient basalt-log canal city of Nan Madol, while outer coral atolls ring serene lagoons."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Pelagic tuna fishing licenses across our vast ocean zone lead the way alongside prized gourmet black pepper, copra, and world-famous sunken-fleet lagoon scuba diving."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every spring, Yap Day brings stick dances, canoe races, and woven hibiscus skirts right beside giant circular carved limestone currency known as rai stones."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form a four-region western Pacific federation stretching east to west across the Caroline Archipelago, north of Papua New Guinea and east of Palau."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long horizontal ribbon of more than 600 tiny volcanic high islands and low coral atolls scattered across 2,700 kilometers of open Pacific."
+      }
+    ],
+    "foodClue": "Banana-leaf baked reef fish, creamy pounded taro, and sweet roasted breadfruit star at feasts, finished with aromatic locally grown black pepper and coconut-cream puddings.",
+    "languageClue": "English links four distinct island groups whose eight major Austronesian tongues—including Pohnpeian, Chuukese, Yapese, and Kosraean—each carry their own greeting and oral lore."
+  },
+  {
+    "code": "NR",
+    "persona": "A coastal ring-road fisherman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm island welcomes ring out with \"Ekamowir omo!\"—a gracious greeting heard along our single breezy shoreline road."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Coconut-crusted reef fish and freshly sliced yellowfin tuna sashimi sit beside steamed rice, sweet pandanus, and flame-grilled breadfruit."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings bring neighbors out along the 19-kilometer coastal loop to catch trade breezes, cheer intensely for weightlifting and Aussie-rules football, and keep coastal frigatebirds."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "An interior plateau bristling with dramatic jagged coral-limestone pinnacles rises behind a narrow palm-shaded beach belt and a calm, brackish inland lagoon."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Centuries-old seabird phosphate deposits once made our rock famously wealthy; today secondary phosphate extraction, tuna fishing access fees, and regional services sustain daily life."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every October 26, Angam Day celebrates the joyous day our island population recovered past 1,500 people, marked by village feasts, hymns, and spirited sporting contests."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the world's smallest island nation, sitting isolated just south of the equator in the central Pacific, northeast of Australia and west of Kiribati."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A single, tidy oval pebble of raised coral limestone—barely 21 square kilometers across—circled cleanly by one continuous coastal road and narrow reef."
+      }
+    ],
+    "foodClue": "Chilled lime-marinated raw tuna and crispy coconut-crusted reef fish share family tables with roasted breadfruit, pandanus fruit, and hearty spiced Chinese-island stir-fries.",
+    "languageClue": "English pairs with an intricate, distinct Pacific tongue spoken nowhere else on Earth, greeting guests warmly with \"Ekamowir omo!\" and \"Tubwa kor\" for thank you."
+  },
+  {
+    "code": "NZ",
+    "persona": "A fjord-country alpine tramper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Conversations open with a heartfelt \"Kia ora!\"—wishing life and health—or a relaxed \"Sweet as, bro!\" delivered with unhurried Southern Hemisphere ease."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Traditional hāngī feasts steam tender meat and kumara sweet potato in earthen stone ovens, alongside crispy whitebait fritters, roast lamb, and passionfruit-crowned meringue pavlova."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Respectful welcomes touch foreheads and noses in a traditional hongi, weekends pull boots onto misty backcountry tramping huts, and stadiums roar for the pre-match rugby haka."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sheer glacier-carved fjords, snow-capped Southern Alps, silver-fern rainforests, and steaming geothermal geyser valleys pack an entire continent's drama into two islands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Pasture-raised dairy, lamb, wool, zesty Sauvignon Blanc wines, honey, and globally acclaimed fantasy-film production studios anchor our nimble island economy."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midwinter welcomes Matariki—the rising of the Pleiades star cluster—with remembrance and feasts, while February's Waitangi Day marks our founding treaty in coastal bays."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit in the far southwestern Pacific across the stormy Tasman Sea, roughly 2,000 kilometers southeast of Australia near the edge of the Roaring Forties."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two long, southwest-to-northeast tilted islands split by a windy strait—a jagged northern hook paired with a broader, elongated southern landmass."
+      }
+    ],
+    "foodClue": "Earth-oven hāngī roasts of lamb and sweet kumara sit alongside buttery meat pies, delicate whitebait fritters, and crisp whipped-cream meringue pavlova.",
+    "languageClue": "English and Sign Language stand alongside Te Reo Māori—an official Polynesian tongue whose greeting \"Kia ora\" and word \"whānau\" (family) enrich daily speech nationwide."
+  },
+  {
+    "code": "NI",
+    "persona": "A lakeside porch poet",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends hail each other along sun-warmed plazas with a playful \"¿Qué onda, maje?\" or a curious, musical \"Ideay, ¿cómo vas?\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Smoky red-bean gallo pinto fuels every morning, while street vendors wrap banana leaves around vigorón—steamed yuca topped with crispy pork cracklings and tangy cabbage slaw."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Warm evenings draw whole families onto front porches in handcrafted wooden rocking chairs, where storytelling and lyrical poetry hold prized status in everyday life."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Known as the Land of Lakes and Volcanoes, our Pacific corridor strings together smoking cones—including twin-volcano Ometepe Island rising out of a vast freshwater inland sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Highland shade-grown coffee, grass-fed beef, gold, prized hand-rolled cigars, slow-aged sugarcane rum, and garment assembly drive our harvests and trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each December 7, La Purísima fills twilight streets with joyful shouts of \"¿Quién causa tanta alegría?\" as families toss sweets, sugarcane, and whistles from decorated doorways."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the largest republic in Central America, bridging the Pacific Ocean and the Caribbean Sea between Honduras to the north and Costa Rica to the south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad triangular wedge defined by a long diagonal northern border, a sweeping vertical Caribbean coast, and a huge inland lake near its Pacific edge."
+      }
+    ],
+    "foodClue": "Steamed yuca piled with crunchy chicharrón and pickled cabbage (vigorón) served on green banana leaves rivals Sunday corn-dough nacatamales and fried cheese quesillos.",
+    "languageClue": "Musical voseo Spanish weaves in indigenous Nahuat vocabulary and casual slang like \"maje\" and \"tuani,\" joined along the Caribbean coast by Creole English and Miskito."
+  },
+  {
+    "code": "PW",
+    "persona": "A limestone-lagoon reef ranger",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A breezy, heartfelt \"Alii!\" welcomes travelers to our jade lagoons—a warm word heard everywhere from village piers to sunlit dive boats."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steamed taro bathed in rich coconut cream shares the table with sweet mangrove crab, freshly grilled reef fish, and aromatic clear papaya-ginger soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Every arriving visitor stamps and signs an environmental conservation pledge right in their passport, while master carvers paint myths onto wooden storyboards beneath gabled bai halls."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Hundreds of mushroom-shaped jungle-crowned Rock Islands float over electric-turquoise lagoons, hiding a marine lake pulsing with millions of harmless golden jellyfish."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Strict eco-conscious marine tourism and world-class reef diving lead our economy alongside pelagic fishing access, pearl cultivation, and smallholder taro farming."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "October Independence celebrations bring sleek outrigger races, traditional chants, and communal feasts of roasted fish and taro outside ornate painted village meeting houses."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor the far western tip of the Caroline Archipelago in the western Pacific, lying east of the Philippines and north of eastern Indonesia."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A slender, northeast-to-southwest curved chain of over 300 limestone and coral islets anchored at the top by one broad volcanic main island."
+      }
+    ],
+    "foodClue": "Sweet ginger-braised mangrove crab and creamy coconut taro lead island feasts, accompanied by bright citrus-cured reef fish and crisp fried taro chips.",
+    "languageClue": "English shares official status with a distinct Malayo-Polynesian tongue greeting visitors with \"Alii!\" and \"Sulang!\" (thank you), while one outer island even keeps Japanese official."
+  },
+  {
+    "code": "PA",
+    "persona": "A canal-locks harbor pilot",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "City corners ring with an unmistakable, musical \"¿Qué xopá?\"—playfully inverted slang for \"¿Qué pasó?\"—and a friendly \"Habla claro.\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Aromatic chicken sancocho scented with wild culantro and tender ñame yam leads Sunday lunch, flanked by crispy twice-fried patacones and coconut-milk rice with fresh snapper."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Guna women stitch intricate reverse-appliqué mola panels in dazzling geometric layers, while families stroll waterfront causeways watching towering container ships glide between oceans."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Emerald rainforests, misty highland cloud valleys, and hundreds of palm-tufted coral islands sit so close together that sunrise over the Pacific and sunset over the Atlantic happen miles apart."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "An interoceanic canal linking the Atlantic and Pacific with giant water locks drives global maritime transit alongside international banking, logistics, and record-priced highland Geisha coffee."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "February Carnival drenches laughing crowds beneath water-spraying culeco trucks by day before unveiling lavish hand-embroidered pollera dresses and shimmering gold hair combs at night."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form the narrow S-shaped bridge joining Central America and South America, stretching east-west between Costa Rica and Colombia."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A graceful horizontal S-curve pinched tightly at its middle between two oceans, with a rounded southern peninsula jutting into the Pacific."
+      }
+    ],
+    "foodClue": "Fragrant culantro-and-yam chicken sancocho soup shares the table with crisp smashed green plantains (patacones), Caribbean-spiced seafood rice, and sweet fried corn hojaldres.",
+    "languageClue": "Swift, rhythmic Spanish swaps syllables into playful slang like \"¿Qué xopá?\" and \"¡Qué priti!\", spoken alongside Guna, Ngäbere, and Caribbean English Creole."
+  },
+  {
+    "code": "PG",
+    "persona": "A misty-highland string-bag weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Market trails greet travelers with a friendly \"Gude!\" or \"Yu stap gut?\" in lilting Tok Pisin—just one bridge across more than 800 living tongues."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Celebratory mumu feasts slow-steam sweet potatoes, taro, pork, and leafy greens wrapped in banana leaves beneath glowing hot river stones and earth."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Women loop colorful, endlessly stretchy bilum string bags by hand to carry everything from garden yams to sleeping infants along winding mountain tracks."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Cloud-wrapped highland valleys shelter flamboyant birds-of-paradise above winding jungle rivers, active volcanic arcs, and pristine coral reefs teeming with life."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Liquefied natural gas, gold, copper, and nickel anchor our exports alongside rich highland arabica coffee, palm oil, cocoa, and coastal timber."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Annual highland sing-sing gatherings unite dozens of clans in towering bird-of-paradise feather headdresses, vibrant ochre body paint, and thundering hourglass kundu drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We occupy the eastern half of the world's second-largest island in Melanesia, hovering directly north of Australia across the narrow Torres Strait."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad dragon-like half-island sliced straight down its western border with Indonesia, trailed northeast by a sweeping ring of large volcanic islands."
+      }
+    ],
+    "foodClue": "Earthy stone-pit mumu feasts of pork, sweet kaukau potatoes, and coconut-creamed greens share rural kitchens with toasted sago pancakes and smoked reef fish.",
+    "languageClue": "Earth's most linguistically diverse nation speaks over 800 indigenous languages, united daily by expressive Tok Pisin (\"Tenkyu tru!\"), Hiri Motu, and English."
+  },
+  {
+    "code": "PY",
+    "persona": "A spiderweb-lace artisan",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm conversations switch effortlessly mid-sentence from Spanish into melodic Guaraní, opening with a cheerful \"Mba'éichapa!\" to ask how you are."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Roadside baskets overflow with chewy cassava-and-cheese chipa rings, while our beloved \"sopa\" surprises newcomers by being a savory baked cornbread rather than a liquid soup."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "To beat the subtropical heat, nearly everyone carries a cold water thermos and metal straw to pass icy, mint-infused herbal tereré throughout the day."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A broad north-south river slices the country cleanly in two: wild, arid thorn forests of the Chaco to the west and lush, red-soil rolling hills to the east."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Massive hydroelectric turbines along the Paraná River make us a renewable-power powerhouse alongside booming soybean harvests, beef cattle, and intricate rainbow ñandutí lace."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "June's Fiesta de San Juan glows with crackling bonfires, sizzling traditional snacks, and daring barefoot walks over hot coals, while December draws pilgrims toward Caacupé."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit completely landlocked in the subtropical heart of South America, wedged between giants Brazil and Argentina with Bolivia to our northwest."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An irregular, kite-like inland polygon tilted diagonally northwest to southeast and outlined largely by sweeping river borders."
+      }
+    ],
+    "foodClue": "Warm golden cassava-starch chipa bread rings and moist onion-and-cheese baked cornbread (sopa) pair with hearty vorí vorí cornmeal-dumpling soup and chilled herbal tereré.",
+    "languageClue": "Uniquely in the Americas, indigenous Guaraní is spoken by the vast majority alongside Spanish, blending into lively Jopara speech opened with \"Mba'éichapa!\""
+  },
+  {
+    "code": "PE",
+    "persona": "An Andean market weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Coastal pals trade an affectionate \"¿Cómo estás, causa?\" while high mountain villages share a respectful Quechua \"Allillanchu\" across terraced slopes."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fresh fish cured in bright key-lime leche de tigre arrives with glazed sweet potato and giant choclo corn, alongside sizzling lomo saltado stir-fry and creamy yellow-pepper ají de gallina."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Weavers spin naturally dyed alpaca fleece into storied geometric mantas, and evening toasts clink glasses of frothy grape-brandy pisco sour crowned with bitters."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Fog-kissed desert dunes climb steeply into towering snow-capped Andes cradling stone Inca citadels and rainbow mountains before plunging down into vast Amazon rainforest."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Rich Andean mines yield copper, silver, gold, and zinc, joined by booming exports of blueberries, asparagus, ancient quinoa, coffee, and ultra-soft alpaca wool."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each June's winter solstice revives the golden Inti Raymi sun pageant in our former highland imperial seat, while mountain plazas thrill to acrobatic scissor-dance duels."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We stretch down South America's western Pacific flank as the historic heartland of the Inca, bordered by Ecuador, Colombia, Brazil, Bolivia, and Chile."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad diagonal wedge with a long, slanting southwest Pacific coast and an expansive green interior widening north and east into the Amazon."
+      }
+    ],
+    "foodClue": "Zesty lime-cured ceviche with giant boiled corn kernels shares fame with wok-seared beef lomo saltado, layered potato causa, and thousands of heirloom Andean potato varieties.",
+    "languageClue": "Clear Spanish—sprinkled with affectionate slang like \"causa\" and \"chévere\"—stands alongside official Quechua and Aymara, whose ancient words live in \"quinoa,\" \"llama,\" and \"condor.\""
+  },
+  {
+    "code": "KN",
+    "persona": "A cane-railway heritage guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Island neighbors greet each other across breezy verandas with a friendly \"Wha'ppen, deh?\" or a courteous \"How de morning?\" before catching up on village news."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Flaky stewed saltfish joins sweet spiced plantains, chewy coconut dumplings, and seasoned roasted breadfruit, while weekend pots simmer aromatic clove-scented goat water stew."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Visitors roll around emerald hillsides aboard a narrow-gauge former sugarcane train, while commuters cross a sparkling two-mile strait by ferry between two volcanic sister islands."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Cloud-veiled volcanic craters and lush rainforest valleys rise behind the dramatic hilltop stone fortress of Brimstone Hill and stretches of golden and volcanic-black sand."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Having retired centuries of sugarcane estates, we now lean on boutique resort tourism, pioneering economic citizenship programs, financial services, and light electronics assembly."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late December into New Year explodes in Sugar Mas Carnival's feathered masqueraders and jester troupes, while midsummer honors local folklore during Culturama."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the smallest sovereign state in the Western Hemisphere, perched in the Leeward Islands of the Eastern Caribbean just west of Antigua and Barbuda."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A distinct twin-island pair separated by a narrow channel: an elongated club-shaped northern island tapering southeast toward a neat, almost circular volcanic cone."
+      }
+    ],
+    "foodClue": "Savory stewed salted cod served with coconut dumplings, fried plantains, and seasoned breadfruit anchors home cooking alongside rich tomato-and-clove goat water stew.",
+    "languageClue": "Official English flows easily into a warm Leeward Islands Creole, rich with lyrical greetings like \"Wha'ppen?\" and playful village idioms across both sister islands."
+  },
+  {
+    "code": "LC",
+    "persona": "A twin-peaks fishing-boat captain",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Harbor mornings open with a cheerful Kwéyòl \"Sa ka fèt?\"—answered with \"Mwen la!\"—echoing between hillside cottages and colorful fishing skiffs."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Our beloved national dish pairs tender boiled green bananas—locally called green figs—with flaky spiced saltfish, alongside smoky one-pot bouyon stew and crispy fish fritters."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Every Friday night a quiet northern fishing village throws a legendary street jump-up filled with charcoal-grilled lobster, rum punch, and booming soca speakers."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Twin jungle-draped volcanic spires known as the Pitons rocket sheer out of sapphire water, just inland from steaming drive-in volcanic sulfur mud baths."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Honeymoon resort tourism and bustling yacht marinas lead the island, joined by emerald banana plantations, bean-to-bar estate cocoa, and award-winning spiced rum."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring fills historic fort ruins with an international jazz festival, July dances through exuberant Carnival parades, and October celebrates Jounen Kwéyòl with plaid madras dress and heritage feasts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We rise from the Eastern Caribbean's Windward Islands, tucked cleanly between French Martinique to the north and Saint Vincent to the south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A clean, upright almond-shaped volcanic island tapering smoothly at north and south points with dramatic mountainous ribs down its center."
+      }
+    ],
+    "foodClue": "Boiled green bananas (green figs) tossed with flaky herb-and-pepper salted codfish lead island tables, followed by hearty red-bean bouyon stew and sweet spiced cocoa tea.",
+    "languageClue": "English shares daily speech with French-rooted Antillean Kwéyòl—trading \"Sa ka fèt?\" and \"Mèsi\"—a heritage honored proudly in poetry, music, and Nobel-winning literature."
+  },
+  {
+    "code": "VC",
+    "persona": "A schooner-sailing island skipper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Along breezy wharves, sailors call out \"Wah de scene?\" or \"How yuh keepin'?\" in a warm, lilting Windward Island cadence."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Char-roasted breadfruit paired with crispy fried jackfish and zesty local pepper sauce leads our menu, alongside velvety callaloo soup and delicate tri-tri river-fish cakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Boatbuilders still craft wooden sailing sloops by hand on outer cays, while Saturday mornings pack hillside markets with ginger, dasheen, and fresh-caught snapper."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Black volcanic beaches beneath towering La Soufrière volcano give way southward to thirty-one coral islets ringed by translucent turquoise reefs and nesting sea turtles."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Bareboat yachting tourism across tranquil reef cays runs alongside fertile volcanic farming—bananas, root crops, and nearly the entire global supply of silky arrowroot starch."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Midsummer bursts into steelpan and calypso carnival parades, while December wakes the whole archipelago at 4 a.m. for Nine Mornings of dawn sea baths, concerts, and bicycle parades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We stretch southward through the Eastern Caribbean's Windward Islands between Saint Lucia to our north, Barbados to our east, and Grenada just south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "One plump, oval volcanic main island trailing a graceful southward necklace of thirty-one tiny coral cays and horseshoe reefs."
+      }
+    ],
+    "foodClue": "Fire-roasted breadfruit sliced beside crispy fried jackfish and onion-lime sauce defines coastal dining, paired with green callaloo soup and crispy tiny river-fish fritters.",
+    "languageClue": "English blends seamlessly with a melodic Eastern Caribbean Creole packed with rhythmic greetings like \"Wah de scene?\" and salty seafaring idioms."
+  },
+  {
+    "code": "WS",
+    "persona": "A thatched-fale village weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A dignified, smiling \"Talofa lava!\" opens every encounter, reflecting deep communal respect woven into daily village etiquette."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Chilled oka i'a marinates cubed raw tuna in fresh lime, chili, and hand-squeezed coconut cream, served beside tender palusami taro-leaf parcels and Sunday umu stone-oven roasts."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Extended families gather beneath breezy, open-sided thatched fale pavilions for evening hymns and village councils, honoring intricate traditional hand-tapped tattoos."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rainforest-cloaked volcanic ridges tumble down toward thundering lava-rock blowholes, coral surf breaks, and a famous emerald natural swimming trench tucked in coastal rock."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Relaxed coastal eco-tourism, creamy coconut exports, taro, tuna fisheries, and generous remittances from our worldwide diaspora sustain island villages."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every September, the weeklong Teuila Festival dazzles with spinning siva afi fire-knife dancers, longboat ocean races, choral harmonies, and floral parade floats."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit in the heart of Polynesia in the central South Pacific, just west of the International Date Line, northeast of Fiji, and north of Tonga."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Two prominent oval volcanic islands—one broad western dome and one elongated eastern ridge—separated by a narrow strait holding two tiny islets."
+      }
+    ],
+    "foodClue": "Fresh raw tuna steeped in tangy lime and rich coconut cream (oka i'a) joins baked coconut-taro parcels (palusami), crispy taro chips, and smoky Sunday earth-oven pork.",
+    "languageClue": "English stands beside an ancient Polynesian tongue rich in formal chiefly registers, soft glottal stops, and warm everyday blessings like \"Talofa lava\" and \"Fa'afetai.\""
+  },
+  {
+    "code": "SB",
+    "persona": "A coral-lagoon woodcarver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "From dugouts gliding across glassy coves comes a cheerful \"Halo olketa!\" or \"Iu orait?\" in lilting island Pijin."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hot-stone motu ovens bake creamy cassava-and-coconut puddings alongside grilled reef fish, sweet potato, and silky slippery-cabbage greens."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Carvers inlay dark ebony figures with shimmering nautilus shell, villagers paddle slender wooden canoes to reef markets, and artisans craft polished shell-money strands for ceremonial exchanges."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Nearly a thousand volcanic islands and coral atolls frame sprawling turquoise lagoons—including the world's largest double-barrier reef lagoon—draped in emerald rainforest."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Skipjack tuna fisheries, tropical timber, palm oil, copra, cocoa, and gold sustain our scattered islands alongside diving over coral-encrusted historic shipwrecks."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "July Independence festivities and regional arts gatherings resound with hypnotic bamboo panpipe orchestras, intricate shell ornaments, and dramatic war-canoe paddling displays."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form a double-chained Melanesian archipelago in the South Pacific stretching southeast of Papua New Guinea and northwest of Vanuatu."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long northwest-to-southeast double ribbon of six major mountainous islands flanked by hundreds of tiny coral atolls across sapphire water."
+      }
+    ],
+    "foodClue": "Grated cassava and taro pudding baked in coconut milk over hot stones (motu) pairs with charcoal-grilled reef fish, nutty ngali nuts, and sweet leafy greens.",
+    "languageClue": "English is official, while more than seventy indigenous Melanesian and Polynesian languages bridge daily conversation through friendly Pijin greetings like \"Halo olketa!\" and \"Tagio tumas.\""
+  },
+  {
+    "code": "SR",
+    "persona": "A riverside market spice vendor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors call out a breezy \"Fa waka?\" in melodic Sranan Tongo, smiling back with \"A e go!\" beneath shaded white timber balconies."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Our wildly diverse kitchens serve golden baked pom (citrus-chicken and grated tayer root) beside smoky Javanese bami noodles, peanut-sauced satay, and flaky spiced roti."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Sunday mornings gather songbird enthusiasts in leafy parks for chirping contests, while a historic wooden synagogue and a grand mosque stand peacefully side by side downtown."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Unbroken Amazon rainforest blankets over ninety percent of our land—making us one of Earth's greenest, carbon-negative nations—laced by wide tea-colored jungle rivers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Gold mining, expanding offshore and onshore crude oil reserves, sustainable timber, coastal rice, and bananas drive trade from our river ports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "July 1 marks Keti Koti—\"broken chains\"—with crisp starched kotomisi dresses and dances, while New Year's Eve shakes downtown streets with roaring red firecracker-ribbon Pagara parties."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are South America's smallest sovereign nation—and the continent's only Dutch-speaking country—perched on the north Atlantic coast east of Guyana and north of Brazil."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, squarish fan with a gently scalloped northern Atlantic shoreline and river borders narrowing slightly into dense southern rainforest."
+      }
+    ],
+    "foodClue": "Oven-baked citrus-and-chicken root casserole called pom shares tables with savory Javanese peanut-sauced noodles, tangy salted-fish sandwiches, and curried potato roti.",
+    "languageClue": "Dutch is official in South America only here, gliding effortlessly alongside widely spoken English-based Sranan Tongo (\"Fa waka?\"), Sarnami Hindi, Javanese, and Maroon tongues."
+  },
+  {
+    "code": "TO",
+    "persona": "A royal-harbor whale-watching skipper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm island poise greets every newcomer with a graceful \"Mālō e lelei!\"—often followed by a gentle smile and an invitation to share a meal."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Silky 'ota 'ika bathes raw reef fish in citrus and rich coconut cream beside lu pulu—tender corned beef and onions baked in taro leaves and coconut milk."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Citizens wrap hand-woven pandanus ta'ovala mats around their waists as a mark of respect, and constitutional law keeps every Sunday blissfully quiet for church choirs and family feasts."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Flat coral islands lined with booming coastal blowholes and ancient stone trilithon arches shelter warm turquoise channels where humpback whales return each winter to calve."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Sweet winter squash pumpkins, fragrant vanilla beans, root crops, tuna fisheries, fine hand-beaten tapa barkcloth, and whale-watching eco-tourism anchor our kingdom."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each July, the weeklong Heilala Festival honors the royal family with floral parades, brass bands, torchlit coastlines, and sweeping synchronized lakalaka group dances."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are Polynesia's only remaining sovereign monarchy, scattered across the South Pacific southeast of Fiji, south of Samoa, and northeast of New Zealand."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A long, vertical north-south necklace of roughly 170 coral and volcanic islands arranged into three distinct island clusters across deep blue ocean."
+      }
+    ],
+    "foodClue": "Citrus-cured raw fish drenched in fresh coconut cream ('ota 'ika) accompanies earthy taro-leaf lu pulu parcels, roasted suckling pig, and sweet baked manioc pudding.",
+    "languageClue": "English accompanies a stately Polynesian language rich in honorifics reserved for royalty, greeting guests warmly with \"Mālō e lelei!\" and thanking them with \"Mālō 'aupito.\""
+  },
+  {
+    "code": "TT",
+    "persona": "A backyard steelpan tuner",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends stroll up with an easygoing \"Wha' happenin', boss?\" or ask \"How yuh liming?\"—our favorite word for relaxing together with zero rush."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Dawn street carts stack steaming fried bara flatbreads with curried chickpeas and fiery pepper sauce into irresistible doubles, alongside beachside bake-and-shark and caramelized pelau rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighborhood panyards ring with mallets striking hammered oil-drum steelpans—the twentieth century's only brand-new acoustic instrument invented right here."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Crimson scarlet ibises roost over lush mangrove swamps near the world's largest natural bubbling asphalt lake, while our smaller sister island beckons with coral bays and ancient rainforest."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Unlike most Caribbean neighbors, our powerhouse economy runs on liquefied natural gas, ammonia, and petrochemicals alongside prized fine-flavor cocoa and world-famous aromatic cocktail bitters."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Our legendary pre-Lenten Carnival erupts with dazzling feathered mas bands, witty calypso lyrics, pulsing soca trucks, and roaring Panorama steelband finals."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form the southernmost twin-island nation in the Caribbean Sea, hovering barely eleven kilometers off the northeastern coast of Venezuela."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "One boxy, rectangular southern main island with short corner spurs reaching west, accompanied northeast by a sleek, cigar-shaped smaller sister island."
+      }
+    ],
+    "foodClue": "Soft turmeric-scented fried flatbreads folded around curried channa chickpeas and tangy tamarind chutney (doubles) rival stuffed crispy bake-and-shark and one-pot browned-sugar pelau.",
+    "languageClue": "Official English sings with a lively, melodic island Creole blending African, Indian, and French-Kwéyòl words—famous for \"lime\" (hanging out) and \"Wha' happenin'?\""
+  },
+  {
+    "code": "TV",
+    "persona": "A twilight-runway volleyball player",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm Polynesian hospitality rings across narrow sandy lanes with a smiling \"Talofa!\" and a heartfelt \"Fakafetai lasi!\" for every kindness."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Freshly netted reef fish bakes in velvety coconut cream alongside giant pulaka swamp taro, roasted breadfruit, and sweet nectar tapped straight from coconut blossoms."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Once the rare afternoon prop plane clears out, the whole community spills onto the flat airstrip runway—our widest open plaza—for volleyball, scooter rides, and sunset chats."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Nine ultra-low coral atolls and reef islands stand barely a few meters above glistening turquoise lagoons, making every king tide a vivid reminder of the rising sea."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Licensing our coveted television-friendly two-letter internet domain generates vital revenue alongside regional tuna fishing rights, postage stamps, and small-scale copra."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "October Independence gatherings and village nights climax in joyous fatele singing-and-dancing contests inside open maneapa halls, speeding faster and faster to a breathless finale."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are one of the world's smallest Polynesian nations, resting in the central South Pacific roughly halfway between Hawaii and Australia, north of Fiji."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A delicate northwest-to-southeast arc of nine tiny coral specks—barely 26 square kilometers of dry land total—including one slender boomerang-curved lagoon atoll."
+      }
+    ],
+    "foodClue": "Coconut-simmered reef fish and chewy pit-grown pulaka swamp taro anchor island feasts alongside baked breadfruit, crispy flying fish, and sweet coconut-blossom toddy.",
+    "languageClue": "English pairs with an intimate Polynesian tongue shared across nine atolls, where \"Talofa\" opens warm greetings and rhythmic group chants drive traditional fatele dances."
+  },
+  {
+    "code": "US",
+    "persona": "A roadside diner pancake cook",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Strangers flash a big grin and open with an energetic \"Hey, how's it going?\" or \"What's up?\"—casual warmth that spans oceans and accents."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hickory-smoked brisket and ribs sit beside spicy Creole gumbo, creamy New England clam chowder, lattice-crust apple pie, and towering stacks of buttery diner pancakes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Autumn weekends bring smoky parking-lot tailgates before gridiron football games, cross-country road trips along endless highways, and carved October porch pumpkins."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Mile-deep red-rock canyons, towering coastal redwoods, sweeping central wheat prairies, alpine glaciers, and active mid-Pacific volcanoes all fit beneath one flag."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Global software, aerospace, Hollywood cinema, finance, biotech, and vast harvests of corn and soybeans fuel the planet's largest consumer-and-innovation engine."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Late November gathers families nationwide around roast turkey and pumpkin pie for Thanksgiving, while July 4 fills summer skies with fireworks and backyard cookouts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We span the broad middle belt of the northern Western Hemisphere from the Atlantic to the Pacific, bordered by Canada above and Mexico below."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A wide horizontal mainland with a dangling southeastern peninsula and deep northern Great Lakes, joined by a massive Arctic northwestern territory and a mid-Pacific island chain."
+      }
+    ],
+    "foodClue": "Slow-smoked hardwood barbecue brisket, tangy buffalo wings, rich Cajun-and-Creole gumbo, and warm cinnamon apple pie reflect fifty regional kitchens blended into one hearty table.",
+    "languageClue": "English leads daily life across dozens of regional accents—from \"y'all\" in the South to \"wicked\" in the Northeast—joined widely by Spanish and hundreds of global and Native tongues."
+  },
+  {
+    "code": "UY",
+    "persona": "A sunset-rambla mate brewer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends casually slip a punchy \"¡Bo!\" into greetings like \"¿Todo bien, bo?\" and nod in calm agreement with a single crisp syllable: \"¡Ta!\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Towering chivito steak sandwiches pile melted mozzarella, ham, fried egg, olives, and peppers inside soft buns, joined by wood-grilled parrillada meats and rainy-day torta frita dough."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Almost nobody strolls the breezy seaside rambla without tucking a stainless thermos under one arm to pour hot bitter yerba mate into a well-seasoned gourd."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Gently rolling emerald grasslands dotted with grazing herds run down to wide sandy Atlantic surf beaches and broad river estuaries with barely a steep peak in sight."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Traceable grass-fed beef, soybeans, wool, eucalyptus cellulose pulp, thriving software exports, and near-total renewable wind-and-hydro electricity keep our small nation humming."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each summer we host the world's longest Carnival—forty glowing nights of thundering Afro-rooted candombe street drums and sharp, painted-face satirical murga choirs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We nestle along South America's southeastern Atlantic coast and the broad Río de la Plata estuary, tucked neatly between giant neighbors Brazil and Argentina."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A compact, rounded coastal wedge bordered by sweeping rivers on the west and hugging the bottom edge of southern Brazil."
+      }
+    ],
+    "foodClue": "Loaded thin-steak chivito sandwiches stacked with bacon, egg, and melted cheese sit beside slow-smoked wood-fire parrillada cuts, golden dulce de leche pastries, and tannic Tannat wine.",
+    "languageClue": "Rioplatense Spanish softens double-L into \"sh,\" affectionately punctuates chats with \"¡Bo!\" and \"¡Ta!\", and carries a calm, literary warmth along every seaside boulevard."
+  },
+  {
+    "code": "VU",
+    "persona": "A dusk-nakamal kava mixer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sunlit market stalls burst with a bouncy \"Halo! Olsem wanem?\" in friendly Bislama, instantly answered with a wide smile and \"Mi gud nomo!\""
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Earthy laplap bakes grated yam, taro, or banana paste drenched in rich coconut cream inside banana leaves over hot stones, beside savory cassava-wrapped tuluk parcels."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "At twilight locals sip potent freshly pressed green kava inside lantern-lit nakamal huts, while island storytellers trace intricate continuous geometric sand drawings in volcanic ash."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Eighty-three emerald volcanic islands showcase accessible glowing lava craters like Mount Yasur, luminous sapphire freshwater blue holes in thick jungle, and dazzling coral drop-offs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Eco-adventure tourism, prized ceremonial kava root, dried coconut copra, pasture-raised organic beef, and fine single-origin cocoa sustain our archipelago."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each spring on Pentecost Island, brave men plunge headfirst from towering hand-lashed wooden towers tied only by forest vines in the ancient Naghol land-diving yam ritual."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form a lush Melanesian archipelago in the South Pacific, positioned roughly east of northern Australia, west of Fiji, and southeast of the Solomon Islands."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "An unmistakable, slender Y-shaped chain of roughly eighty-three mountainous volcanic islands spreading northward and tapering into a single southern stem."
+      }
+    ],
+    "foodClue": "Banana-leaf baked pudding of grated yam and coconut cream (laplap) anchors village feasts alongside meat-stuffed cassava dough (tuluk) and fragrant organic island beef.",
+    "languageClue": "English and French share official status with spirited Bislama Creole (\"Halo! Olsem wanem?\"), uniting over one hundred indigenous Oceanic tongues—the world's highest language density per capita."
+  },
+  {
+    "code": "VE",
+    "persona": "A morning-plaza arepa griddler",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends call out a cheerful \"¡Épale, chamo!\" or \"¿Qué más, pana?\"—warm, playful greetings bouncing off sunlit courtyards and lively stadiums."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crisp-crusted griddled corn arepas split open to cradle shredded beef, black beans, and salty white cheese, joined by sweet golden corn cachapas folded over soft queso de mano."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families gather around the crisp strum of the four-stringed cuatro guitar and lively joropo harp tunes, while winter nights pack baseball stadiums with roaring fans."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Ancient flat-topped sandstone tepuis tower over mist-wrapped jungle—sending the world's tallest uninterrupted waterfall plunging into the void—paired with Caribbean reefs and Andean snowfields."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We sit atop the planet's largest proven crude oil reserves while also producing rare fine-aroma Criollo cacao, iron ore, aluminum, and celebrated dark aged rum."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Corpus Christi fills coastal towns with brightly masked Dancing Devils clanging bells, and December unites generations in marathon kitchen assemblies of plantain-wrapped hallacas soundtracked by joyful gaita music."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We guard the northern Caribbean crown of South America, bordered by Colombia to the west, Brazil to the south, and Guyana to the east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "A broad, top-heavy fan notched deeply in the northwest by a giant coastal lake bay and tapering southward into a curving Amazonian basin."
+      }
+    ],
+    "foodClue": "Split griddled cornmeal arepas stuffed with avocado-chicken salad or braised beef join sweet fresh-corn cachapa pancakes and classic pabellón criollo of beef, black beans, rice, and fried plantains.",
+    "languageClue": "Expressive Caribbean-and-Andean Spanish sparkles with warm slang like \"pana\" (close friend), \"¡Épale!\", and \"chévere,\" spoken alongside over thirty indigenous tongues including Wayuu and Pemón."
+  }
+]

@@ -5,8 +5,8 @@ import { BrandMark } from "./BrandMark";
 export function SiteFooter({ year }: { year: number }) {
   return (
     <footer className="mt-20 border-t border-rule bg-paper-deep">
-      <div className="shell grid gap-10 py-12 md:grid-cols-[1.3fr_repeat(3,1fr)]">
-        <div className="max-w-sm">
+      <div className="shell grid gap-x-6 gap-y-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_repeat(5,minmax(0,1fr))]">
+        <div className="min-w-0 max-w-sm sm:col-span-2 lg:col-span-1">
           <div className="flex items-center gap-2.5">
             <BrandMark className="h-7 w-7" />
             <span className="font-display text-lg font-bold">{SITE.name}</span>
@@ -25,7 +25,7 @@ export function SiteFooter({ year }: { year: number }) {
           </p>
         </div>
         {FOOTER_NAV.map((group) => (
-          <div key={group.heading}>
+          <div key={group.heading} className="min-w-0">
             <p className="font-display text-base font-semibold">{group.heading}</p>
             <ul className="mt-3 space-y-2 text-[0.95rem]">
               {group.items.map((item) => (

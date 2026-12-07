@@ -17,11 +17,45 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
-    title: "Originle Game Guide: Today's Hints, Answers & Archive",
-    description: "An independent guide to Originle at originle.io, the daily country guessing game. Find hints and answers for released puzzles, replay past guests and understand the scoring.",
+    title: "Originle Game: Play Free Country Mystery, Hints & Archive",
+    description:
+      "Play Passport Dossier free right here — daily & unlimited 'guess where I'm from' country mysteries and friend challenges — alongside Originle hiatus updates, hints, and the 31-guest archive.",
     path: "/",
   });
 }
+
+const PLAYLIST_MODES = [
+  {
+    href: "/play",
+    badge: "Step 1 · Daily",
+    title: "Daily Cultural Mystery",
+    text: "Eight progressive cultural & map clues, 3 tries, and 3 passport bonus stamps.",
+  },
+  {
+    href: "/play/unlimited",
+    badge: "Endless practice",
+    title: "Unlimited Mode",
+    text: "Keep guessing across all 197 countries with region filters and live streaks.",
+  },
+  {
+    href: "/play/border-hop",
+    badge: "Step 2 · Route",
+    title: "Border Hop",
+    text: "Connect two nations across the shortest chain of shared land borders.",
+  },
+  {
+    href: "/play/grid",
+    badge: "Step 3 · 3×3 Grid",
+    title: "Geo Rarity Grid",
+    text: "Match intersecting country traits and chase mythical rare picks.",
+  },
+  {
+    href: "/play/create",
+    badge: "No sign-up",
+    title: "Challenge a friend",
+    text: "Write 5–8 clues for any country and share a custom mystery link.",
+  },
+] as const;
 
 const STEPS = [
   { title: "Meet the guest", text: "Each puzzle starts with a short video of a person introducing themself." },
@@ -72,6 +106,21 @@ const FAQ = [
     ),
   },
   {
+    question: "Why is Originle on hiatus, and what can I play right now?",
+    answer:
+      "Originle paused daily releases on originle.io after puzzle #31 (November 4, 2026) with a hiatus notice saying it will return with more stories. All 31 past guests remain playable in the archive, and you can play our free daily & unlimited Passport Dossier, Border Hop, and Geo Rarity Grid right here without signing up.",
+    body: (
+      <>
+        Originle paused daily releases on originle.io after puzzle #31 (November 4, 2026) with a hiatus notice saying it will return
+        with more stories. All 31 past guests remain playable in the{" "}
+        <Link href="/archive" className="inline-link">archive</Link>, and you can play our free daily &amp; unlimited{" "}
+        <Link href="/play" className="inline-link">Passport Dossier</Link>,{" "}
+        <Link href="/play/border-hop" className="inline-link">Border Hop</Link>, and{" "}
+        <Link href="/play/grid" className="inline-link">Geo Rarity Grid</Link> right here without signing up.
+      </>
+    ),
+  },
+  {
     question: "Is this the official Originle site?",
     answer: `No. ${SITE.name} is an independent fan guide. The game itself is at originle.io, and every hint here is written by us from the day's published data.`,
   },
@@ -95,7 +144,10 @@ export default async function HomePage() {
           </p>
           {puzzle ? (
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/hints" className="btn btn-primary">
+              <Link href="/play" className="btn btn-primary">
+                Play Passport Dossier
+              </Link>
+              <Link href="/hints" className="btn btn-ghost">
                 Get a hint
               </Link>
               <Link href="/today" className="btn btn-ghost">
@@ -108,7 +160,22 @@ export default async function HomePage() {
                 Play at originle.io
               </a>
             </div>
-          ) : null}
+          ) : (
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/play" className="btn btn-primary">
+                Play Passport Dossier
+              </Link>
+              <Link href="/play/unlimited" className="btn btn-ghost">
+                Unlimited Mode
+              </Link>
+              <Link href="/play/create" className="btn btn-ghost">
+                Challenge a friend
+              </Link>
+              <Link href="/archive" className="btn btn-ghost">
+                Past answers
+              </Link>
+            </div>
+          )}
           {puzzle && yesterday ? (
             <p className="mt-6 text-[0.97rem] muted">
               Looking for yesterday?{" "}
@@ -119,6 +186,54 @@ export default async function HomePage() {
           ) : null}
         </div>
         <div>{puzzle ? <PuzzleCard puzzle={puzzle} /> : <Awaiting state={state} placement="home" />}</div>
+      </section>
+
+      <section className="shell mt-10" aria-labelledby="play-playlist">
+        <div className="sheet p-5 sm:p-7">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="max-w-[58ch]">
+              <p className="text-xs font-bold uppercase tracking-[0.08em] text-teal">
+                Play free right here · 3-Minute Daily Geo Playlist
+              </p>
+              <h2 id="play-playlist" className="heading mt-1.5">
+                Play Passport Dossier &amp; our daily geography suite
+              </h2>
+              <p className="mt-2 muted">
+                Originle on hiatus or already finished today&apos;s guest? Stamp three original daily geography games right in your browser — no sign-up required.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2.5">
+              <Link href="/play" className="btn btn-primary">
+                Start Daily Cultural Mystery
+              </Link>
+              <Link href="/play/create" className="btn btn-ghost">
+                Challenge a friend
+              </Link>
+            </div>
+          </div>
+
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+            {PLAYLIST_MODES.map((item) => (
+              <li key={item.href} className="min-w-0">
+                <Link
+                  href={item.href}
+                  className="group flex h-full flex-col justify-between rounded-md border border-rule bg-paper/75 p-4 no-underline transition-colors hover:border-teal hover:bg-teal-wash/40"
+                >
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-[0.07em] text-teal">
+                      {item.badge}
+                    </span>
+                    <span className="mt-1 block font-display text-lg font-semibold text-ink group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">
+                      {item.title}
+                    </span>
+                    <span className="mt-1.5 block text-sm muted">{item.text}</span>
+                  </div>
+                  <span className="mt-3 text-xs font-bold text-teal">Play now →</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section className="shell mt-10">

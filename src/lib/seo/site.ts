@@ -23,16 +23,38 @@ export interface NavItem {
 }
 
 export const PRIMARY_NAV: NavItem[] = [
+  { href: "/play", label: "Play" },
+  { href: "/solver", label: "Solvers" },
+  { href: "/countries", label: "Countries" },
   { href: "/today", label: "Answer" },
   { href: "/hints", label: "Hints" },
   { href: "/archive", label: "Archive" },
-  { href: "/how-to-play", label: "How to play" },
-  { href: "/originle-score-calculator", label: "Score calculator" },
-  { href: "/originle-solver", label: "Country solver" },
   { href: "/games-like-originle", label: "Similar games" },
 ];
 
 export const FOOTER_NAV: { heading: string; items: NavItem[] }[] = [
+  {
+    heading: "Play",
+    items: [
+      { href: "/play", label: "Passport Dossier" },
+      { href: "/play/unlimited", label: "Unlimited mode" },
+      { href: "/play/border-hop", label: "Border Hop" },
+      { href: "/play/grid", label: "Geo Rarity Grid" },
+      { href: "/play/create", label: "Challenge a friend" },
+    ],
+  },
+  {
+    heading: "Solvers & Atlas",
+    items: [
+      { href: "/solver", label: "All geography solvers" },
+      { href: "/globle-solver", label: "Globle solver" },
+      { href: "/worldle-solver", label: "Worldle solver" },
+      { href: "/travle-solver", label: "Travle route solver" },
+      { href: "/geogrid-solver", label: "GeoGrid solver" },
+      { href: "/countries", label: "197 country guides" },
+      { href: "/lists", label: "55 geography quiz lists" },
+    ],
+  },
   {
     heading: "Daily puzzle",
     items: [

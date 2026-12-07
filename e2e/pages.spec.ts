@@ -1,4 +1,8 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "@playwright/test";
+import { Awaiting } from "../src/components/puzzle/Awaiting";
+import { PENDING_PUZZLE_MARKER } from "../src/lib/edge/cache-signals";
 import { gameDateAt, puzzleNumberOn } from "../src/lib/time/game-day";
 
 const number = puzzleNumberOn(gameDateAt(new Date()));
@@ -118,20 +122,97 @@ test.describe("daily pages", () => {
   });
 
   test("old addresses redirect to the canonical page", async ({ request }) => {
-    const response = await request.get("/originle-answer-today", { maxRedirects: 0 });
-    expect(response.status()).toBe(308);
-    expect(response.headers().location).toMatch(/\/today$/);
+    const redirects: [from: string, to: RegExp][] = [
+      ["/originle-answer-today", /\/today$/],
+      ["/originle-unlimited", /\/play\/unlimited$/],
+      ["/play-originle", /\/play$/],
+      ["/border-hop", /\/play\/border-hop$/],
+      ["/geo-grid", /\/play\/grid$/],
+      ["/geogrid-helper", /\/geogrid-solver$/],
+      ["/travle-route-finder", /\/travle-solver$/],
+      ["/country-solver", /\/solver$/],
+      ["/create-challenge", /\/play\/create$/],
+      ["/where-am-i-from-game", /\/guess-where-im-from-game$/],
+      ["/guess-where-the-person-is-from", /\/guess-where-im-from-game$/],
+    ];
+    for (const [from, expectedLocation] of redirects) {
+      const response = await request.get(from, { maxRedirects: 0 });
+      expect(response.status(), `expected 308 redirect for ${from}`).toBe(308);
+      expect(response.headers().location).toMatch(expectedLocation);
+    }
+  });
+
+  test("guess-where-im-from-game embeds the playable daily dossier right above the fold", async ({ page }) => {
+    await page.goto("/guess-where-im-from-game");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Guess where someone is from");
+    await expect(page.getByText(/Clues\s+1\/8/)).toBeVisible();
+    await page.getByRole("button", { name: /^Open Clue 2/ }).click();
+    await expect(page.locator('ol[aria-label="Revealed clues"] li')).toHaveCount(2);
+    await expect(page.getByRole("heading", { name: "Is this the game you saw?" })).toBeVisible();
+  });
+
+  test("confirmed hiatus renders playable /play CTAs without data-originle-pending cache bypass", async ({ request }) => {
+    // Live pages with a released puzzle never carry the pending cache-bypass marker.
+    const homeHtml = await (await request.get("/")).text();
+    expect(homeHtml).not.toContain(PENDING_PUZZLE_MARKER);
+    expect(homeHtml).toContain('href="/play"');
+    expect(homeHtml).toContain('href="/play/unlimited"');
+    expect(homeHtml).toContain('href="/play/create"');
+
+    // Confirmed hiatus state (#31 on 2026-11-04, no new puzzle today) omits data-originle-pending so Cloudflare caches it.
+    const hiatusHtml = renderToStaticMarkup(
+      createElement(Awaiting, {
+        placement: "home",
+        state: {
+          today: "2026-12-07",
+          puzzle: null,
+          yesterday: null,
+          latestReleased: { number: 31, gameDate: "2026-11-04" },
+          ok: true,
+        },
+      }),
+    );
+    expect(hiatusHtml).toContain("Originle is on hiatus");
+    expect(hiatusHtml).toContain('href="/play"');
+    expect(hiatusHtml).toContain('href="/play/unlimited"');
+    expect(hiatusHtml).not.toContain(PENDING_PUZZLE_MARKER);
+
+    // Unconfirmed rollover gap still emits data-originle-pending so stale empty pages are never cached.
+    const pendingHtml = renderToStaticMarkup(
+      createElement(Awaiting, {
+        placement: "home",
+        state: {
+          today: "2026-12-07",
+          puzzle: null,
+          yesterday: null,
+          latestReleased: { number: 32, gameDate: "2026-12-06" },
+          ok: true,
+        },
+      }),
+    );
+    expect(pendingHtml).toContain(PENDING_PUZZLE_MARKER);
   });
 });
 
 test.describe("site files", () => {
-  test("sitemap lists the puzzle pages", async ({ request }) => {
+  test("sitemap lists the puzzle, play, solver, country, and list pages without noindex challenge URLs", async ({ request }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
     expect(xml).toContain(`https://originlegame.app/archive/${number}`);
     expect(xml).toContain("https://originlegame.app/how-to-play");
     expect(xml).toContain("https://originlegame.app/originle-score-calculator");
     expect(xml).toContain("https://originlegame.app/originle-solver");
     expect(xml).toContain("https://originlegame.app/guess-where-im-from-game");
+    expect(xml).toContain("https://originlegame.app/play");
+    expect(xml).toContain("https://originlegame.app/play/unlimited");
+    expect(xml).toContain("https://originlegame.app/play/border-hop");
+    expect(xml).toContain("https://originlegame.app/play/grid");
+    expect(xml).toContain("https://originlegame.app/play/create");
+    expect(xml).toContain("https://originlegame.app/solver");
+    expect(xml).toContain("https://originlegame.app/travle-solver");
+    expect(xml).toContain("https://originlegame.app/geogrid-solver");
+    expect(xml).toContain("https://originlegame.app/countries/japan");
+    expect(xml).toContain("https://originlegame.app/lists/landlocked-countries-in-europe");
+    expect(xml).not.toContain("/play/c/");
   });
 
   test("previews are closed to crawlers", async ({ request }) => {
@@ -140,11 +221,15 @@ test.describe("site files", () => {
     expect((await request.get("/")).headers()["x-robots-tag"]).toContain("noindex");
   });
 
-  test("llms.txt names today's puzzle", async ({ request }) => {
+  test("llms.txt names today's puzzle and the playable, solver, and atlas hubs", async ({ request }) => {
     const text = await (await request.get("/llms.txt")).text();
     expect(text).toContain(`Originle #${number}`);
     expect(text).toContain(`Permanent page for this date: https://originlegame.app/archive/${number}`);
     expect(text).toContain(`Public source: https://originle.io/fixture-${number}/day.js`);
+    expect(text).toContain("https://originlegame.app/play");
+    expect(text).toContain("https://originlegame.app/solver");
+    expect(text).toContain("https://originlegame.app/countries");
+    expect(text).toContain("https://originlegame.app/lists");
   });
 
   test("the admin sync refuses requests without the token", async ({ request }) => {

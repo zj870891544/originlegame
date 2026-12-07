@@ -3,8 +3,30 @@ import { gameDateAt, puzzleNumberOn } from "../src/lib/time/game-day";
 
 const number = puzzleNumberOn(gameDateAt(new Date()));
 const PATHS = [
-  "/", "/today", "/hints", "/archive", `/archive/${number}`, "/how-to-play", "/originle-score-calculator", "/guess-where-im-from-game",
-  "/games-like-originle", "/originle-solver", "/about",
+  "/",
+  "/today",
+  "/hints",
+  "/archive",
+  `/archive/${number}`,
+  "/how-to-play",
+  "/originle-score-calculator",
+  "/guess-where-im-from-game",
+  "/games-like-originle",
+  "/originle-solver",
+  "/about",
+  "/privacy",
+  "/play",
+  "/play/unlimited",
+  "/play/border-hop",
+  "/play/grid",
+  "/play/create",
+  "/solver",
+  "/travle-solver",
+  "/geogrid-solver",
+  "/countries",
+  "/countries/japan",
+  "/lists",
+  "/lists/landlocked-countries-in-europe",
 ];
 
 for (const path of PATHS) {

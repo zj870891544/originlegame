@@ -1,0 +1,2594 @@
+[
+  {
+    "code": "DZ",
+    "persona": "A hillside casbah coffee roaster",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors open with Salam alaykum or a warm Labas in coastal lanes, while mountain villages greet travelers with a cheerful Amazigh Azul."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Friday tables center on fluffy steamed couscous drenched in chickpea-lamb broth, flanked by crisp fried bourek cigars and cinnamon-scented rechta noodles."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Late afternoons wind down on whitewashed cafe terraces over strong dark coffee, sweet mint tea, and spirited clacking rounds of dominoes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Snow-dusted Atlas cedar ridges drop down to turquoise Mediterranean coves before opening southward into towering golden erg dunes and prehistoric rock arches."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vast Saharan natural gas and petroleum pipelines run north to busy Mediterranean export terminals alongside cork-oak harvests and honey-sweet Deglet Noor dates."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every mid-January, Yennayer ushers in the Amazigh New Year with seven-vegetable stews, baskets of figs and walnuts, and lively mountain drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are Africa's largest nation by area, stretching from the Mediterranean coast deep into the central Sahara between Morocco west and Libya and Tunisia east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a broad, massive shield with a long jagged sea coast along the top and straight desert borders converging to a southern point."
+      }
+    ],
+    "foodClue": "Street griddles sizzle with crisp mhadjeb flatbreads stuffed with spicy tomato-onion relish, while bowls of smoky roasted green-wheat chorba frik break evening fasts.",
+    "languageClue": "Daily talk flows in a brisk Maghrebi Arabic dialect woven with French loanwords, standing alongside official Tamazight written in ancient geometric Tifinagh letters."
+  },
+  {
+    "code": "AO",
+    "persona": "A coastal kizomba vinyl collector",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends hail one another with a breezy Olá, tudo bem? along palm-lined promenades, or trade a warm Kimbundu Kiwá across bustling neighborhood markets."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Sunday pots simmer muamba de galinha—chicken braised in crimson palm-nut oil with okra and garlic—scooped beside steaming mounds of silky cassava funge."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Warm Atlantic evenings pulse with close-embrace kizomba and joyous semba rhythms spilling out of open-air courtyards and lively waterfront dance clubs."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sculpted red sandstone cliffs plunge toward foaming Atlantic surf while misty central highlands hide thundering Calandula waterfalls and groves of towering baobabs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Deep-water offshore oil platforms and alluvial diamond fields anchor international exports, supported by highland Arabica coffee plantations and thriving coastal fisheries."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Pre-Lenten Carnival transforms seaside boulevards into dazzling parades of feathered dance troupes, brass ensembles, and generations-old semba percussion battles."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit on southwestern Africa's Atlantic seaboard, directly north of Namibia's desert plains and just south of the great equatorial river mouth."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for a hefty, chunky Atlantic rectangle paired with a tiny detached coastal exclave tucked slightly farther north along the ocean."
+      }
+    ],
+    "foodClue": "Cooks layer dried salted fish with sweet potatoes, plantains, and leafy greens inside savory palm-oil calulu, always served alongside warm cassava-flour funge.",
+    "languageClue": "Portuguese links bustling ports and inland plateaus, spiced with expressive everyday vocabulary borrowed from Umbundu, Kimbundu, and other regional Bantu tongues."
+  },
+  {
+    "code": "BJ",
+    "persona": "A stilt-village lagoon paddler",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Market stalls open with a crisp Bonjour or respectful Fon Kú dò gbadà, answered with wide smiles across bustling roadside craft rows."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Families share stretchy pounded igname pilée dipped into fiery peanut stew, paired with golden deep-fried akara bean fritters straight from iron skillets."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Whole lagoon neighborhoods commute by wooden pirogue between stilted bamboo homes, while bright yellow zémidjan moto-taxis weave briskly through coastal streets."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Placid palm-ringed coastal lagoons give way inland to misty Atakora sandstone hills and northern savanna reserves patrolled by wild herds of elephants."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Bales of snowy northern cotton and raw cashew nuts move south to busy Atlantic docks that also handle cargo for landlocked Sahelian neighbors."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every January 10, National Vodun Day fills coastal sands with spinning Zangbeto raffia masquerades, thunderous drumming circles, and colorful ancestral ceremonies."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We occupy a slender West African strip on the Gulf of Guinea, squeezed neatly between Togo to our west and Nigeria east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Our silhouette looks like an upright key or torch—narrow along a short southern shoreline before widening into a rounded northern head."
+      }
+    ],
+    "foodClue": "Festive meals feature smooth cornmeal amiwo tinted crimson-orange with palm oil and tomato stock, crowned with aromatic charcoal-grilled guinea fowl or spiced chicken.",
+    "languageClue": "French serves in classrooms and administration, while Fon, Yoruba, and Bariba carry marketplace banter, folk proverbs, and rhythmic praise songs."
+  },
+  {
+    "code": "BW",
+    "persona": "A mokoro dugout-canoe poler",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Conversations begin with a courteous Dumela, rra or Dumela, mma, followed by unhurried questions about family well-being and precious seasonal rains."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Celebratory three-legged cast-iron pots yield tender shredded salted beef seswaa, plated generously beside warm scoops of hearty bogobe sorghum porridge."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Villagers gather beneath broad acacia shade at the open-air kgotla council ring, where every voice speaks freely until community consensus is reached."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "A vast inland river fans into crystal-clear lily-choked wetlands right beside arid Kalahari scrub and blindingly flat moonlit salt pans."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Ethically mined gem-quality diamonds and low-impact wilderness safaris lead national prosperity, backed by proud herds of free-ranging cattle."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The Dithubaruba cultural gathering celebrates ancestral traditions among rocky hills with soaring choral dances, hand-coiled clay pots, and traditional praise poetry."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a landlocked southern African plateau wedged between Namibia, Zambia, Zimbabwe, and South Africa, mostly blanketed by the Kalahari Basin."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Imagine a broad, flat-sided diamond with a long vertical western edge, a scooped northern wetland notch, and a narrow northeast river point."
+      }
+    ],
+    "foodClue": "Comforting village suppers pair boiled morogo wild greens and pounded seswaa beef with tangy ting, a lightly fermented sorghum porridge served warm.",
+    "languageClue": "English handles courts and commerce, while a melodic Bantu national tongue gives our currency its beloved name—pula, meaning blessed rain."
+  },
+  {
+    "code": "BF",
+    "persona": "A bronze-casting courtyard artisan",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Morning greetings ring out in Mooré as Ne y yibeogo alongside polite French Bonjour, traded beneath leafy mango trees along red-earth avenues."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Warm millet tô dough is dipped into glossy okra or baobab-leaf sauce, paired with sizzling street-grilled brochettes dusted in spicy peanut powder."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Neighbors linger over three slow rounds of frothy charcoal-brewed green tea while rippling wooden balafon notes drift across mud-brick courtyards."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sun-baked red laterite plains dotted with ancient baobabs and karité shea trees rise southwest toward sculpted sandstone domes and misty cascades."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Gold mines drive major exports alongside hand-processed golden shea butter, white cotton bales, sesame seeds, and celebrated lost-wax bronze sculptures."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every odd year, FESPACO turns open-air screens and theaters into Africa's premier film festival, crowning the finest director with the Golden Stallion."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We lie completely landlocked in the West African Sahel, bordered by six neighbors including Mali to the north and Ghana directly south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Think of a broad, slightly jagged leaf or tilted arrowhead pointing northeast, with wavy river frontiers and zero ocean shoreline."
+      }
+    ],
+    "foodClue": "Celebrations showcase fragrant riz gras braised in spiced tomato stock with carrots and cabbage, served beside smoky charcoal-roasted free-range poulet bicyclette.",
+    "languageClue": "More than sixty indigenous tongues—led by Mooré, Dioula, and Fulfulde—animate markets and cinema alongside French in offices and schools."
+  },
+  {
+    "code": "BI",
+    "persona": "A highland sacred-drum carver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Locals exchange a serene Amahoro, meaning peace, or a cheerful Bwakeye at dawn with a respectful two-handed handshake on terraced hill paths."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Lakeside grills char fresh mukeke fish beside boiled plantains, sweet red kidney beans, and savory palm-oil isombe made from pounded cassava leaves."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Saturday mornings often start with neighborhood civic work before families gather on cool ridges to share gourds of sweet fermented banana brew."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Steep emerald hills terraced with banana groves tumble down to the shimmering eastern shore of Lake Tanganyika, one of Earth's deepest lakes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Mist-cooled smallholder farms harvest fragrant highland Bourbon Arabica coffee and bright mountain tea, shipping sacks across East Africa's Great Lakes trade routes."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Barefoot karyenda drummers in flowing red-and-white robes leap and spin while pounding hollowed-trunk drums in thunderous ancestral polyrhythms."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a compact, landlocked East-Central African highland country wedged between Rwanda to the north, Tanzania east, and Lake Tanganyika southwest."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Trace a neat, small heart or tapered teardrop pointing southward, with its gently curving southwestern edge hugging a long deep rift lake."
+      }
+    ],
+    "foodClue": "Hearty everyday platters combine tender red beans simmered with green bananas in ibiharage alongside crispy pan-fried freshwater ndagala sardines from the lake.",
+    "languageClue": "Virtually every hillside village speaks one shared Bantu mother tongue, joined officially by French and English plus Swahili in bustling lakeside trade."
+  },
+  {
+    "code": "CV",
+    "persona": "A cobblestone morna guitarist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Pastel harbor plazas echo with a breezy Olá, tudo dreto? or lilting local Creole Modi ki bu sta? traded between fishermen and musicians."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "No home misses cachupa—slow-simmered hominy corn, beans, cassava, sweet potato, and pork—often pan-fried crispy with a runny egg the next morning."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Twilight invites acoustic morna ballads steeped in bittersweet longing called sodade, strummed softly on small cavaquinho guitars outside seaside cafes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Ten volcanic Atlantic islands shift dramatically from cloud-wrapped green jagged canyons and terraced cliffs to Sahara-dusted golden beaches and arid salt flats."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Year-round windsurfing and beach tourism, transatlantic maritime shipping hubs, artisanal tuna fleets, and strong diaspora remittances keep island harbors thriving."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Mindelo's flamboyant Carnival and August's moonlit Baía das Gatas beach music weekend fill colonial avenues with dazzling floats and upbeat coladeira dancing."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form an Atlantic volcanic archipelago roughly 570 kilometers west of Senegal, divided cleanly into northern Windward and southern Leeward island groups."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a westward-opening crescent or horseshoe of ten scattered ocean dots, anchored in the southeast by one larger mountainous island."
+      }
+    ],
+    "foodClue": "Harbor taverns serve smoky grilled Atlantic búzio sea snails alongside flaky golden tuna turnovers—pastel com diabo dentro—spiced inside with fiery malagueta pepper.",
+    "languageClue": "Portuguese anchors schools and official press, while melodic Portuguese-based Kriolu—varying slightly from island to island—is the true heartbeat of home and song."
+  },
+  {
+    "code": "CM",
+    "persona": "A volcanic-slope cocoa grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "A single street might greet you with Bonjour, ça va? at one stall and lively How you dey? at the very next corner."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Beloved ndolé blends tender bitterleaf greens with creamy ground peanuts, beef, and smoked crayfish, served beside golden fried plantains and steamed miondo sticks."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Sunday nights burst with infectious makossa and fast-paced bikutsi dance rhythms pouring out of open-air grill courtyards where neighbors unwind together."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Called a continent in miniature, we span black-sand volcanic coasts, misty western grassfields, dense equatorial rainforests, and sunlit northern Sahel savannas."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Volcanic-soil cocoa beans, bananas, timber, robusta coffee, and crude oil funnel through busy Atlantic harbors that also serve inland Central African neighbors."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every December, the coastal Ngondo festival honors ancestral water spirits with painted dugout-canoe races, rhythmic songs, and ceremonial dives into the Wouri River."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit right at the hinge between West and Central Africa, stretching from the Gulf of Guinea northeast all the way to Lake Chad."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Visualize a tall, unmistakable triangle—chunky and rainforest-covered along its coastal base, tapering into a skinny northern spire touching a shallow lake."
+      }
+    ],
+    "foodClue": "Evening smoke signals sizzling poisson braisé—whole mackerel stuffed with wild pepper, ginger, and njangsa seeds—served straight over banana leaves with spicy bobolo.",
+    "languageClue": "Uniquely co-official in both French and English, knitted together in bustling markets by expressive Pidgin and more than two hundred fifty local languages."
+  },
+  {
+    "code": "CF",
+    "persona": "A rainforest butterfly collector",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Neighbors call out a warm Sango Bara ala along red-earth river roads, followed by cheerful Tonga na nye? asking how the day unfolds."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Meals revolve around silky cassava gozo dipped into spiced kanda meatballs or hearty ngunza stewed cassava greens enriched with roasted peanut paste."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Hand-carved wooden pirogues ferry smoked river catfish and plantains down wide brown currents while courtyard circles share folk tales under oil lamps."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Rolling northern wooded savannas descend southward into towering equatorial rainforests where rare forest elephants gather in mineral-rich natural clearings called baïs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Alluvial diamonds, small-scale gold mining, certified tropical hardwood timber, and smallholder coffee and cotton harvests anchor trade along busy inland river corridors."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "December 1 Republic Day brings spirited Ubangi River canoe races, polyphonic forest vocal ensembles, traditional harp melodies, and proud town-square parades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit deeply landlocked near the continent's geographic heart, cushioned between Chad to our north and the vast equatorial rainforest basin south."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Imagine an elongated east-west cloud with a rounded northern rise, tapered western forests, and a long meandering river tracing its southern border."
+      }
+    ],
+    "foodClue": "Riverfront cooks steam freshwater fish inside aromatic leaf-wrapped maboké parcels scented with wild basil, lime, and bird's-eye chili, paired with roasted cassava tubers.",
+    "languageClue": "French shares official status with Sango—a lively, tonal river-trade lingua franca spoken across virtually every town from northern savannas to southern forests."
+  },
+  {
+    "code": "TD",
+    "persona": "A camel-caravan salt trader",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Northern desert oases welcome guests with Salam alaykum, while southern river towns ring with warm Sara Lale and firm shoulder clasps."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Shared platters center on dense millet boule dipped into okra-rich daraba or savory charmout stew crafted from sun-dried beef, ginger, and garlic."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Midday heat slows courtyard life as hosts pour ruby-red karkandji hibiscus infusions—sweetened with sugar and mint—for every passing neighbor and traveler."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sculpted Ennedi sandstone arches and rugged volcanic Tibesti summits plunge south into sweeping Sahelian grasslands and fertile seasonal floodplains."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Southern oil fields connected to Atlantic export pipelines top earnings alongside vast nomadic camel and cattle herds, cotton, and prized gum arabic."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "After the rains, the dazzling Gerewol gathering sees Wodaabe young men paint their faces with golden ochre and dance in shimmering desert lines."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We span a huge landlocked Sahara-and-Sahel crossroads south of Libya, stretching east of Niger toward the vast basin of the Nile."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a tall profile facing west—a square Saharan forehead on top, a slight western lake indentation at the chin, and rounded southern shoulders."
+      }
+    ],
+    "foodClue": "Crisp fermented millet crepes called kissar soak up deeply flavorful tagalia—slow-braised lamb simmered in caramelized onions, tomato, and creamy groundnut sauce.",
+    "languageClue": "Arabic and French are both official, bridging more than one hundred Saharan, Afro-Asiatic, and Nilo-Saharan languages spoken from volcanic peaks to river farms."
+  },
+  {
+    "code": "KM",
+    "persona": "A ylang-ylang flower distiller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Narrow coral-stone lanes scented with drying cloves echo with As-salamu alaykum and a gentle island Bariza asubuhi wishing neighbors a peaceful morning."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Coastal kitchens prize langouste à la vanille—sweet rock lobster bathed in aromatic vanilla sauce—and sesame-dusted mkatra foutra flatbread with coconut fish curry."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families save for years to host the celebrated Anda grand wedding, honoring elders with embroidered robes, poetic speeches, and multi-day village banquets."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Steep volcanic peaks crowned by brooding Mount Karthala—one of the world's largest active craters—slope down to black-basalt coves and bright turquoise reefs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Perfume houses worldwide rely on our distilled golden ylang-ylang blossoms, exported alongside fragrant sun-cured cloves, Bourbon vanilla pods, and coastal tuna."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Moonlit Maulid nights fill whitewashed stone mosques with swirling Sufi dhikr chants, fragrant rosewater, and tambourine processions winding through seaside towns."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a small Indian Ocean archipelago poised at the northern mouth of the warm channel separating northern Madagascar from Mozambique."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for three compact volcanic islands aligned in a gentle southeast diagonal arc, anchored by one elongated northern island."
+      }
+    ],
+    "foodClue": "Home cooks beat cassava leaves smooth with fresh coconut cream and roasted peanuts into velvety madaba, served beside green-banana m'tsolola fish stew.",
+    "languageClue": "Everyday speech uses a musical Bantu island tongue closely related to Swahili, written in Latin or Arabic script alongside official French and Arabic."
+  },
+  {
+    "code": "CG",
+    "persona": "A dandy suit tailor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Tree-lined river avenues ring with upbeat Lingala Mbote! and friendly French Bonjour, ça va? exchanged between tailors, musicians, and market vendors."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Family feasts center on poulet moambe slow-simmered in velvety golden palm-nut sauce, served beside leaf-wrapped steamed chikwangue cassava loaves."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "On Sundays, proud Sapeurs promenade through vibrant neighborhoods wearing immaculately tailored pastel suits, polished shoes, and silk pocket squares as living art."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Vast flooded equatorial swamp forests sheltering western lowland gorillas stretch far inland from breezy sandy Atlantic shores and rolling Niari valleys."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore Atlantic petroleum accounts for most export earnings, complemented by sustainably managed okoumé timber, potash minerals, and deep-water port logistics."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The biennial FESPAM Pan-African Music Festival fills riverfront stages with sparkling soukous guitars, classic rumba brass, and polyphonic forest choirs."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Straddling the equator in west-central Africa, we stretch from a short Atlantic coastline northeast along the northern bank of Africa's second-longest river."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a slender, curving S-shaped hourglass—broad and forested in the northeast, pinched tightly near the middle, and widening slightly toward the ocean."
+      }
+    ],
+    "foodClue": "Rich green saka-saka pounded cassava leaves simmer slowly with smoked river catfish, peanut paste, and palm oil, plated hot next to caramelized sweet plantains.",
+    "languageClue": "French handles official business while melodic Lingala and Kituba power catchy rumba choruses, busy riverboat markets, and everyday conversation nationwide."
+  },
+  {
+    "code": "CD",
+    "persona": "A soukous electric-guitar luthier",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Booming markets echo with energetic Lingala Mbote na yo! in the west and Swahili Habari! in the east, always paired with rhythmic handshakes."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Aromatic liboke ya mbisi—river fish steamed inside tied banana leaves with lime and forest herbs—arrives alongside warm fufu and savory pondu greens."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Nightfall belongs to cascading electric-guitar rumba and soukous bands whose open-air concerts turn dusty sidewalk terraces into joyful neighborhood dance floors."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Earth's second-largest tropical rainforest cradles wide brown rivers, snow-topped Rwenzori ridges, and glowing red lava lakes high atop the Virunga volcanoes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Rich southern mineral belts supply most of the world's cobalt alongside vast copper, tin, coltan, and diamond mines plus immense river hydropower potential."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "UNESCO-honored rumba ignites vibrant street carnivals where brass sections, vocal harmonies, and synchronized ndombolo footwork celebrate creativity past dawn."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Africa's second-largest nation spans the equatorial core of the continent from eastern Great Lakes volcanoes all the way to a narrow Atlantic outlet."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Imagine a colossal central fist with a skinny western wrist barely touching the Atlantic and a thick southeastern boot protruding deep southward."
+      }
+    ],
+    "foodClue": "Open charcoal grates sizzle with spicy marinated ntaba grilled goat skewers brushed with fiery chili oil, enjoyed beside tangy leaf-steamed kwanga cassava paste.",
+    "languageClue": "French serves in schools and administration, while four vibrant national languages—Lingala, Swahili, Tshiluba, and Kituba—unite over two hundred local communities."
+  },
+  {
+    "code": "CI",
+    "persona": "A lagoon-side cocoa fermenter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Visitors are warmly welcomed with Akan Akwaba! or cheerful street banter asking On dit quoi? across lively open-air neighborhood courtyards."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fluffy fermented cassava attiéké couscous arrives crowned with crispy fried tuna, chopped tomatoes, fiery chilies, and sweet golden alloco fried plantain cubes."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "After dark, friends pack wooden benches at sizzling maquis open-air grill joints while upbeat zouglou and coupé-décalé dance hits bounce through warm air."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Gleaming palm-lined coastal lagoons and surf beaches climb inland to mist-draped western mountain forests and golden earthen-mosque savanna towns."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We harvest more cocoa beans than anywhere else on Earth while leading major West African exports of raw cashews, natural rubber, and coffee."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each autumn, the jubilant Abissa festival fills seaside avenues with traditional Nzema dancers, playful satirical songs critiquing leaders, and community reconciliation."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We rest squarely on West Africa's Gulf of Guinea shoreline, framed cleanly between Liberia to the west and Ghana to the east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a sturdy, nearly square coastal block sitting on a gently curving southern ocean rim with slightly scalloped northwestern hills."
+      }
+    ],
+    "foodClue": "Cooks slow-steam kedjenou chicken with eggplant, ginger, and hot peppers inside a tightly sealed clay pot over glowing coals without adding a drop of water.",
+    "languageClue": "French is official nationwide and playfully remixed on city avenues into inventive Nouchi urban slang alongside Baoulé, Dioula, and dozens of regional tongues."
+  },
+  {
+    "code": "DJ",
+    "persona": "A salt-lake caravan driver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sun-bleached harbor arcades echo with Salaam aleikum, Afar Maahisse, and cheerful coastal morning greetings over steaming cups of spiced cardamom tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fragrant skudahkharis stews tender lamb and rice with cloves, cinnamon, and cardamom, scooped neatly using spongy fermented lahoh sourdough flatbread."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Blazing afternoon heat shifts social life into shaded corner tea rooms where dockworkers and elders trade shipping news over sweet spiced shaah."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Otherworldly limestone chimneys at Lake Abbé and dazzling white salt crusts at Lake Assal—Africa's lowest point—meet whale-shark-filled turquoise gulfs."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Deep-water container ports and a sleek electrified railway handle maritime trade for landlocked highland neighbors along the strategic Bab el-Mandeb sea lane."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "June 27 Independence festivities brighten coral-stone squares with traditional Afar sword dances, rhythmic handclapping circles, and oud-backed Red Sea ballads."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Perched on the Horn of Africa where the Red Sea meets the Gulf of Aden, we sit tucked between Eritrea, Ethiopia, and Somalia."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for a tiny C-shape or crab claw curving tightly around a deep eastern bay that bites nearly halfway across our land."
+      }
+    ],
+    "foodClue": "Seaside ovens roast whole split fish pressed inside fiery clay tandoors, rubbed with fenugreek-chili spice paste and served sizzling atop warm blistered flatbread.",
+    "languageClue": "French and Arabic hold co-official status, while Cushitic Afar and lyrical Horn-of-Africa coastal dialects animate busy port wharves and desert caravan stops."
+  },
+  {
+    "code": "EG",
+    "persona": "A lantern-lit river felucca captain",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm Ahlan wa sahlan! and breezy Ezzayak? ring out over clinking glass teacups in bustling corner cafes long past sunset."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Beloved koshari bowls layer steaming rice, brown lentils, macaroni, chickpeas, crispy fried onions, and garlicky spiced tomato-vinegar sauce into one joyful meal."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Evenings truly awaken after dusk as families stroll breezy river embankments, share sweet mint tea, and watch white-sailed wooden feluccas glide quietly past."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "One emerald green ribbon of date palms and ancient farmland slices northward through vast golden limestone deserts toward a wide Mediterranean fan delta."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Giant cargo vessels pay transit tolls through our famed inter-sea canal alongside Red Sea coral resorts, fine long-staple cotton, natural gas, and cinema."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Spring arrives with Sham El-Nessim, an ancient holiday celebrated across faiths through park picnics of painted eggs, crisp scallions, and cured salted feseekh fish."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor Africa's northeastern corner and bridge onto an Asian peninsula, bordered by both the Mediterranean Sea north and the Red Sea east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot an almost square rectangle of ruler-straight desert borders, linked at its upper-right corner to a neat downward-pointing triangular peninsula."
+      }
+    ],
+    "foodClue": "Mornings start with slow-simmered ful medames fava beans drizzled with cumin, lemon, and olive oil, tucked into warm baladi pocket bread beside crispy herb ta'ameya.",
+    "languageClue": "Written in flowing Arabic script, our lively local dialect is the Arab world's most widely recognized voice thanks to decades of classic films and songs."
+  },
+  {
+    "code": "GQ",
+    "persona": "A volcanic-island cacao planter",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Colonial wooden balconies echo with cheerful Spanish ¡Hola, buenas! alongside warm Fang Mbolo! greeted with easygoing equatorial hospitality."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fiery pepesup fish broth infused with wild forest herbs arrives steaming next to roasted malanga taro root and caramelized slices of ripe plantain."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Misty island mornings smell of drying cacao beans on volcanic slopes, while evening plazas host rhythmic balélé drum circles and acoustic guitar songs."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Dense mainland rainforests alive with lowland gorillas complement a steep, cloud-wrapped offshore volcanic island ringed by black-sand sea-turtle nesting beaches."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore petroleum and liquefied natural gas fields fund modern avenues and ports, paired with fine-flavor volcanic island cacao and tropical timber."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "October 12 Independence celebrations bring lively Fang akoma percussion dances, traditional Bubi forest chants, and colorful parades along palm-lined waterfronts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We split between a compact coastal mainland tucked between Cameroon and Gabon and volcanic islands sitting farther northwest in the Atlantic bight."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for a remarkably tidy mainland rectangle on the Atlantic coast paired with a crisp oval volcanic island floating offshore to the northwest."
+      }
+    ],
+    "foodClue": "Family favorites feature tender chicken braised in rich toasted pumpkin-seed and groundnut sauce—pollo con salsa de cacahuete—heaped beside steamed cassava and sweet plantains.",
+    "languageClue": "We are Africa's sole sovereign nation where Spanish is official, joined by French and Portuguese plus indigenous Fang, Bubi, and island creole speech."
+  },
+  {
+    "code": "ER",
+    "persona": "An Art Deco cinema espresso-maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Palm-lined modernist colonnades buzz with warm Selam and Kemey alekha? traded between morning espresso regulars and passing road cyclists."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Tangy sourdough injera flatbread cradles fiery berbere-spiced zigni beef stew, silky shiro chickpea purée, and cool spoonfuls of spiced highland yogurt."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Three unhurried rounds of freshly roasted green-bean coffee—awol, tona, and baraka—anchor neighborly visits alongside a passionate national love of competitive cycling."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Cool highland plateaus drop via dramatic mountain switchbacks through misty cloud forests down to coral-fringed Red Sea ports and arid salt depressions."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Highland gold, copper, zinc, and potash mines work alongside Red Sea artisanal fisheries, terraced grain farms, and time-honored stone and textile crafts."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "May 24 Independence festivities and February's coastal Fenkil commemoration fill boulevards with joyous guayla circle dances, krar lyres, and spirited bicycle races."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We trace a sweeping stretch of northeastern Africa's Red Sea shore facing Yemen, curving above Ethiopia and just northwest of Djibouti."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a broad highland head in the northwest that narrows dramatically into a long, slender southeastern tail running down the Red Sea."
+      }
+    ],
+    "foodClue": "Breakfast brings kitcha fit-fit—warm torn unleavened flatbread tossed in herb-infused clarified tesmi butter and smoky berbere spice, crowned with cool tangy yogurt.",
+    "languageClue": "Tigrinya written in ancient Ge'ez syllabic characters stands alongside Arabic and English, joined by Tigre, Saho, and Afar across highlands and coral islands."
+  },
+  {
+    "code": "SZ",
+    "persona": "A hand-blown recycled-glass artisan",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm voices greet you with Sawubona, meaning I see you, met with a polite Yebo and gentle questions about home, family, and rain."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Hearty sishwala thick white maize porridge pairs with slow-braised goat stew, roasted pumpkin leaves, and sitfubi cooked smoothly from fresh milk and cornmeal."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Homesteads preserve proud royal clan lineages while highland artisans weave geometric lutindzi mountain-grass baskets and blow colorful vessels from recycled bottles."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Granite whaleback domes and misty pine-cloaked Highveld ridges drop rapidly into fertile citrus valleys and rhino-patrolled Lowveld thornbush reserves."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Irrigated sugarcane estates, soft-drink concentrate factories, highland pine forestry, and prized hand-woven crafts drive one of Africa's smallest sovereign economies."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every August or September, tens of thousands carry tall reeds to the royal kraal for the dazzling Umhlanga Reed Dance honoring the Queen Mother."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a tiny landlocked southern African kingdom nestled snugly along the Lebombo foothills between eastern South Africa and southern Mozambique."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a compact, slightly lopsided oval or plump raindrop tucked inland without a single kilometer of ocean coastline."
+      }
+    ],
+    "foodClue": "Rustic highland suppers pour cool cultured emasi sour milk over crumbly cooked maize umcaba, served alongside tangy wild marula fruit and savory stewed greens.",
+    "languageClue": "English shares official life with a melodious Nguni Bantu tongue closely akin to Zulu, rich in crisp click consonants and poetic royal greetings."
+  },
+  {
+    "code": "ET",
+    "persona": "A highland roasted-coffee hostess",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friends offer Selam or a warm Tena yistilign—may health be granted to you—often greeting close companions with joyful rhythmic shoulder bumps."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Spongy fermented teff flatbreads serve as both plate and utensil beneath crimson berbere doro wat chicken stew, golden split lentils, and spiced collards."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Our clock starts at sunrise, our calendar counts thirteen months, and green coffee beans roast fresh over frankincense smoke in everyday living rooms."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Jagged Simien escarpments and monolithic rock-hewn churches contrast wildly with the steaming neon-yellow sulfur pools of the low-lying Danakil Depression."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Birthplace of Arabica coffee and a major continental aviation hub, we export heirloom beans, highland cut roses, sesame seeds, textiles, and clean hydropower."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "January's Timkat festival fills highland avenues with white-robed processions escorting ornate tabot arks beneath velvet sequined umbrellas amid jubilant ululations."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form the massive landlocked highland anchor of the Horn of Africa, surrounded by six neighbors from Eritrea's foothills down to Kenya."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Visualize a broad, rounded highland torso stretching eastward into a blunt triangular wedge pointing deep toward the Indian Ocean."
+      }
+    ],
+    "foodClue": "Festive platters serve finely minced beef kitfo warmed in herb-scented niter kibbeh clarified butter and fiery mitmita chili, scooped with spongy teff bread.",
+    "languageClue": "A highland Semitic tongue written in an ancient syllabic script of over two hundred characters leads nationwide alongside widely spoken Oromo, Somali, and Tigrinya."
+  },
+  {
+    "code": "GA",
+    "persona": "A coastal surfing-hippo ranger",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Breezy oceanfront avenues echo with polite French Bonjour! and warm Fang Mbolo! shared beneath broad shade trees beside quiet fishing coves."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Rich poulet nyembwe simmers tender chicken inside creamy golden palm-nut sauce, served alongside roasted ripe plantains, wild forest mushrooms, and steamed cassava."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Forest communities safeguard centuries-old Bwiti ceremonial gatherings where sacred wooden ngombi harps weave hypnotic nocturnal songs beside flickering torchlight."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Nearly ninety percent pristine equatorial rainforest stretches straight to white-sand Atlantic beaches famously visited by wild forest elephants and surfing hippos."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Offshore crude oil, high-grade manganese ore, and certified sustainable okoumé timber generate strong revenues while helping finance an expansive national park network."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Graceful Punu stilt dancers wearing serene white kaolin-painted masks whirl at harvest celebrations honoring ancestral forest spirits with rapid drum rhythms."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Straddling the equator on Central Africa's Atlantic shoreline, we lie south of Cameroon and Equatorial Guinea and west of a winding river neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a chunky, rounded coastal block indented by wide ocean estuaries and tapering modestly into a southeastern savanna corner."
+      }
+    ],
+    "foodClue": "Forest cooks spoon tangy dark odika—a rich sauce ground from roasted wild mango seeds—generously over smoked river fish or slow-braised meats with fried plantains.",
+    "languageClue": "French unites classrooms and waterfront boulevards, complemented by more than forty Bantu tongues including Fang, Myene, and Punu across inland forests."
+  },
+  {
+    "code": "GM",
+    "persona": "A kora harp-lute storyteller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Mandinka I be dii? and Wolof Salaam aleekum kick off melodic, unhurried strings of back-and-forth blessings for peace, health, and extended family."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Velvety domoda peanut stew simmers sweet potatoes, bitter tomato, and tangy lime with tender meat, spooned hot over heaps of fluffy white rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Master jali griots pluck shimmering twenty-one-string calabash kora harps under towering silk-cotton trees, recounting centuries of West African royal history."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Golden Atlantic surf beaches and bird-filled mangrove creeks frame one broad, gently meandering navigable river that defines every single journey inland."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Sunny Atlantic resort beaches, roasted groundnut harvests, artisanal coastal fisheries, and lively river re-export trade sustain this compact West African corridor."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The biennial Roots Festival draws global diaspora visitors for vibrant Kankurang bark-masked forest dances, traditional wrestling bouts, and riverside drumming nights."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Mainland Africa's smallest nation hugs both banks of a West African river and is completely surrounded on land by Senegal."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "You cannot miss our slender, undulating snake—a narrow wavy ribbon reaching eastward inland from a tiny Atlantic river mouth."
+      }
+    ],
+    "foodClue": "Smoky one-pot benachin rice cooks in rich spiced tomato broth alongside cassava, cabbage, and braised ladyfish, rivaled only by zesty mustard-onion yassa chicken.",
+    "languageClue": "English is official from colonial administration, while Mandinka, Wolof, and Fula flow seamlessly through busy ferry crossings, coastal markets, and griot songs."
+  },
+  {
+    "code": "GH",
+    "persona": "A hand-loomed kente weaver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Joyful Akan Akwaaba! welcomes every newcomer, often paired with a warm handshake finishing in a crisp, playful snap of middle fingers."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fiery party jollof rice cooked in smoky spiced tomato reduction shares plates with ginger-chili kelewele fried plantains and deeply savory black shito pepper sauce."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Children often receive day-of-the-week names like Kwame or Ama, while dazzling hand-loomed kente cloth strips mark weddings, royal gatherings, and proud milestones."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Palm-fringed surf beaches dotted with whitewashed centuries-old forts rise inland toward misty cocoa hills, canopy walkways, and sprawling Lake Volta."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Africa's top gold producer and the world's second-largest cocoa exporter also thrives on offshore oil, cashews, and a buzzing creative tech scene."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Coastal Homowo harvests—literally hooting at hunger—and Ashanti Akwasidae royal durbars dazzle crowds with giant golden umbrellas, horns, and talking drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit squarely on West Africa's Gulf of Guinea coast almost atop the Prime Meridian, flanked by Côte d'Ivoire west and Togo east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a solid, upright coastal rectangle resting on the southern sea, slightly broader across the northern savanna with an angled eastern border."
+      }
+    ],
+    "foodClue": "Soft pillows of pounded cassava-and-plantain fufu swim in velvety palm-nut abenkwan or fiery goat light soup, eaten neatly by hand without chewing.",
+    "languageClue": "English unites classrooms and broadcast media, while Twi, Ewe, Ga, and Dagbani fill bustling trotro stations, vibrant proverbs, and upbeat highlife lyrics."
+  },
+  {
+    "code": "GN",
+    "persona": "A djembe-drum village woodcarver",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Hillside markets and mango-shaded courtyards echo with cheerful Malinké I ni ce! or Susu Tana mu a ra? accompanied by generous smiles."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Glossy sauce feuille stews sweet-potato or cassava leaves with smoked fish and red palm oil, ladled warm over nutty steamed fonio ancient grains."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Master percussionists tighten goatskin goblet djembe drums and wooden balafons as joyous neighborhood dance circles mark weddings, harvests, and newborn naming days."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Misty sandstone cliffs and plunging waterfalls of the Fouta Djallon highlands feed the headwaters of several of West Africa's mightiest rivers."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "We hold the planet's largest reserves of aluminum-rich bauxite alongside massive iron ore mountains, gold mines, and lush highland mango orchards."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "During the annual Mare de Baro fishing festival, entire villages wade together into sacred ponds at the roll of drums to share the catch."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sweep along West Africa's Atlantic shoreline south of Senegal and north of Sierra Leone before curving deeply inland into forested peaks."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Trace a bold, sweeping crescent or fat comma—starting on the Atlantic coast, arching northeast over highlands, then curling into a southeastern tail."
+      }
+    ],
+    "foodClue": "Comforting village feasts pair creamy groundnut mafé beef stew or tangy lemon-onion poulet yassa with fluffy steamed bowls of heirloom West African fonio.",
+    "languageClue": "French serves in offices and schools, while Pular, Maninka, and Susu carry daily marketplace trade, radio storytelling, and centuries-old griot ballads."
+  },
+  {
+    "code": "GW",
+    "persona": "An archipelago cashew harvester",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Wooden pirogues gliding across wide mangrove estuaries trade a sunny Creole Kuma ku bu sta? asking warmly how life is treating you."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Home pots bubble with caldo de mancarra—tender chicken simmered in freshly ground peanut sauce with bright lemon and chili—served over steaming white rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Across the offshore Bijagós islands, proud matriarchal clans uphold coastal conservation rituals while mainland plazas unwind to buoyant acoustic gumbe grooves."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Flat emerald mangrove mazes and wide tidal rivers open toward eighty-eight sandy offshore islands where rare saltwater hippos wade through warm coastal shallows."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Sun-ripened raw cashew nuts form the backbone of rural harvests and exports, supported by artisanal coastal fisheries and verdant palm-kernel groves."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Pre-Lenten Carnival erupts with dazzling papier-mâché vaca bruta horned bull masks, towering stilt performers, and thunderous water-drum street processions."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We tuck neatly along West Africa's Atlantic coast directly beneath Senegal, deeply carved by tidal river mouths and sheltered by offshore archipelagos."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a small coastal wedge deeply notched by jagged ocean inlets on its western shore, guarded offshore by a cluster of scattered islands."
+      }
+    ],
+    "foodClue": "Seaside lunches feature tangy caldo de chabéu—bright palm-fruit stew simmered with coastal snapper, okra, and malagueta chili—served beside crispy fried cassava.",
+    "languageClue": "Portuguese is official in schools and courts, yet nearly everyone converses effortlessly in musical Portuguese-based Kriol across markets, boats, and popular songs."
+  },
+  {
+    "code": "KE",
+    "persona": "A Rift Valley distance-running coach",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Visitors hear cheerful Jambo! while locals trade breezy Mambo? answered with Poa!, followed immediately by an inviting Karibu welcome inside."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Charcoal-grilled nyama choma goat ribs dusted with coarse salt arrive on wooden boards beside steaming ugali maize meal and crisp tomato-onion kachumbari."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Graffiti-painted matatu minibuses thrum with music along city avenues while misty highland dirt roads fill at sunrise with elite marathoners training together."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Flamingo-pink Rift Valley lakes and wildebeest-crossed savannah plains rise toward snow-dusted equatorial volcanic peaks and white-sand Indian Ocean coral bays."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-grown black tea, air-freighted cut roses, pioneering mobile-money fintech, clean geothermal energy, and iconic wildlife safaris drive regional commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The coastal Lamu Cultural Festival celebrates Swahili island heritage with white-sailed wooden dhow regattas, spirited donkey races, poetry nights, and intricate henna."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Straddling the equator on East Africa's Indian Ocean shore, we sit south of Ethiopia, north of Tanzania, and right beside Lake Victoria."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Recognize a sturdy upright shield—broad across the north, indented at the western lake, and slanting smoothly down to a southeastern ocean coast."
+      }
+    ],
+    "foodClue": "Spiced coastal pilau rice fragrant with cardamom, cinnamon, and cloves pairs with flaky griddle-fried chapati and garlicky sautéed sukuma wiki collard greens.",
+    "languageClue": "Swahili and English serve co-officially nationwide, playfully fused by city youth into ever-evolving Sheng street slang alongside Kikuyu, Luo, and Kalenjin."
+  },
+  {
+    "code": "LS",
+    "persona": "A wool-blanket highland pony guide",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Mountain trails echo with polite Khotso!—wishing peace—or warm Lumela! called out from horseback across crisp, high-altitude sandstone valleys."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming papa stiff white maize porridge accompanies garlicky moroho wild greens, tender braised oxtail stew, and comforting boiled likhobe sorghum-and-bean medleys."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Bold patterned wool blankets double as coats in every season, while conical woven straw mokorotlo hats crown riders astride sure-footed mountain ponies."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "We are the only country on Earth situated entirely above one thousand meters—towering Maloti basalt passes, plunging waterfalls, and snowy winter ski slopes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Crystal-clear highland reservoirs tunnel water to regional neighbors alongside prized silky mohair wool, woven apparel, and massive high-altitude gem diamonds."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The Morija Arts and Cultural Festival fills golden sandstone foothills with soaring choral harmonies, rhythmic mokhibo kneeling dances, and spirited pony races."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Known as the Kingdom in the Sky, we sit completely landlocked and surrounded on every side by a single much larger southern African neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a compact, rounded mountain teardrop or rough shield with jagged eastern highland ridges floating cleanly as an enclave inside one country."
+      }
+    ],
+    "foodClue": "Hearty mountain suppers ladle slow-simmered nyekoe—a nourishing stew of sorghum, beans, and sweet squash—paired with tangy fermented motoho sorghum drink.",
+    "languageClue": "English shares official life with a poetic southern Bantu mother tongue famed for lilting vowels and soft click consonants adopted from ancient mountain neighbors."
+  },
+  {
+    "code": "LR",
+    "persona": "A surf-cove rubber-plantation botanist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sunny porches echo with warm How de body? or friendly Yah doing alright?, sealed with a distinctive handshake ending in a brisk finger snap."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fiery torborgee stew marries bitter eggplant, fermented palm oil, and smoked fish, spooned generously over steaming bowls of fragrant parboiled country rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Rainy coastal afternoons invite slow porch banter over spicy ginger beer while hand-shaped surfboards rest beneath palms beside famous left-hand point breaks."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Wide golden Atlantic surf beaches and quiet mangrove lagoons border vast Upper Guinean rainforests sheltering elusive pygmy hippos and wild chimpanzees."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of the world's largest maritime ship registries sails under our flag, alongside vast rubber plantations, iron-ore railways, and artisanal alluvial gold."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "July 26 Independence festivities celebrate Africa's oldest modern republic with lively brass parades, masked stilt dancers, and joyous oceanfront feasts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We stretch along West Africa's southwestern Atlantic coast, nestled cleanly between Sierra Leone to the northwest and Côte d'Ivoire east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Visualize a neat tilted coastal rectangle running northwest-to-southeast along the Atlantic with gently scalloped inland river boundaries."
+      }
+    ],
+    "foodClue": "Sunday kitchens bubble with rich palm butter soup cooked from boiled palm nuts, crab, and smoked fish, enjoyed hot beside chewy pounded cassava dumboy.",
+    "languageClue": "English is official and sparkles daily as melodic Kolokwa vernacular alongside Kpelle, Bassa, and Vai—one of Africa's rare tongues with an indigenous syllabary."
+  },
+  {
+    "code": "LY",
+    "persona": "An ancient Roman-ruins date grower",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Guests are welcomed with warm As-salamu alaykum and Shino al-akhbar? before tiny glasses of thick frothy green tea arrive topped with roasted peanuts."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Festive communal platters center on a dome of unleavened barley bazin drenched in spiced tomato-lamb stew, crowned with tender potatoes and boiled eggs."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Three slow desert tea infusions build thick golden foam finished with crunchy almonds, enjoyed beneath date-palm shade or cool Mediterranean evening breezes."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sun-bleached marble Roman amphitheaters overlooking turquoise Mediterranean waves give way south to colossal Sahara dune seas, volcanic craters, and palm-ringed oasis lakes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Africa's largest proven crude oil reserves and natural gas pipelines traverse golden desert basins toward Mediterranean export terminals alongside date and olive groves."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Autumn's Ghadames Festival celebrates oasis Amazigh and Tuareg culture with spirited camel races, gleaming silver jewelry displays, and chanting under whitewashed arcades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We occupy central North Africa's wide Mediterranean shore, lying directly between Tunisia and Algeria to the west and Egypt to the east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for a huge desert polygon carved by a wide sweeping concave bay along its northern sea coast and ruler-straight borders south and east."
+      }
+    ],
+    "foodClue": "Homey mbakbaka simmers pasta directly inside a fragrant one-pot lamb, chickpea, and saffron-tomato broth until every noodle turns rich spiced crimson.",
+    "languageClue": "Arabic spoken with a distinctive central Maghrebi desert cadence leads everyday life, accompanied by Tamazight in western mountains and Tuareg Tamahaq in southern oases."
+  },
+  {
+    "code": "MG",
+    "persona": "A baobab-avenue vanilla curer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Red-clay highland lanes and coral harbors ring with warm Manao ahoana? and courteous Salama tompoko offered with gentle respect."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming mounds of fluffy vary rice anchor three meals a day, ladled with savory romazava zebu-beef broth and tingling leafy brède mafana greens."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "During joyful Famadihana ceremonies, extended families wrap beloved ancestors in fresh woven silk shrouds and dance together across sunlit hillsides to brass bands."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering ancient baobab avenues, razor-sharp limestone tsingy spires, and emerald rainforests shelter wide-eyed lemurs and chameleons found nowhere else on Earth."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Smallholder farmers cure roughly eighty percent of the world's natural Bourbon vanilla pods alongside cloves, ylang-ylang, vibrant sapphires, and nickel ore."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The breezy Donia music festival on fragrant Nosy Be island fills sandy evenings with infectious accordion-driven salegy grooves and coastal dance parades."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are the world's fourth-largest island, floating off southeastern Africa in the Indian Ocean across a warm channel from Mozambique."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a huge, unmistakable left-footprint island tilted slightly northeast-to-southwest, with a blunt southern heel and a tapered northern toe."
+      }
+    ],
+    "foodClue": "Beloved ravitoto braises finely pounded cassava leaves slowly with tender pork and garlic, always washed down with warm toasted-rice ranovola tea brewed in the pot.",
+    "languageClue": "Remarkably, our unifying national Austronesian tongue sailed across the Indian Ocean from Borneo centuries ago, spoken nationwide alongside French in schools and business."
+  },
+  {
+    "code": "MW",
+    "persona": "A rift-lake carved-canoe fisherman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Friendly lakeside voices ask Muli bwanji? and brighten at a cheerful Ndili bwino!, upholding our cherished nickname as the Warm Heart of Africa."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Whole golden chambo bream grills crisp over shoreline embers, served beside steaming scoops of white maize nsima and bright tomato-onion relish."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Dusk gathers neighbors around carved wooden bao seed-strategy boards while fishermen paddle hollowed-trunk bwato canoes beneath glowing lanterns across calm waters."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "One colossal crystal-clear freshwater rift lake teeming with jewel-bright cichlid fish parallels misty emerald tea hills and the dramatic granite Mount Mulanje massif."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Highland estates and smallholder farms produce aromatic burley tobacco, brisk mountain black tea, raw cane sugar, and crunchy macadamia nuts for global buyers."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The Lake of Stars shoreline festival blends visiting bands, traditional Gule Wamkulu masked dancers, and sunset drum circles right along golden freshwater beaches."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a narrow, landlocked southeastern African nation curving beside a giant rift lake between Zambia, Tanzania, and Mozambique."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a long, slender strip running north-to-south, pinched sharply at the waist and hugging the western shoreline of a vast elongated lake."
+      }
+    ],
+    "foodClue": "Shoreline cooks fry crisp tiny usipa lake sardines and simmer velvety peanut-powdered thelele okra stew to scoop up with hot mounds of white nsima.",
+    "languageClue": "English serves in courts and offices, while one widely shared Bantu national tongue—joined by Tumbuka and Yao—carries warm daily conversation nationwide."
+  },
+  {
+    "code": "ML",
+    "persona": "A desert-blues ngoni lute player",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Bambara I ni ce! and Hèrè tilena?—asking if your day passed in peace—often spark warm, teasing banter between historic cousin clans."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Rich tigadèguèna simmers tender lamb and sweet potatoes in creamy peanut butter sauce, while northern tables prize dark, aromatic jute-leaf fakoye stew."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Three slow pours of syrupy green attaya mint tea pass around low stools while hypnotic desert-blues guitars and ngoni lutes shimmer through warm dusk."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Golden Sahara dunes and soaring sculpted mud-brick mosques give way to a fertile inland river delta and the sheer red cliffs of Bandiagara."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Vast industrial and artisanal gold mines anchor exports alongside snowy cotton fields, Sahelian livestock herds, sweet mangoes, and hand-painted bògòlanfini mud cloth."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each spring's joyous Crépissage rallies an entire earthen town into a festive race to hand-replaster the world's largest mud-brick mosque before seasonal rains."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We span a giant landlocked West African crossroads bridging central Sahara sands and fertile Sahel rivers, bordered by seven neighboring states."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a giant tilted bow tie or butterfly pinched tightly at the waist—a crisp desert triangle northeast and a rounded savanna wing southwest."
+      }
+    ],
+    "foodClue": "Riverfront chefs stuff whole grilled capitaine Nile perch with fragrant herbs and chili beside fried plantains, while villages savor millet tô with tangy baobab sauce.",
+    "languageClue": "Bambara acts as the vibrant daily bridge across busy markets alongside Fulfulde, Songhai, and Tamasheq, with French long used in schools and trade."
+  },
+  {
+    "code": "MR",
+    "persona": "A desert-library manuscript keeper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm Hassaniya As-salamu alaykum and rapid lyrical Labas? welcome travelers as tall streams of frothy mint atay tea pour into gleaming glass cups."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Coastal kitchens serve richly spiced tomato fish and rice ceebu jën, while desert hosts roast whole festive méchoui lamb beneath glowing sand embers."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families pitch airy white canvas tents on cool dunes to trade classic poetry while ancient sandstone oasis towns safeguard centuries-old family manuscript libraries."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Endless Sahara sand seas and the giant concentric rings of the Eye of the Sahara meet chilly Atlantic mudflats teeming with migratory flamingos."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of the world's longest freight trains hauls iron ore across bare desert toward Atlantic piers, backed by rich offshore octopus fisheries and gold."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The annual Festival of Ancient Cities fills historic trans-Saharan caravan towns with camel races, traditional tidinit lute recitals, and lively desert poetry contests."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Positioned on northwest Africa's Atlantic edge where the Sahara meets the Sahel, we stretch between Western Sahara, Algeria, Mali, and Senegal."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Visualize a vast desert wedge with long ruler-straight northern and eastern borders, a crisp rectangular southeast notch, and a sweeping Atlantic coastline."
+      }
+    ],
+    "foodClue": "Savory maru we-llham tops caramelized onion rice with slow-cooked camel or lamb, often washed down with chilled frothy zrig whipped from sweetened camel milk.",
+    "languageClue": "Hassaniya Arabic carries desert poetry, markets, and radio waves, joined by Pulaar, Soninke, and Wolof along southern riverbanks plus French in coastal commerce."
+  },
+  {
+    "code": "MU",
+    "persona": "A botanical-garden sugarcane distiller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Breezy island markets pile high with sweet pineapples as vendors wave and call out a friendly Creole Bonzour, ki manier? across bustling stalls."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Warm golden dholl puri flatbreads stuffed with spiced yellow split peas wrap snugly around butter-bean curry, tamarind chutney, and crisp pickled achard vegetables."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Sunset coves echo with ravanne frame drums and swaying séga dancers as Indian, African, Chinese, and European traditions blend seamlessly across one shoreline."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Almost completely encircled by calm turquoise coral reefs, jagged basalt peaks like Le Morne tower over emerald sugarcane valleys and seven-colored volcanic dunes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Luxury reef hospitality, international financial services, artisanal demerara sugars, aged island rum, and precision textiles drive a vibrant high-income ocean economy."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Flower-decked Cavadee processions, glowing Diwali oil-lamp verandas, and vivid Spring Festival lion dances light up neighborhoods across a joyfully multicultural calendar."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a compact Indian Ocean island state floating roughly 900 kilometers east of Madagascar, remembered worldwide as the historic sole home of the dodo."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture one neat, pear-shaped volcanic main island ringed by coral islets, accompanied by a much smaller hilly sister island far to the east."
+      }
+    ],
+    "foodClue": "Bustling corner eateries flip smoky wok-tossed mine frit noodles and iconic bol renversé—an upside-down dome of soy-braised chicken, greens, and fried egg over rice.",
+    "languageClue": "English serves in parliament and French fills daily papers, while buoyant French-based Kreol unites virtually every family across kitchens, beaches, and songs."
+  },
+  {
+    "code": "MA",
+    "persona": "A medina mint-tea host",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Labyrinthine tiled alleys welcome you with warm Salam alaykum and Labas?, quickly followed by sweet green mint tea poured high from silver pots."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Conical clay tagine dishes slow-braise saffron chicken with preserved lemons and olives, or tender lamb glazed with honeyed prunes and toasted almonds."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Weekly steam scrubs at the neighborhood hammam and generous Friday family platters of hand-rolled seven-vegetable couscous anchor the comfortable rhythm of town life."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Snow-capped High Atlas peaks and blue-washed mountain lanes slope down to wind-sculpted golden dunes inland and wild Atlantic surf towns along the coast."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Holding Earth's largest phosphate reserves alongside modern automotive plants, giant desert solar arrays, handcrafted leather goods, and golden culinary argan oil."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each summer, the Gnaoua World Music Festival fills breezy whitewashed ocean ramparts with clacking iron qraqeb castanets, hypnotic bass lutes, and midnight jams."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We crown Africa's northwestern corner where the Atlantic meets the Mediterranean across a narrow strait barely fourteen kilometers south of Spain."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Trace a graceful diagonal corridor leaning southwest along the Atlantic Ocean, pinched sharply near its northern strait and curving over interior mountains."
+      }
+    ],
+    "foodClue": "Festive banquets unveil flaky pastilla—crisp pastry dusted with cinnamon and powdered sugar hiding spiced shredded poultry, saffron egg custard, and crunchy toasted almonds.",
+    "languageClue": "Lively Maghrebi Darija Arabic and official Amazigh languages written in geometric Tifinagh script anchor daily life, paired widely with French in commerce."
+  },
+  {
+    "code": "MZ",
+    "persona": "A spice-coast piri-piri griller",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Breezy Indian Ocean boulevards lined with scarlet flame trees ring with friendly Olá, tudo bem? and warm Changana Xewani! from dawn markets onward."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Flame-charred frango piri-piri chicken glistens with fiery bird's-eye chili, garlic, and lemon beside velvety matapa stew made from cassava leaves, peanuts, and crab."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Hand-carved wooden timbila xylophone ensembles resonate through southern villages while white-sailed coastal dhows glide home laden with fresh prawns from turquoise cays."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Over two thousand kilometers of palm-studded Indian Ocean coastline and shimmering coral archipelagos back onto dramatic northern granite inselbergs and wide river deltas."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Deep-water coastal corridors serve landlocked southern neighbors alongside giant offshore natural gas reserves, aluminum smelting, roasted cashews, and prized giant tiger prawns."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Lively marrabenta music festivals pack seaside courtyards with sparkling acoustic guitar riffs, joyful horn sections, and generations dancing together into warm ocean breezes."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sweep along southeastern Africa's Indian Ocean coast directly across the warm channel from Madagascar, framing six inland southern neighbors."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a long, sprawling coastal arc—wide across the north, deeply scooped inward at the middle, then tapering into a slender southern peninsula."
+      }
+    ],
+    "foodClue": "Beachfront grills sear plump Indian Ocean prawns in sizzling garlic-chili butter alongside fragrant coconut caril de caranguejo crab curry and fluffy white rice.",
+    "languageClue": "Portuguese bridges our long coastline from north to south, woven together with Makhuwa, Tsonga, Sena, and coastal Swahili across bustling neighborhood markets."
+  },
+  {
+    "code": "NA",
+    "persona": "A dune-sea stargazing astronomer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Wide desert crossroads greet travelers with friendly English Hello!, Afrikaans Goeie môre, or Oshiwambo Wa uhala po? beneath vast cobalt skies."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Open-flame braais char tender oryx and kudu steaks dusted with wild herbs alongside slow-simmered cast-iron potjiekos stews and crisp market kapana beef."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Cool Atlantic fog blankets shipwreck beaches at dawn before crystal-clear nights gather families around sizzling acacia fires beneath some of Earth's darkest stars."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering rust-red coastal sand dunes tumble straight into icy Atlantic breakers, backed by stark white Etosha salt pans, quiver-tree forests, and deep canyons."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Marine and desert diamonds, major uranium mines, sustainable Atlantic hake fisheries, and conservation-led safaris sustain one of Africa's least crowded nations."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Vibrant Herero commemorative parades showcase billowing Victorian-inspired gowns and horned headdresses alongside cheerful autumn beer-and-brass festivals in highland towns."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We stretch along southwestern Africa's cool Atlantic seaboard directly north of South Africa and south of Angola, reaching deep into the Kalahari."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "You will spot a tall coastal rectangle instantly by the razor-thin panhandle shooting far eastward from its upper-right corner."
+      }
+    ],
+    "foodClue": "Bustling open-air grills slice hot spiced kapana beef strips straight off the iron grate, served with zesty salsa, toasted spice mix, and golden vetkoek dough.",
+    "languageClue": "English is official nationwide, joined by Oshiwambo, German, Afrikaans, and Khoekhoegowab—a striking Khoe language enriched with four distinct click consonants."
+  },
+  {
+    "code": "NE",
+    "persona": "An indigo-turbaned silver smith",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sun-warmed earthen courtyards ring with warm Hausa Sannu! and Zarma Foofo!, unfolding into long gracious blessings for family, herds, and rain."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming dambou couscous studded with bright green moringa leaves and crunchy roasted peanuts arrives alongside thin sheets of peppery air-dried kilishi beef."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Tuareg silversmiths hammer intricate geometric crosses symbolizing twenty-one desert oasis towns while indigo-dyed tagelmust turbans shield horsemen from Saharan winds."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Endless golden waves of the Ténéré sand sea and jagged volcanic Aïr peaks descend south to fertile river terraces and rare West African giraffes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Arid northern uranium mines work alongside vast nomadic herds of camels and goats, sweet purple onions prized regionally, and fine hand-tooled leatherwork."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every September, the Cure Salée nomad gathering draws Tuareg and Wodaabe herders to mineral plains for camel racing, courtship dances, and jubilant singing."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We span a huge landlocked West African Sahara-and-Sahel crossroads directly south of Algeria and Libya, stretching east toward Lake Chad."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Think of a giant frying pan or drumstick tilting northeast—a compact river-crossed handle in the southwest flaring into a massive desert expanse."
+      }
+    ],
+    "foodClue": "Smoky evening stalls roast spicy tsire mutton skewers coated in toasted peanut-ginger powder, washed down with cool fura da nono millet balls in soured milk.",
+    "languageClue": "Hausa and Zarma anchor lively southern trade while Tamasheq and Fulfulde cross Sahara pastures, joined by French in schools and administration."
+  },
+  {
+    "code": "NG",
+    "persona": "An Afrobeats studio percussionist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Lively streets buzz with How far?, Yoruba E kaaro, Igbo Ndewo, and Hausa Sannu—all delivered with unmistakable warmth, sharp wit, and bold energy."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Legendary firewood-smoky party jollof rice takes center stage beside peppery peanut-crusted suya beef skewers and sweet golden wedges of fried dodo plantain."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Saturday weddings dazzle in coordinated aso ebi lace ensembles and towering gele headties as talking drums invite joyful dance-floor currency spraying."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Lush mangrove river deltas and buzzing coastal lagoons rise inland toward towering granite monoliths, cool green Jos plateaus, and ancient walled Sahel cities."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Africa's most populous nation powers global Afrobeats charts, prolific Nollywood cinema, fast-growing fintech startups, crude oil, cocoa, and sprawling regional commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Northern Durbar pageants parade thousands of armored horsemen in embroidered silk, while the Argungu river contest sends swimmers catching giant fish bare-handed."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor the eastern bend of West Africa's Gulf of Guinea shoreline, framed squarely between Benin to our west and Cameroon east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a broad, chunky block with two gently rounded delta lobes along its southern ocean edge and a wide, rolling northern savanna frontier."
+      }
+    ],
+    "foodClue": "Velvety egusi melon-seed soup loaded with tender braised beef, stockfish, and leafy greens is scooped effortlessly using smooth warm pillows of pounded yam.",
+    "languageClue": "Over five hundred indigenous tongues—led by Hausa, Yoruba, and Igbo—thrive alongside official English and infectious, razor-sharp Pidgin heard everywhere."
+  },
+  {
+    "code": "RW",
+    "persona": "A misty highland coffee cupper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Clean, flower-lined hillside avenues welcome newcomers with a gentle Muraho! and courteous Amakuru? asking warmly for the day's good news."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Evening grills perfume cool highland air with spiced goat brochettes served alongside sweet roasted mizuzu plantains and savory pounded cassava-leaf isombe."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "On the final Saturday morning of every month, citizens unite nationwide for Umuganda community service to plant trees, clean neighborhoods, and build shared spaces."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Nicknamed the Land of a Thousand Hills, our terraced emerald valleys meet sparkling Lake Kivu and bamboo-cloaked volcanoes sheltering endangered mountain gorillas."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Award-winning single-origin highland coffee, fragrant tea, conservation gorilla tourism, tin and tantalum minerals, and a booming regional tech conference hub drive growth."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every year, Kwita Izina celebrates wildlife conservation by ceremonially naming newborn mountain gorillas alongside leaping Intore dancers in cascading blonde sisal headdresses."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit compact and landlocked just south of the equator in East-Central Africa, tucked between Uganda, Tanzania, Burundi, and Lake Kivu."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a neat, tiny irregular triangle or rugged diamond notched smoothly along its western flank by a deep highland lake."
+      }
+    ],
+    "foodClue": "Comforting family pots simmer igisafuria—a hearty one-pot dish uniting tender chicken, green bananas, sweet potatoes, and tomatoes inside rich creamy groundnut gravy.",
+    "languageClue": "One shared Bantu mother tongue links every hillside village across the nation, joined officially by English, French, and coastal Swahili in schools and trade."
+  },
+  {
+    "code": "ST",
+    "persona": "A rainforest chocolate maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Island lanes welcome visitors with a relaxed Olá, leve-leve—echoing our cherished daily motto meaning take it softly, calmly, without rush."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Aromatic calulu simmers smoked Atlantic barracuda with sweet palm oil, okra, and wild rainforest herbs, plated beside warm mashed angu green-banana paste."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Misty historic roça courtyards sun-dry fine cacao beans on sliding wooden trays while fishermen pull painted wooden canoes onto palm-fringed volcanic coves."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Emerald jungle volcanoes plunge straight into warm turquoise surf, crowned by the surreal needle-like basalt spire of Pico Cão Grande piercing low clouds."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Artisanal single-estate organic chocolate, shade-grown volcanic coffee, fragrant black pepper, and eco-conscious marine tourism sustain Africa's second-smallest nation."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Open-air Tchiloli folk theater stages centuries-old Renaissance court dramas in vivid masks, accompanied by bamboo flutes and insistent island percussion."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We form a tiny twin-island Atlantic archipelago straddling the equator inside the Gulf of Guinea, roughly 250 kilometers west of Gabon."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for a diagonal pair of tiny volcanic teardrops floating in open ocean—one larger southern island shadowed northeast by a petite twin."
+      }
+    ],
+    "foodClue": "Beachside braziers sear fresh peixe voador flying fish brushed with fiery lime-chili marinade, served crisp alongside thick golden slices of fried breadfruit.",
+    "languageClue": "Portuguese links both volcanic islands officially, enriched daily by three musical local Portuguese-based creoles—Forro, Lung'Ie, and Angolar—woven with West African rhythm."
+  },
+  {
+    "code": "SN",
+    "persona": "A seaside sabar drum maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm Wolof Salaam aleekum! and Nanga def? open every doorway in the spirit of Teranga, our deeply treasured ethic of generous hospitality."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Iconic thieboudienne mounds spiced tomato-braised broken rice beneath stuffed Atlantic grouper, cassava, cabbage, sweet carrot, and tangy tamarind paste."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Families gather around one wide communal platter eating respectfully from their own wedge while electric mbalax melodies and sabar drums ignite coastal evenings."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Bubblegum-pink salt lakes, surf-washed volcanic headlands, ancient baobab savannas, and tranquil Casamance mangrove rivers frame mainland Africa's westernmost shore."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Painted Atlantic fishing pirogues, groundnut oil, phosphate and gold mines, offshore energy projects, and trendsetting fashion and music studios drive coastal trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Traditional Laamb sand-ring wrestling fills packed stadiums with dramatic pre-match mystical dances, booming drum troupes, and electrifying championship bouts."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Occupying mainland Africa's westernmost cape on the Atlantic Ocean, we border Mauritania and Mali while wrapping around a slender river-shaped neighbor."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Recognize a chunky rounded coastal silhouette jutting sharply west into the Atlantic and nearly cut in two horizontally by an enclave corridor."
+      }
+    ],
+    "foodClue": "Beloved poulet yassa caramelizes charcoal-grilled chicken in mountains of sweet onions, mustard, and zesty lime, rivaling silky tomato-peanut mafé over warm rice.",
+    "languageClue": "French serves in classrooms and press, while rhythmic Wolof bridges virtually every market, taxi, and hit song alongside Pulaar, Serer, and Jola."
+  },
+  {
+    "code": "SC",
+    "persona": "A granite-cove coco-de-mer ranger",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Breezy harbor stalls heaped with cinnamon bark and crimson snapper ring out with cheerful Creole Bonzour, koman ou sava? under bright tropical skies."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fragrant kari zourit simmers tender reef octopus in velvety coconut cream with curry leaves, ginger, and lemongrass, served beside crisp fried breadfruit chips."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Life unfolds unhurriedly around sculpted coastal boulders and cinnamon-scented hills where giant Aldabra tortoises amble peacefully beside quiet fishing villages."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Pink-gray granite boulders frame powder-white turquoise coves while ancient palm valleys grow the legendary double-lobed coco de mer—Earth's heaviest seed."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "High-end conservation island tourism and Indian Ocean tuna processing generate Africa's highest per-capita income across an archipelago of 115 tiny islands."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every October, Festival Kreol brings seaside avenues alive with crackling moutya bonfire drumming, flowing sega dances, and fragrant island spice banquets."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We scatter across a vast western Indian Ocean expanse northeast of Madagascar and roughly sixteen hundred kilometers east of Kenya's shore."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a delicate constellation of tiny dots spread across open ocean—led by one slender mountainous granite island and dozens of flat coral atolls."
+      }
+    ],
+    "foodClue": "Waterfront grills char whole red snapper rubbed in crushed chili, garlic, and ginger—pwason griye—served cool alongside tangy shredded green-papaya satini chutney.",
+    "languageClue": "Three official tongues—musical French-based island Creole, English, and French—flow effortlessly side by side across schools, radio broadcasts, and harbor cafes."
+  },
+  {
+    "code": "SL",
+    "persona": "A rainforest palm-wine tapper",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Lively coastal lanes echo with cheerful Krio Kushe-o!—a warm hello and well done—followed by friendly Aw di bodi? asking how you feel."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Deep green cassava leaf stew simmers slowly with toasted peanuts, smoked fish, and red palm oil, spooned lavishly over fluffy white country rice."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Tropical rainy evenings pull neighbors onto covered porches to share roasted groundnuts, fiery homemade ginger beer, and witty stories full of Creole proverbs."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Dramatic jungle-draped coastal peaks plunge straight onto uncrowded golden Atlantic beaches, offshore sea-turtle islands, and misty chimpanzee sanctuaries."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Alluvial diamonds, titanium-rich rutile sands, iron ore, and fine cocoa exports complement artisanal coastal fishing and growing eco-beach hospitality."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "December's joyful Lantern parades illuminate evening avenues with glowing bamboo-and-paper floats shaped like sailing ships, roaring lions, and beloved folk heroes."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We nestle on West Africa's rainy Atlantic coast directly south of Guinea and northwest of Liberia, historically named for our lion-shaped coastal hills."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Imagine a compact, nearly circular coastal shield with a scalloped mangrove ocean edge and gently curving inland borders."
+      }
+    ],
+    "foodClue": "Home cooks ladle rich groundnut soup spiked with bonnet chili—or glossy jute-leaf crain-crain stew—over mounds of steaming white rice or soft pounded fufu.",
+    "languageClue": "English is official in classrooms, while lively English-based Krio unites almost every town nationwide alongside widely spoken Mende and Temne in the provinces."
+  },
+  {
+    "code": "SO",
+    "persona": "A frankincense-port oral poet",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm As-salamu alaykum and lyrical Iska warran?—what is the news?—invite unhurried conversations over rain, trade, and distant relatives."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fragrant bariis iskukaris basmati rice perfumes tables with roasted cumin, cardamom, and saffron, served beside crisp spiced sambuusa triangles and a sweet ripe banana."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Cherished as a Nation of Poets, elders craft intricate alliterative verse while sipping steaming spiced shaah tea steeped with cinnamon, cloves, and fresh milk."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Mainland Africa's longest coastline sweeps past turquoise surf, gleaming white coastal dunes, rugged northern frankincense ridges, and vast acacia camel pastures."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Millions of exported camels, goats, and sheep travel from lively ports alongside wild-harvested frankincense and myrrh resins and rapid mobile-money networks."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Joyous Eid holidays fill sunlit coastal streets with crisp festive robes, trays of glossy cardamom-scented xalwo fudge, and jubilant leaping dhaanto dances."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We wrap right around the easternmost tip of the Horn of Africa along both the Gulf of Aden and the Indian Ocean, east of Ethiopia."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot an unmistakable giant number seven or slender coastal boot hooking sharply around the continent's eastern cape and trailing far southwest."
+      }
+    ],
+    "foodClue": "Mornings feature spongy fermented canjeero sourdough flatbread drizzled with ghee and honey, while evenings bring tender spiced suqaar beef cubes served over pasta.",
+    "languageClue": "One musical Cushitic mother tongue written in Latin script since 1972 unites almost the entire country alongside Arabic, celebrated for classical oral poetry."
+  },
+  {
+    "code": "ZA",
+    "persona": "A vineyard-valley braai chef",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Sunny coastal trails and city cafes greet you with breezy Howzit!, Zulu Sawubona!, or Xhosa Molo! depending on who smiles first."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Golden-topped bobotie spiced minced-meat bake shares national pride with bunny chow—hollowed loaves of soft white bread brimming with fragrant fiery curry."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Weekend wood-fire braais gather friends around sizzling coiled sausage while packed green stadiums roar for world-champion rugby, cricket, and football squads."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Flat-topped coastal cliffs overlooking twin oceans sweep inland to towering Drakensberg amphitheaters, starry semi-arid Karoo plains, and world-famous big-five reserves."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "The continent's most industrialized economy pairs platinum, gold, and citrus exports with celebrated vineyard wines, auto manufacturing, and bustling deep-water ports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every September 24, Heritage Day sends fragrant braai smoke skyward nationwide alongside booming amapiano dance rhythms, choral harmonies, and vibrant traditional dress."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We anchor the very southernmost tip of the African continent where the cold Atlantic meets the warm Indian Ocean, encircling one mountain kingdom completely."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Look for a wide southern shield scooping cleanly between two oceans, unmistakably pierced by a completely enclosed mountain hole inside its eastern half."
+      }
+    ],
+    "foodClue": "Wood coals sear coiled boerewors spiced beef sausage served beside tangy tomato-onion chakalaka relish, warm maize pap, and savory coriander-crusted biltong strips.",
+    "languageClue": "Twelve official languages—spanning Zulu, Xhosa, Afrikaans, English, and national Sign Language—interweave into an energetic, unmistakable rainbow street vocabulary."
+  },
+  {
+    "code": "SS",
+    "persona": "A White Nile cattle-camp herdsman",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Mist-softened grazing camps wake to Dinka Cii bak?—asking how you woke up—and warm riverfront Arabic greetings traded over morning tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Paper-thin fermented sorghum kisra crepes tear easily by hand to scoop up smoky peanut-and-okra kombo stew or freshly grilled White Nile perch."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Pastoralist communities treasure majestic long-horned cattle above all riches, composing heartfelt praise songs to favorite bulls beside glowing evening campfires."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Vast papyrus wetlands of the Sudd spread across the winding White Nile amid sweeping grasslands hosting one of Earth's largest wild antelope migrations."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Crude petroleum flowing through northern export pipelines dominates revenues alongside massive free-ranging cattle herds, acacia gum arabic, and fertile equatorial farms."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Dry-season community wrestling tournaments turn riverbanks into roaring arenas filled with booming drums, horn blasts, and triumphant champions lifted sky-high."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Independent since 2011 as the world's youngest sovereign nation, we lie landlocked in East-Central Africa bordered by Ethiopia, Kenya, and Uganda."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a broad, chunky pentagon or wide rounded leaf bisected north-to-south by a mighty river, dipping slightly southeast toward Great Rift highlands."
+      }
+    ],
+    "foodClue": "Comforting village meals pair dense boiled sorghum wal-wal dumplings with tangy sesame-paste sauces or spiced dried-fish mullah simmered with tart hibiscus leaves.",
+    "languageClue": "English is official alongside a lively local Arabic creole bridging urban markets, joined by more than sixty Nilo-Saharan languages including Dinka, Nuer, and Bari."
+  },
+  {
+    "code": "SD",
+    "persona": "A desert-pyramid spiced-coffee brewer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Hosts call out warm As-salamu alaykum and hospitable Hababak!, immediately inviting passing travelers to rest upon woven rope angareeb beds in the shade."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steaming ful fava beans topped with crumbly white cheese, sesame oil, and diced green chili are scooped hot with warm bread or lacy sorghum kisra."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Fragrant ginger-and-cardamom jabana coffee roasts fresh over glowing embers before pouring smoothly from slender long-necked black clay pots into tiny porcelain cups."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "More than two hundred steep Nubian sandstone pyramids pierce golden dunes where the Blue and White Niles converge before carving north through arid rock."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Alluvial gold, white sesame seeds, prized gum arabic tapped from desert acacia trees, peanuts, and Red Sea livestock exports anchor ancient river corridors."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Friday sunsets at historic desert shrines traditionally gather whirling Sufi dervish circles in emerald patchwork robes chanting joyfully to resonant frame drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We span northeastern Africa directly south of Egypt where two legendary Nile branches unite, stretching from the Red Sea coast deep into the Sahara."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Visualize a broad, sturdy trapezoid topped by a straight northern desert border, a neat northeast Red Sea corner, and gently curving southern savannas."
+      }
+    ],
+    "foodClue": "Charcoal braziers sizzle with spiced shaiyah lamb cubes tossed with onions and lime, rivaled by rich dried-meat and okra mullah tagalia over warm sorghum asida.",
+    "languageClue": "Warm river-valley Arabic and English hold official status, complemented by ancient Nubian tongues along northern bends and Cushitic Beja in Red Sea hills."
+  },
+  {
+    "code": "TZ",
+    "persona": "A spice-island clove farmer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Courteous Habari yako? and respectful Shikamoo! for elders meet serene Karibu sana welcomes shaped by an unhurried pole-pole coastal rhythm."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Fragrant pilau spiced beef rice and smoky marinated mishkaki meat skewers pair at dusk with tangy mango-tamarind urojo soup piled high with crunchy fritters."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Coral-stone alleys sway to melodic taarab orchestras blending oud and percussion, while colorful cotton kanga wraps carry witty printed Swahili proverbs."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Africa's tallest snow-crowned freestanding volcano towers over endless Serengeti savannahs, the sunken Ngorongoro wildlife caldera, colossal rift lakes, and spice-scented islands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Iconic wildlife safaris, gold mines, rare violet-blue highland gemstones found nowhere else, aromatic island cloves, cashews, and busy Indian Ocean transit ports drive trade."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every February, Sauti za Busara fills an ancient island stone fort with four electrifying nights of live East African bands, brass, and coastal drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We lie on East Africa's Indian Ocean shore directly south of Kenya, bounded inland by three giant Great Lakes and fragrant coral spice islands."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a wide, solid shield sloping down from northern lakes to a smooth diagonal southern border, dotted offshore by slender coral islands."
+      }
+    ],
+    "foodClue": "Night markets fold sizzling coastal street pizza crisp on iron griddles with minced beef, egg, and creamy cheese, alongside tender grilled nyama choma and ugali.",
+    "languageClue": "Eloquent, pure Swahili serves as the proud national unifier across over one hundred twenty communities, standing beside English in universities and courts."
+  },
+  {
+    "code": "TG",
+    "persona": "A colorful wax-print cloth trader",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Palm-shaded Atlantic avenues greet newcomers with cheerful Ewe Woezɔ! and polite French Bonjour, ça va bien? across lively textile and spice stalls."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Silky fermented corn dough akume dips into emerald ademe jute-leaf stew enriched with smoked crab and palm oil, alongside crisp grilled spiced cheese."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Legendary Nana Benz matriarchal cloth merchants shaped West African fashion for generations by curating bold, storied wax-print patterns worn across the continent."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Golden surf beaches and tranquil coastal lakes climb north past misty coffee-growing Plateaux hills toward sculpted clay castle-villages of the Koutammakou valleys."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "One of West Africa's busiest deep-water container transshipment ports connects inland Sahel trade alongside major phosphate mines, cotton, cocoa, and organic soybeans."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Every July, traditional Evala wrestling rings echo across rocky northern hills as young Kabye men test strength and courage before cheering horn-blowers."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "One of Africa's narrowest states, we run straight inland from West Africa's Gulf of Guinea shoreline tucked tightly between Ghana west and Benin east."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "You will spot a strikingly tall, skinny vertical ribbon—barely fifty-five km wide along its Atlantic coast and flaring slightly at its northern tip."
+      }
+    ],
+    "foodClue": "Bustling corner stalls ladle spicy tomato-chili sauce over comforting ayimolou rice and black-eyed peas, while Sunday pots pair pounded yam fufu with rich palm-nut soup.",
+    "languageClue": "French handles official schooling and commerce, while lyrical Ewe and Mina anchor southern coastal trade and Kabye rings across the northern hills."
+  },
+  {
+    "code": "TN",
+    "persona": "A white-and-blue coastal ceramicist",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Jasmine-scented lanes framed by bright cobalt-blue wooden doors greet visitors with cheerful Aslema! and friendly Labes? over clinking glasses of pine-nut mint tea."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Crisp golden brik pastry triangles fold around a soft runny egg, flaked tuna, capers, and parsley, always paired with smoky fiery harissa chili paste."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "On warm summer evenings, strollers tuck tiny white machmoum jasmine bouquets behind one ear while seaside cafes fill with laughter and clattering backgammon tiles."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Sun-drenched Mediterranean coves and ancient Carthaginian ruins yield inland to shimmering rose-tinted salt flats, subterranean troglodyte homes, and sweeping Saharan dunes."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Ranking among Earth's top golden olive-oil exporters, we also ship honeyed Deglet Noor dates, aerospace and automotive wiring harnesses, ceramics, and sunlit beach hospitality."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Winter's International Festival of the Sahara turns desert oasis dunes into a whirlwind of racing sloughi hounds, galloping fantasia riders, and Bedouin poetry."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "Crowning Africa's very northernmost cape on the Mediterranean Sea, we sit nestled cleanly between Algeria to the west and Libya to the southeast."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a slender southward-pointing wedge jutting sharply toward Sicily at the top and narrowing like a dagger deep into Sahara sand."
+      }
+    ],
+    "foodClue": "Sizzling clay pans serve ojja—poached eggs nestled in fiery harissa-tomato sauce with merguez sausage or shrimp—scooped hot with crusty wood-fired tabouna flatbread.",
+    "languageClue": "Brisk, melodic Maghrebi Arabic peppered with French, Italian, and Amazigh words animates street life alongside French in universities, science, and trade."
+  },
+  {
+    "code": "UG",
+    "persona": "A Nile-headwaters barkcloth maker",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Verdant hillside neighborhoods greet travelers with cheerful Oli otya? and sunny smiles across lush equatorial valleys long celebrated as the Pearl of Africa."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Steamed green highland bananas mashed silky into golden matooke soak up rich purple-tinted groundnut gravy or tender charcoal-smoked beef stew."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Skilled artisans still mallet steamed fig-tree bark into warm terracotta-hued lubugo cloth while nimble boda-boda motorcycles weave past roadside pineapple pyramids."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Africa's largest lake launches the roaring headwaters of the White Nile, framed west by snow-capped Rwenzori peaks and misty Bwindi mountain-gorilla forests."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Africa's leading robusta coffee exporter thrives on year-round fertile equatorial harvests, highland tea, fresh Nile perch, gold refining, and vibrant Great Lakes commerce."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "The electric Nyege Nyege festival transforms forested Nile riverbanks into an unforgettable weekend of East African electronic beats, experimental synths, and traditional drums."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a landlocked East African equatorial nation sitting right on the northern shore of Lake Victoria between Kenya, Tanzania, and Rwanda."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Spot a compact, slightly lopsided rounded square whose southeastern corner is smoothly scooped away by the curving shore of Africa's largest lake."
+      }
+    ],
+    "foodClue": "Beloved street-corner stalls craft the iconic rolex—a hot vegetable omelet rolled tightly inside a freshly griddle-fried flaky chapati flatbread—eaten warm on the go.",
+    "languageClue": "English and Swahili share official roles while dozens of melodic Bantu and Nilotic languages from the Great Lakes kingdoms energize markets and radio."
+  },
+  {
+    "code": "ZM",
+    "persona": "A mist-waterfall copper-belt engineer",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Warm Bemba Muli shani? and Nyanja Muli bwanji? ring across jacaranda-lined streets, often accompanied in rural villages by gentle respectful handclapping."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Piping-hot white maize nshima is rolled deftly in the palm to dip into smoky grilled river bream, braised beef, or creamy peanut-rich ifisashi greens."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Bold geometric chitenge wrap cloths brighten every market and celebration, while expert wildlife guides uphold our pioneering tradition of immersive walking safaris."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Towering curtains of rainbow mist rise from Mosi-oa-Tunya—the Smoke That Thunders—along a dramatic southern river canyon bordered by wide miombo woodlands."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Africa's second-largest copper producer and a top source of vivid green emeralds also powers regional grids through sweeping river hydropower dams and maize farms."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Each flood season, the royal Kuomboka ceremony escorts the Lozi king across rising plains aboard a giant black-and-white striped barge propelled by chanting paddlers."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We sit on a landlocked southern-central African plateau touching eight neighbors from Lake Tanganyika's southern tip down to Victoria Falls."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Recognize a distinctive lopsided butterfly or kidney bean deeply pinched right in its middle by a long finger jutting south from its northern neighbor."
+      }
+    ],
+    "foodClue": "Market cooks bake savory chikanda—a firm spiced wild-orchid tuber cake packed with ground peanuts and chili—served alongside hearty peanut-simmered pumpkin leaves.",
+    "languageClue": "English connects schools and copper-belt towns, while seven major regional Bantu languages—led by Bemba, Nyanja, Tonga, and Lozi—carry everyday conversation."
+  },
+  {
+    "code": "ZW",
+    "persona": "A soapstone highland sculptor",
+    "clues": [
+      {
+        "category": "greeting",
+        "label": "First hello",
+        "text": "Highland paths echo with Shona Makadii? and Ndebele Linjani?, warmly answered with soft rhythmic handclaps showing deep respect to elders and visitors."
+      },
+      {
+        "category": "kitchen",
+        "label": "On the table",
+        "text": "Velvety white cornmeal sadza pairs nightly with slow-simmered nyama beef stew and tender leafy muriwo kale folded into rich roasted peanut butter."
+      },
+      {
+        "category": "custom",
+        "label": "Daily rhythm",
+        "text": "Open-air workshops ring with chisels shaping expressive sculptures from green serpentine and soapstone while resonant mbira thumb pianos weave shimmering twilight melodies."
+      },
+      {
+        "category": "landscape",
+        "label": "Outside the window",
+        "text": "Gravity-defying balanced granite kopjes and mist-wrapped eastern tea peaks stand between medieval mortarless stone palace ruins and thunderous border river gorges."
+      },
+      {
+        "category": "economy",
+        "label": "What keeps us busy",
+        "text": "Rich platinum, gold, and battery-grade lithium deposits alongside flue-cured tobacco, macadamia orchards, renowned stone art, and dramatic river safaris anchor exports."
+      },
+      {
+        "category": "festival",
+        "label": "When we celebrate",
+        "text": "Highland arts festivals and traditional night-long bira ceremonies gather master mbira players, hosho gourd shakers, and soaring choral dancers beneath crisp starry skies."
+      },
+      {
+        "category": "geography",
+        "label": "On the compass",
+        "text": "We are a landlocked southern African highland country tucked cleanly between the Limpopo River frontier to our south and a thundering canyon river north."
+      },
+      {
+        "category": "outline",
+        "label": "Shape on the map",
+        "text": "Picture a compact, round-shouldered teapot or tidy pentagon sitting completely inland between Botswana, Zambia, Mozambique, and South Africa."
+      }
+    ],
+    "foodClue": "Comforting dovi stew simmers tender chicken and leafy greens inside velvety peanut-butter gravy, plated beside hot sadza or crispy spiced madora mopane worms.",
+    "languageClue": "Sixteen official languages—including melodic Shona, click-accented Ndebele, English, and Sign Language—echo across highland markets, stone studios, and soulful mbira songs."
+  }
+]

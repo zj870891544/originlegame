@@ -4,6 +4,7 @@ import { Faq } from "@/components/shared/Faq";
 import { JsonLd } from "@/components/shared/JsonLd";
 import Link from "@/components/shared/Link";
 import { PageShell } from "@/components/shared/PageShell";
+import { SolverPlayCta } from "@/components/solver/SolverPlayCta";
 import { COUNTRY_COUNT } from "@/lib/countries";
 import { webToolJsonLd } from "@/lib/seo/jsonld";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -68,6 +69,7 @@ export default function SolverPage() {
             <h2 id="solver-questions" className="heading">Country solver questions</h2>
             <div className="mt-5"><Faq items={FAQ} /></div>
           </section>
+          <SolverPlayCta current="originle" />
         </div>
         <aside className="min-w-0 space-y-6 lg:sticky lg:top-28 lg:self-start">
           <section className="sheet p-5" aria-labelledby="next-step">
@@ -77,6 +79,8 @@ export default function SolverPage() {
               <li><Link href="/today" className="inline-link">Today&apos;s verified answer</Link><p className="mt-1 text-sm muted">The answer stays folded until you reveal it.</p></li>
               <li><Link href="/originle-score-calculator" className="inline-link">Calculate your Originle score</Link><p className="mt-1 text-sm muted">Use clue costs, wrong guesses or a shared result.</p></li>
               <li><Link href="/archive" className="inline-link">Past puzzles and explanations</Link><p className="mt-1 text-sm muted">Find one guest by number or New York date.</p></li>
+              <li><Link href="/solver" className="inline-link">More geography game solvers</Link><p className="mt-1 text-sm muted">Helpers for Globle, Worldle, Travle, and GeoGrid.</p></li>
+              <li><Link href="/play/unlimited" className="inline-link">Play Unlimited Country Dossiers</Link><p className="mt-1 text-sm muted">Keep practicing with endless 8-clue geography rounds.</p></li>
             </ul>
           </section>
         </aside>

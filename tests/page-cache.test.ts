@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { servePage, type PageCacheStore } from "@/lib/edge/page-cache";
+import { FAST_TTL_SECONDS, SLOW_TTL_SECONDS, planCache, servePage, type PageCacheStore } from "@/lib/edge/page-cache";
 
 function cacheHarness() {
   let now = new Date("2026-10-25T04:04:20.000Z");
@@ -104,5 +104,35 @@ describe("pending daily page cache", () => {
     expect((await cache.serve(request, render)).headers.get("x-og-cache")).toBe("miss");
     await cache.flush();
     expect(render).toHaveBeenCalledTimes(2);
+  });
+
+  it("assigns FAST_TTL_SECONDS to daily pages including /play, SLOW_TTL_SECONDS to evergreen routes, and skips /api/*", () => {
+    const options = { host: "originlegame.app", version: "v1", now: new Date("2026-10-25T14:00:00.000Z") };
+
+    for (const path of ["/", "/today", "/hints", "/archive", "/archive/12", "/play", "/sitemap.xml", "/llms.txt"]) {
+      const plan = planCache(new Request(`https://originlegame.app${path}`), options);
+      expect(plan?.ttlSeconds).toBe(FAST_TTL_SECONDS);
+    }
+
+    for (const path of [
+      "/countries/japan",
+      "/lists/landlocked",
+      "/solver",
+      "/originle-solver",
+      "/play/unlimited",
+      "/play/food",
+      "/play/language",
+      "/play/silhouette",
+      "/play/border-hop",
+      "/play/grid",
+      "/play/create",
+      "/play/c/abc12345",
+    ]) {
+      const plan = planCache(new Request(`https://originlegame.app${path}`), options);
+      expect(plan?.ttlSeconds).toBe(SLOW_TTL_SECONDS);
+    }
+
+    expect(planCache(new Request("https://originlegame.app/api/game/stats?mode=daily&date=2026-10-25"), options)).toBeNull();
+    expect(planCache(new Request("https://originlegame.app/api/admin/sync"), options)).toBeNull();
   });
 });

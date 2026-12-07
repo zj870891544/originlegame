@@ -14,9 +14,9 @@ import { officialUrl } from "@/lib/seo/site";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = pageMetadata({
-  title: "How to Play Originle: Rules, Scoring & Tips",
+  title: "How to Play Originle: Rules, 10,000-Pt Scoring & Practice",
   description:
-    "How to play Originle: meet the guest, open up to eight video clues and name their country in three guesses. Exact scoring tables, close-miss points, tips and FAQ.",
+    "Exact Originle rules, 10,000-point scoring table, close-miss distance formula, and high-score tips — plus a free browser practice game you can play right away.",
   path: "/how-to-play",
 });
 
@@ -393,6 +393,22 @@ export default function HowToPlayPage() {
               <dt className="muted">Since</dt>
               <dd>October 5, 2026</dd>
             </dl>
+          </section>
+          <section aria-labelledby="practice-card" className="sheet border-teal/40 p-5">
+            <h2 id="practice-card" className="subheading">
+              Practise right now
+            </h2>
+            <p className="mt-2 text-[0.95rem] muted">
+              Try the same 8-clue, 3-guess, 10,000-point rhythm in our free browser game — daily or unlimited across all 197 countries.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2.5">
+              <Link href="/play" className="btn btn-primary">
+                Play Passport Dossier
+              </Link>
+              <Link href="/play/unlimited" className="btn btn-ghost">
+                Unlimited Mode
+              </Link>
+            </div>
           </section>
           <PlayOfficial campaign="how_to_play" />
         </aside>
